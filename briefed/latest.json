@@ -1,211 +1,234 @@
 {
  "schemaVersion": 1,
- "date": "2026-11-28",
- "generatedAt": "2026-11-28",
+ "date": "2026-11-29",
+ "generatedAt": "2026-11-29",
  "stories": [
   {
-   "id": "indiana-bank-failure",
-   "region": "us",
-   "location": "Indiana",
-   "headline": "Regulators close $5.9 billion Indiana bank, biggest U.S. failure since 2024",
-   "status": "sourced",
-   "outlets": [
-    {
-     "name": "newsroom.firstcitizens.com",
-     "url": "https://newsroom.firstcitizens.com/2026-11-27-First-Citizens-Bank-Enters-into-Whole-Bank-Purchase-of-United-Fidelity-Bank,-fsb"
-    },
-    {
-     "name": "Investing.com",
-     "url": "https://www.investing.com/news/company-news/united-fidelity-shut-by-regulators-in-biggest-us-bank-failure-in-two-years-5054218"
-    },
-    {
-     "name": "courierpress.com",
-     "url": "https://www.courierpress.com/story/news/local/2026/11/27/federal-government-closes-evansville-based-united-fidelity-bank/92987083007/"
-    }
-   ],
-   "officialSources": [
-    "https://www.fdic.gov/news/press-releases/2026/first-citizens-bank-trust-company-raleigh-north-carolina-assumes",
-    "https://occ.gov/news-issuances/news-releases/2026/nr-occ-2026-106.html",
-    "https://www.fdic.gov/bank-failures/failed-bank-list/united-fidelity-bank-fsb"
-   ],
-   "summary": "The Office of the Comptroller of the Currency closed United Fidelity Bank, fsb, of Evansville, Indiana, on Friday, Nov. 27, finding it \"in an unsafe or unsound condition\" and \"likely to be unable to pay its obligations or meet its depositors' demands.\" The Federal Deposit Insurance Corporation was named receiver. As of Sept. 30 the bank had about $5.9 billion in total assets and $5.4 billion in deposits, and the deposit insurance agency estimates the failure will cost its Deposit Insurance Fund $1.83 billion. First Citizens Bank & Trust Company, of Raleigh, North Carolina, is taking over substantially all deposits and assets, so depositors keep their funds and their insurance coverage. Branches reopen as First Citizens on Saturday (locations with Saturday hours) and Monday. First Citizens says its bid included an asset discount of about $2.6 billion and no deposit premium, and that it is assuming $4.5 billion of deposits, which excludes certain brokered deposits. Reuters says it is the largest U.S. bank failure since Republic First in April 2024. The Evansville Courier & Press reports that neither the regulator nor the bank has said what caused the failure.",
-   "briefing": {
-    "quickFacts": [
-     "About $5.9 billion in assets and $5.4 billion in deposits (as of Sept. 30)",
-     "First Citizens Bank takes substantially all deposits and assets; customers keep all funds and insurance coverage",
-     "Estimated cost to the Deposit Insurance Fund: $1.83 billion",
-     "22 branches in Indiana, Illinois, Florida, Colorado and the U.S. Virgin Islands"
-    ],
-    "notYetConfirmed": [
-     "What caused the failure; neither the regulator nor the bank has said"
-    ],
-    "whatHappensNext": [
-     "Branches reopen as First Citizens on Saturday (Saturday-hours locations) and Monday"
-    ]
-   }
-  },
-  {
-   "id": "air-force-cloud-hack",
-   "region": "us",
-   "location": "National",
-   "headline": "Hackers breach Air Force cloud platform; who did it is unknown",
+   "id": "myanmar-airstrikes",
+   "region": "world",
+   "location": "Myanmar",
+   "headline": "Myanmar airstrikes kill about 50 people, including at a wedding",
    "status": "reported-only",
    "outlets": [
     {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/11/27/hackers-breach-us-air-force-flagship-cloud-one-computing-platform.html"
+     "name": "France 24",
+     "url": "https://www.france24.com/en/live-news/20261129-death-toll-from-myanmar-weekend-airstrikes-rises-to-50"
     },
     {
-     "name": "NBC News",
-     "url": "https://www.nbcnews.com/news/us-news/hackers-attack-penetrate-air-forces-computing-platform-rcna611559"
-    },
-    {
-     "name": "afp.com",
-     "url": "https://www.afp.com/en/us-military-says-cyber-systems-secure-after-reports-air-force-hack"
-    },
-    {
-     "name": "Stars and Stripes",
-     "url": "https://www.stripes.com/branches/air_force/2026-11-27/air-force-cloud-computing-hack-23594344.html"
-    }
-   ],
-   "officialSources": [],
-   "summary": "Reuters, citing three people familiar with the matter, reports that hackers breached Cloud One, the Air Force's main cloud computing platform. The intrusion was found within the past month or so, during upgrade work, and has disrupted the platform. Reuters could not establish who was responsible, the full scope, or whether any data was stolen. NBC News reports that a U.S. official confirmed the hack but had no details on timing or impact. The Air Force said it \"does not comment on the security posture, vulnerabilities, or operational status of specific networks and systems.\" The Pentagon told AFP late Friday that its \"systems are safe, secure, and managed 24-7\"; AFP notes this did not specifically deny the breach. Cloud One launched in 2017 and supports applications for aircraft maintenance, logistics and personnel records (Stars and Stripes). NBC says it is unclear whether this is related to other recent government hacks, so Briefed does not link them.",
-   "briefing": {
-    "quickFacts": [
-     "Reuters (three people familiar): Cloud One breached, found within the past month during upgrade work",
-     "NBC News: a U.S. official confirmed the hack",
-     "Air Force: does not comment on specific networks; Pentagon: systems \"safe, secure,\" without a specific denial"
-    ],
-    "notYetConfirmed": [
-     "Who did it, how far it went, and whether any data was taken"
-    ],
-    "whatHappensNext": [
-     "Further official statements or technical details have not been announced"
-    ]
-   }
-  },
-  {
-   "id": "iran-blockade",
-   "region": "world",
-   "location": "Iran",
-   "headline": "U.S. disables another ship running Iran blockade; Iran says tanker hit a mine",
-   "status": "sourced",
-   "outlets": [
-    {
-     "name": "dvidshub.net",
-     "url": "https://www.dvidshub.net/news/580348/us-forces-disable-commercial-vessel-during-blockade-enforcement-against-iran"
+     "name": "BBC",
+     "url": "https://www.bbc.com/news/articles/cm752q30q5leo"
     },
     {
      "name": "Associated Press",
-     "url": "https://apnews.com/article/iran-naval-blockade-us-military-disabled-ship-800620518a351282f098faa9381b3375"
-    },
-    {
-     "name": "DW",
-     "url": "https://www.dw.com/en/us-disables-ship-in-gulf-of-oman-under-iran-blockade/a-80082950"
-    },
-    {
-     "name": "tasnimnews.ir",
-     "url": "https://www.tasnimnews.ir/en/news/2026/11/27/3759387/irgc-navy-sea-mine-blows-up-tanker-in-hormuz"
-    },
-    {
-     "name": "thestar.com.my",
-     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/27/iran-says-oil-tanker-explodes-after-hitting-naval-mine-in-strait-of-hormuz-oil-price-continues-to-rise"
+     "url": "https://apnews.com/article/airstrikes-myanmar-military-school-wedding-civil-war-e4d4d09af55efd4dda796f193ec01cea"
     }
    ],
    "officialSources": [],
-   "summary": "Central Command says a U.S. military aircraft hit the stern of the Palau-flagged cargo ship Pacific Archer with precision munitions in the Gulf of Oman on Thursday, after it left Bandar Abbas. Propulsion was disabled and the civilian crew was unharmed. Central Command says 158 ships have been redirected and six disabled in total. Separately, Iran's Revolutionary Guard navy says one of two tankers using an \"unauthorized\" route north of Ghanam Island exploded after hitting naval mines, and the other turned back. It did not name the ships or give casualty details. That is Iran's claim, carried by Iranian state media, and has not been independently confirmed (As reported). Reuters reports Brent crude was about $96.60 on Friday. The U.S. has been at war with Iran since February.",
+   "summary": "Witnesses and local officials say military airstrikes in Myanmar killed about 50 people over the weekend. A local aid official told Agence France-Presse a Saturday strike on a wedding venue in Moe Bye, in Shan state, killed 21 people (another witness told AFP 17). The BBC, citing rescuers, also reported at least 21 dead and at least 35 injured there. In Mrauk-U, in Rakhine state, a funeral official told AFP 29 people were killed in two Saturday strikes, including 10 at a market; AFP counted 28 bodies at a cemetery on Sunday, with a 29th taken to the deceased's hometown. The military, the only force in the country with fighter aircraft, has not commented. A Thursday strike on a school and monastery in Magway killed 20 civilians and 9 resistance fighters, according to the exiled National Unity Government; AFP's \"about 50\" figure is the weekend total and does not include Thursday. The Associated Press has separately reported that opposition groups put a multi-day total above 70. The strikes come a week after the International Court of Justice found Myanmar guilty of genocide against the Rohingya, which the BBC says is the first time that court has found a state committed genocide. Myanmar has denied that allegation. Why it matters to the U.S.: the United States has sanctioned Myanmar's military.",
    "briefing": {
     "quickFacts": [
-     "Central Command: Pacific Archer disabled Thursday in the Gulf of Oman; crew unharmed",
-     "Six ships disabled and 158 redirected, per Central Command",
-     "Iran's Revolutionary Guard navy: a tanker hit a naval mine in the Strait of Hormuz (not independently confirmed)",
-     "Brent crude about $96.60 Friday (Reuters)"
+     "AFP, Sunday: about 50 killed in weekend airstrikes",
+     "Wedding in Moe Bye, Shan state: at least 21 dead, per rescuers",
+     "Funeral official: 29 killed in two Saturday strikes on Mrauk-U",
+     "The military has not commented"
     ],
     "notYetConfirmed": [
-     "Iran's mine claim: the ships, any casualties, and the cause"
+     "A single official death toll; the military has not responded, and opposition totals for the multi-day period have been reported above 70"
     ],
     "whatHappensNext": [
-     "Iranian officials say the strait will not reopen while the blockade stands (Reuters)"
+     "Further casualty figures from local officials, and any comment from the military"
     ]
    },
-   "whyItMattersToUS": "The U.S. has been at war with Iran since February, and oil was near $97 a barrel on Friday."
+   "whyItMattersToUS": "The United States has sanctioned Myanmar's military. Last week the International Court of Justice found Myanmar committed genocide against the Rohingya."
   },
   {
-   "id": "executions-memo",
+   "id": "la-earthquake",
    "region": "us",
-   "location": "National",
-   "headline": "Trump memo orders Justice Department to speed federal executions",
+   "location": "California",
+   "headline": "Magnitude 5 earthquake rattles Los Angeles, strongest in the area since 2014",
    "status": "sourced",
    "outlets": [
     {
-     "name": "rte.ie",
-     "url": "https://www.rte.ie/news/us/2026/1124/1600395-us-federal-executions-order/"
+     "name": "latimes.com",
+     "url": "https://www.latimes.com/california/story/2026-11-28/la-me-quake-so-cal"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/losangeles/news/4-7-earthquake-manhattan-beach/"
+    },
+    {
+     "name": "Associated Press",
+     "url": "https://apnews.com/article/earthquake-california-manhattan-beach-460c69c2bd9ad3c3dc5a6de449a80d25"
     }
    ],
    "officialSources": [
-    "https://www.whitehouse.gov/presidential-actions/2026/11/expeditious-enforcement-of-capital-sentences-and-the-pursuit-of-justice-for-victims-of-heinous-crimes/",
-    "https://www.whitehouse.gov/fact-sheets/2026/11/fact-sheet-president-donald-j-trump-ensures-expeditious-enforcements-of-capital-sentences-and-the-pursuit-of-justice-for-victims-of-heinous-crimes/",
-    "https://www.federalregister.gov/documents/2026/11/27/2026-24236/expeditious-enforcement-of-capital-sentences-and-the-pursuit-of-justice-for-victims-of-heinous"
+    "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136"
    ],
-   "summary": "A presidential memorandum signed Nov. 23 and published in the Federal Register on Nov. 27 directs the attorney general to carry out federal death sentences \"as expeditiously as possible,\" including prioritizing appeals and habeas cases and \"opposing dilatory litigation tactics.\" It also directs federal prosecutors to pursue federal jurisdiction and seek the death penalty for first-degree murder of a minor, and for murder committed during rape, child sexual exploitation, sex trafficking, kidnapping or human trafficking. That widens the list in the Jan. 20, 2025 order. The memo covers federal cases only, must be carried out consistent with existing law, and creates no enforceable rights. Coverage so far is limited to the White House, the Federal Register, RT\u00c9 and small aggregators; Briefed found no AP, Reuters or major network story as of Saturday morning.",
+   "summary": "A magnitude 5.01 earthquake struck at 9:30 a.m. Pacific on Saturday (12:30 p.m. Eastern), after Saturday's Briefed edition. The U.S. Geological Survey lists it as reviewed, 5 km southwest of Manhattan Beach, California, 12.8 km deep, with a green PAGER alert. The Los Angeles Times, citing the local record, calls it the strongest in the Los Angeles\u2013Orange County area since the 2014 Brea\u2013La Habra quake. The largest aftershock was magnitude 4.5 at 11:41 a.m. Pacific. A later shock around 8:09 p.m. Pacific was reported as about 4.0 in Saturday coverage; USGS later listed it as 3.95. Aftershocks continued into early Sunday, none larger than 4.5. Mayor Karen Bass said there was no major damage to critical infrastructure and that the fire department left earthquake mode after a second citywide assessment. The fire department reported no significant injuries. Damage included broken glass and loose ceiling tiles at Los Angeles International Airport, at least one collapsed chimney, and a brief pier closure. A Delta flight was told to go around. The National Tsunami Warning Center said there was no tsunami danger.",
    "briefing": {
     "quickFacts": [
-     "Signed Nov. 23; published in the Federal Register Nov. 27",
-     "Directs the Justice Department to seek death for murder of a minor and listed crimes",
-     "Federal cases only; creates no enforceable rights"
+     "Magnitude 5.0 (USGS 5.01), 9:30 a.m. Pacific Saturday, offshore of Manhattan Beach",
+     "Strongest in the Los Angeles area since 2014, per the Los Angeles Times",
+     "Fire department: no significant injuries; no major infrastructure damage",
+     "Aftershocks included a magnitude 4.5; officials said no tsunami danger"
     ],
     "notYetConfirmed": [
-     "How the memo will change the pace of federal executions in practice"
+     "A complete damage inventory; assessments were still being updated Saturday evening"
     ],
     "whatHappensNext": [
-     "Federal prosecutors and courts would apply it to individual cases"
+     "Further aftershocks are possible; officials said residents should be prepared"
     ]
    }
   },
   {
-   "id": "abc-license-ruling",
-   "region": "us",
-   "location": "Washington",
-   "headline": "Judge blocks early license review of eight ABC stations",
+   "id": "spain-election",
+   "region": "world",
+   "location": "Spain",
+   "headline": "Spaniards vote in a snap election that could put the nationalist Vox party in government",
    "status": "sourced",
    "outlets": [
     {
-     "name": "storage.courtlistener.com",
-     "url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.295648/gov.uscourts.dcd.295648.73.0.pdf"
+     "name": "BBC",
+     "url": "https://www.bbc.com/news/articles/cxvg29m9393do"
     },
     {
-     "name": "Courthouse News",
-     "url": "https://www.courthousenews.com/wp-content/uploads/2026/11/alikhan-abc-v-fcc-retaliation-licenses-opinion.pdf"
-    },
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/us-news/2026/nov/25/brendan-carr-fcc-abc-licenses"
-    },
-    {
-     "name": "Associated Press",
-     "url": "https://apnews.com/article/fcc-abc-ruling-editorial-content-f04f6b2b1a17fc10f2da11e4fd83a9df"
+     "name": "english.elpais.com",
+     "url": "https://english.elpais.com/spain/2026-11-24/what-do-the-latest-polls-show-ahead-of-spains-general-election.html"
     }
    ],
    "officialSources": [],
-   "summary": "A federal judge in Washington has blocked the Federal Communications Commission from moving ahead with early license reviews for eight ABC-owned television stations. In a Wednesday, Nov. 25 order in ABC's lawsuit against the commission (Civil Action 26-2902), Judge Loren AliKhan found ABC likely to succeed on its claim that the early reviews were retaliation for its speech, in violation of the First Amendment. The commission denies retaliating and says it expects to prevail. The court denied part of ABC's request and granted the rest; the ruling is preliminary, and the order does not stop the commission's broader investigations. An FCC spokesperson called the decision \"wrong on the facts and wrong on the law\" and said the agency \"looks forward to prevailing in full.\"",
+   "summary": "Spaniards are voting Sunday in a snap general election for 350 lower-house seats. Polls close at 8 p.m. local time (2 p.m. Eastern). The BBC says provisional results are expected about an hour later, with official counts overnight into Monday. Prime Minister Pedro S\u00e1nchez, in office since 2018, called the vote eight months early after parliament rejected planned housing-law changes. Housing, the cost of living, and immigration have been the main campaign issues. His main opponent is Alberto N\u00fa\u00f1ez Feij\u00f3o of the conservative Popular Party, who would likely need the Vox party, led by Santiago Abascal, to govern. Vox calls itself conservative and patriotic; major outlets describe it as far right. That would be the first far-right role in a Spanish national government since the Franco dictatorship. El Pa\u00eds's final pre-election average, published Nov. 24 before Spain's five-day poll blackout, put the Popular Party at 31.5%, the Socialists at 29%, and Vox at about 18%. This morning edition does not include results.",
    "briefing": {
     "quickFacts": [
-     "Eight ABC-owned stations covered by the order",
-     "Judge AliKhan: ABC likely to succeed on its First Amendment retaliation claim",
-     "Preliminary order; the commission's other investigations are not blocked"
+     "Polls close 2 p.m. Eastern; first results expected after that",
+     "Conservative Popular Party leads pre-election averages (El Pa\u00eds, Nov. 24)",
+     "Feij\u00f3o's party would likely need Vox to form a government",
+     "S\u00e1nchez called the vote after housing-law changes failed"
     ],
     "notYetConfirmed": [
-     "Whether the commission will appeal"
+     "The outcome; voting is underway as this edition is built"
     ],
     "whatHappensNext": [
-     "The case continues in federal court"
+     "Provisional results after 3 p.m. Eastern; official counts overnight into Monday"
+    ]
+   }
+  },
+  {
+   "id": "pakistan-saudi-troops",
+   "region": "world",
+   "location": "Saudi Arabia",
+   "headline": "Pakistan sends troops to Saudi Arabia after Houthi attacks",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis"
+    },
+    {
+     "name": "Associated Press",
+     "url": "https://apnews.com/article/pakistan-saudi-arabia-iran-war-troops-581f201c5b710f57282ba1965c81b68a"
+    }
+   ],
+   "officialSources": [
+    "https://radio.gov.pk/29-11-2026/send-off-ceremony-held-for-pakistan-army-troops-proceeding-to-ksa"
+   ],
+   "summary": "A send-off ceremony for Pakistani army troops bound for Saudi Arabia was held Saturday, with Defense Minister Khawaja Muhammad Asif and Saudi Ambassador Rajeh Tami Albugamy attending, Radio Pakistan reported, citing the military's Inter-Services Public Relations. In a Sunday statement, Pakistan's military said the troops will operate inside Saudi territory under existing defense-cooperation arrangements and will help strengthen Saudi defenses \"amid emerging security concerns.\" It gave no troop numbers, mission details, or duration. The announcement follows a Nov. 27 Islamabad meeting of Pakistan, Saudi Arabia, and Turkey under the Mecca Joint Declaration, which treats an attack on one member as an attack on all. Al Jazeera, citing earlier statements, says Pakistan and Turkey have framed the support as defense of the kingdom, not as joining attacks on the Houthis in Yemen. Why it matters to the U.S.: Saudi Arabia is a U.S. ally under pressure since the Iran war, and Houthi attacks on the kingdom have increased.",
+   "briefing": {
+    "quickFacts": [
+     "Saturday send-off; Sunday military statement",
+     "Troops will operate inside Saudi Arabia under existing defense arrangements",
+     "No troop numbers, mission details, or duration disclosed",
+     "Follows a Nov. 27 Pakistan-Saudi Arabia-Turkey defense meeting"
+    ],
+    "notYetConfirmed": [
+     "The size, assignment, or length of the deployment"
+    ],
+    "whatHappensNext": [
+     "Arrival timing and any further military statements have not been announced"
+    ]
+   },
+   "whyItMattersToUS": "Saudi Arabia is a U.S. ally, and Houthi attacks on the kingdom have increased during the Iran war."
+  },
+  {
+   "id": "immigration-critics-lawsuit",
+   "region": "us",
+   "location": "Washington",
+   "headline": "Lawsuit challenges subpoenas seeking to unmask online immigration critics",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "aclu.org",
+     "url": "https://www.aclu.org/press-releases/lawsuit-alleges-sprawling-federal-grand-jury-investigation-into-anonymous-ice-critics-online"
+    },
+    {
+     "name": "assets.aclu.org",
+     "url": "https://assets.aclu.org/live/uploads/2026/11/19-1.-Redacted-Complaint.pdf"
+    },
+    {
+     "name": "The Hill",
+     "url": "https://thehill.com/regulation/court-battles/6245957-aclu-lawsuit-trump-anonymous-users/"
+    },
+    {
+     "name": "Associated Press",
+     "url": "https://apnews.com/article/trump-aclu-anonymous-ice-critics-social-media-5f2b57cdfd67d92b8eb6b810ca2607a0"
+    }
+   ],
+   "officialSources": [],
+   "summary": "Four anonymous social-media users filed a class action in the U.S. District Court for the District of Columbia against U.S. Attorney Jeanine Pirro, Attorney General Todd Blanche, and Homeland Security Secretary Markwayne Mullin. The American Civil Liberties Union says the case, docket 1:26-cv-04054-JEB, was filed under seal on Nov. 16 and that public versions of the complaint were filed Nov. 27 after the court unsealed it. The complaint says a grand-jury inquiry called \"Investigation 18\" has issued at least 35 subpoenas to companies including Bluesky, X, and Meta, seeking identifying information of users who criticized immigration enforcement, and that this followed earlier Homeland Security administrative subpoenas. The plaintiffs argue the inquiry violates the First and Fourth Amendments and ask the court to halt it and expunge records. The Hill quotes example posts from the filing, including sharp political criticism. The government had not issued a public comment in the coverage reviewed Sunday morning. The complaint's claims are allegations, not findings.",
+   "briefing": {
+    "quickFacts": [
+     "Public complaint filed Nov. 27 in federal court in Washington",
+     "At least 35 grand jury subpoenas cited, including to Bluesky, X, and Meta",
+     "Plaintiffs ask the court to halt the inquiry and expunge records"
+    ],
+    "notYetConfirmed": [
+     "The government's response; no public comment was in Sunday morning coverage",
+     "How many subpoenas have been issued in total; the complaint says 35 is a floor"
+    ],
+    "whatHappensNext": [
+     "The government would be expected to respond in court; a hearing date was not independently confirmed in this pass"
+    ]
+   }
+  },
+  {
+   "id": "emergency-braking-delay",
+   "region": "us",
+   "location": "National",
+   "headline": "Safety agency proposes two-year delay for automatic emergency braking on new cars",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "autobodynews.com",
+     "url": "https://www.autobodynews.com/news/nhtsa-proposes-two-year-delay-to-automatic-emergency-braking-deadline"
+    },
+    {
+     "name": "Investing.com",
+     "url": "https://www.investing.com/news/stock-market-news/us-proposes-to-give-automakers-until-2031-to-install-automatic-emergency-braking-5048923"
+    }
+   ],
+   "officialSources": [
+    "https://www.federalregister.gov/documents/2026/11/27/2026-24140/federal-motor-vehicle-safety-standards-automatic-emergency-braking-systems-for-light-vehicles"
+   ],
+   "summary": "The National Highway Traffic Safety Administration on Nov. 27 published a proposed rule to move the compliance date of Federal Motor Vehicle Safety Standard 127, which would require automatic emergency braking on new cars and light trucks, from Sept. 1, 2029, to Sept. 1, 2031 (Sept. 1, 2032 for small-volume makers). Comments are due Jan. 26, 2027. It is a proposal, not a final rule; the 2029 date still stands unless the change is finalized. The 2024 rule's analysis, restated in the notice, projected 362 fewer deaths and 24,321 fewer injuries a year, at about $354 million a year in cost. The agency says the 2029 date \"may be impracticable for the fleet\" and cites concerns about unexpected high-speed braking. The automakers' trade group, which has a pending lawsuit against the rule, praised the move (Reuters, Nov. 24). Coverage remains limited to the Federal Register, Reuters, and auto trade press; Briefed found no television-network or national-newspaper story as of Sunday morning.",
+   "briefing": {
+    "quickFacts": [
+     "Proposed delay: Sept. 1, 2029, to Sept. 1, 2031 (2032 for small-volume makers)",
+     "Comments due Jan. 26, 2027; not a final rule",
+     "2024 analysis: 362 fewer deaths a year if the rule is in place",
+     "Agency: the 2029 date may be impracticable for the fleet"
+    ],
+    "notYetConfirmed": [
+     "Whether the delay will be finalized, and whether the 2024 benefit estimate would still hold"
+    ],
+    "whatHappensNext": [
+     "A public comment period through Jan. 26, 2027, then a decision on a final rule"
     ]
    }
   }
  ],
  "audio": {
-  "url": "https://github.com/ljis-dot/ljiindustries-site/releases/download/briefed-2026-11-28/Briefed-2026-11-28-full-twohost.mp3",
-  "durationSeconds": 163.448,
+  "url": "https://github.com/ljis-dot/ljiindustries-site/releases/download/briefed-2026-11-29/Briefed-2026-11-29-full-twohost.mp3",
+  "durationSeconds": 161.071,
   "aiVoices": true,
   "chapters": [
    {
@@ -215,46 +238,52 @@
     "end": 4.269
    },
    {
-    "storyId": "indiana-bank-failure",
-    "title": "Regulators close $5.9 billion Indiana bank, biggest U.S. failure since 2024",
+    "storyId": "myanmar-airstrikes",
+    "title": "Myanmar airstrikes kill about 50 people, including at a wedding",
     "start": 4.269,
-    "end": 35.608
+    "end": 26.975
    },
    {
-    "storyId": "air-force-cloud-hack",
-    "title": "Hackers breach Air Force cloud platform; who did it is unknown",
-    "start": 35.608,
-    "end": 63.607
+    "storyId": "la-earthquake",
+    "title": "Magnitude 5 earthquake rattles Los Angeles, strongest in the area since 2014",
+    "start": 26.975,
+    "end": 51.134
    },
    {
-    "storyId": "iran-blockade",
-    "title": "U.S. disables another ship running Iran blockade; Iran says tanker hit a mine",
-    "start": 63.607,
-    "end": 97.353
+    "storyId": "spain-election",
+    "title": "Spaniards vote in a snap election that could put the nationalist Vox party in government",
+    "start": 51.134,
+    "end": 76.573
    },
    {
-    "storyId": "executions-memo",
-    "title": "Trump memo orders Justice Department to speed federal executions",
-    "start": 97.353,
-    "end": 127.926
+    "storyId": "pakistan-saudi-troops",
+    "title": "Pakistan sends troops to Saudi Arabia after Houthi attacks",
+    "start": 76.573,
+    "end": 102.012
    },
    {
-    "storyId": "abc-license-ruling",
-    "title": "Judge blocks early license review of eight ABC stations",
-    "start": 127.926,
-    "end": 153.025
+    "storyId": "immigration-critics-lawsuit",
+    "title": "Lawsuit challenges subpoenas seeking to unmask online immigration critics",
+    "start": 102.012,
+    "end": 126.485
+   },
+   {
+    "storyId": "emergency-braking-delay",
+    "title": "Safety agency proposes two-year delay for automatic emergency braking on new cars",
+    "start": 126.485,
+    "end": 150.644
    },
    {
     "storyId": null,
     "title": "Close",
-    "start": 153.025,
-    "end": 163.4
+    "start": 150.644,
+    "end": 161.019
    }
   ]
  },
  "video": {
-  "url": "/briefed/media/2026-11-28/Briefed-2026-11-28-web.mp4",
-  "durationSeconds": 163.4,
+  "url": "/briefed/media/2026-11-29/Briefed-2026-11-29-web.mp4",
+  "durationSeconds": 161.02,
   "aiVoices": true,
   "chapters": [
    {
@@ -264,42 +293,48 @@
     "end": 4.269
    },
    {
-    "storyId": "indiana-bank-failure",
-    "title": "Regulators close $5.9 billion Indiana bank, biggest U.S. failure since 2024",
+    "storyId": "myanmar-airstrikes",
+    "title": "Myanmar airstrikes kill about 50 people, including at a wedding",
     "start": 4.269,
-    "end": 35.608
+    "end": 26.975
    },
    {
-    "storyId": "air-force-cloud-hack",
-    "title": "Hackers breach Air Force cloud platform; who did it is unknown",
-    "start": 35.608,
-    "end": 63.607
+    "storyId": "la-earthquake",
+    "title": "Magnitude 5 earthquake rattles Los Angeles, strongest in the area since 2014",
+    "start": 26.975,
+    "end": 51.134
    },
    {
-    "storyId": "iran-blockade",
-    "title": "U.S. disables another ship running Iran blockade; Iran says tanker hit a mine",
-    "start": 63.607,
-    "end": 97.353
+    "storyId": "spain-election",
+    "title": "Spaniards vote in a snap election that could put the nationalist Vox party in government",
+    "start": 51.134,
+    "end": 76.573
    },
    {
-    "storyId": "executions-memo",
-    "title": "Trump memo orders Justice Department to speed federal executions",
-    "start": 97.353,
-    "end": 127.926
+    "storyId": "pakistan-saudi-troops",
+    "title": "Pakistan sends troops to Saudi Arabia after Houthi attacks",
+    "start": 76.573,
+    "end": 102.012
    },
    {
-    "storyId": "abc-license-ruling",
-    "title": "Judge blocks early license review of eight ABC stations",
-    "start": 127.926,
-    "end": 153.025
+    "storyId": "immigration-critics-lawsuit",
+    "title": "Lawsuit challenges subpoenas seeking to unmask online immigration critics",
+    "start": 102.012,
+    "end": 126.485
+   },
+   {
+    "storyId": "emergency-braking-delay",
+    "title": "Safety agency proposes two-year delay for automatic emergency braking on new cars",
+    "start": 126.485,
+    "end": 150.644
    },
    {
     "storyId": null,
     "title": "Close",
-    "start": 153.025,
-    "end": 163.4
+    "start": 150.644,
+    "end": 161.02
    }
   ],
-  "poster": "/briefed/media/2026-11-28/Briefed-2026-11-28-poster.jpg"
+  "poster": "/briefed/media/2026-11-29/Briefed-2026-11-29-poster.jpg"
  }
 }
