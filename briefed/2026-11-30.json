@@ -1,0 +1,343 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-11-30",
+ "generatedAt": "2026-11-30",
+ "stories": [
+  {
+   "id": "congo-ebola",
+   "region": "world",
+   "location": "Congo",
+   "headline": "Ebola deaths in Congo pass six thousand as vaccine trials begin",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "euronews.com",
+     "url": "https://www.euronews.com/2026/11/30/ebola-outbreak-kills-more-than-6000-in-dr-congo-as-violence-slows-response"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak"
+    },
+    {
+     "name": "Associated Press",
+     "url": "https://apnews.com/article/ebola-congo-beni-attack-deaths-disease-outbreak-65c53256ebeb80fa1156072517622a4a"
+    }
+   ],
+   "officialSources": [
+    "https://www.who.int/news/item/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research"
+   ],
+   "summary": "Congo's health ministry says Ebola has killed 6,025 people since the outbreak was declared on May 15, of 12,254 cases, with 3,387 recoveries and a fatality rate of about 49 to 50 percent. The figures, as of Friday, were published over the weekend and reported by Euronews, Al Jazeera, and the Associated Press. It is Congo's worst Ebola outbreak on record, and the second-deadliest worldwide after the 2014\u201316 West Africa epidemic, which killed more than 11,000 people. The outbreak is concentrated in the east, especially Ituri and North Kivu, and has reached eight provinces. Euronews, citing the World Health Organization, says trials of two experimental vaccines are due to begin Monday in the east, for contacts and others at high risk. A World Health Organization statement dated Nov. 27, using slightly earlier counts as of Nov. 24 (more than 12,000 cases and 5,900 deaths), said the outbreak remains a public health emergency of international concern and that the agency had verified at least 94 attacks on health care. Fighting and those attacks have slowed the response. A Reuters satellite analysis, reported by Al Jazeera, says the true death toll could be substantially higher; that is not the official ministry count. Briefed last covered this outbreak on Oct. 19, when authorities were reporting about 9,400 cases and more than 4,500 deaths.",
+   "briefing": {
+    "quickFacts": [
+     "Congo health ministry: 6,025 deaths, 12,254 cases, 3,387 recoveries, about 50 percent fatality",
+     "Declared May 15, 2026; the country's worst outbreak on record",
+     "Two experimental vaccine trials are due to start today in the east",
+     "The World Health Organization still calls it an international emergency"
+    ],
+    "notYetConfirmed": [
+     "A Reuters satellite analysis suggesting the death toll could be substantially higher than the official count",
+     "How quickly the vaccine trials can proceed if fighting continues"
+    ],
+    "whatHappensNext": [
+     "The start of the vaccine trials in eastern Congo, and further ministry situation reports"
+    ]
+   }
+  },
+  {
+   "id": "spain-election-results",
+   "region": "world",
+   "location": "Spain",
+   "headline": "Spain's conservatives and Vox win a majority as S\u00e1nchez steps down",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "english.elpais.com",
+     "url": "https://english.elpais.com/spain/2026-11-30/spains-pedro-sanchez-resigns-as-psoe-leader-after-election-defeat.html"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.com/news/live/ck1ew0l2dj6dt"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/nov/30/spain-election-spain-winners-losers-next-pedro-sanchez-rightwing"
+    },
+    {
+     "name": "Associated Press",
+     "url": "https://apnews.com/article/spain-election-pedro-sanchez-immigration-a28f1964d1f2be3d8231b1cec95be3b3"
+    }
+   ],
+   "officialSources": [],
+   "summary": "With nearly all votes counted from Sunday's snap general election, the conservative Popular Party, led by Alberto N\u00fa\u00f1ez Feij\u00f3o, won 132 of 350 seats in Spain's Congress. Vox won 52. Together with their Navarre ally, they hold 186 seats, above the 176 needed for a majority, the BBC reported, with about 99.99 percent of the vote counted. The Socialists won 116 seats and 28.87 percent of the vote, El Pa\u00eds reported. Turnout was 79.52 percent, a record. Overseas votes are still pending; the official count is due Dec. 4, and the new parliament opens Dec. 23. Prime Minister Pedro S\u00e1nchez resigned as secretary-general of the Spanish Socialist Workers' Party on Monday and said he will not take his seat in the new Congress. He remains acting prime minister, with limited powers, until a new government is invested, which the BBC said is expected in mid-January. Feij\u00f3o is expected to try to form a coalition with Vox; a deal is not signed yet. Vox calls itself conservative and patriotic; major outlets describe it as far right. Sunday's Briefed edition covered the vote before results; this is the count.",
+   "briefing": {
+    "quickFacts": [
+     "Popular Party 132 seats; Vox 52; with a Navarre ally, 186, above the 176 majority",
+     "Socialists 116 seats; turnout 79.52 percent, with nearly all votes counted",
+     "S\u00e1nchez resigned as Socialist Party leader and will not take his parliamentary seat",
+     "He remains acting prime minister until a new government is formed"
+    ],
+    "notYetConfirmed": [
+     "The terms of any Popular Party\u2013Vox coalition; a deal has not been signed",
+     "The final official count, which will include the overseas vote on Dec. 4"
+    ],
+    "whatHappensNext": [
+     "Official count Dec. 4; new parliament Dec. 23; investiture expected in mid-January"
+    ]
+   }
+  },
+  {
+   "id": "gaza-stabilization-force",
+   "region": "world",
+   "location": "Gaza",
+   "headline": "Israel approves a trial deployment of a Gaza stabilization force",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "aa.com.tr",
+     "url": "https://www.aa.com.tr/en/middle-east/israel-approves-trial-deployment-of-international-stabilization-force-in-gaza/4142387"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/11/29/israel-approves-deployment-gaza-international-force"
+    },
+    {
+     "name": "timesofisrael.com",
+     "url": "https://www.timesofisrael.com/israel-approves-initial-deployment-of-international-force-in-gaza-after-us-pressure/"
+    }
+   ],
+   "officialSources": [],
+   "summary": "Israel's security cabinet on Sunday approved an initial pilot deployment of an international stabilization force into Gaza, the Israeli Foreign Ministry said, with one defined mission: disarming Hamas. The ministry said reconstruction will not begin until Hamas is disarmed and the entire Gaza Strip is demilitarized. Officials, reported by Axios and by Israeli public broadcaster Kan via Anadolu Agency, say the decision followed U.S. pressure to advance President Trump's Gaza plan. Axios, citing people familiar with the matter, says the first deployment is expected to include troops from Morocco and Uganda, and that the force is led by a U.S. Army general. Those details are not in the ministry statement. Axios also reported that, under a 15-point plan, disarmament would begin only after a two-week ceasefire that Israel has so far refused. Board of Peace official Nickolay Mladenov welcomed the cabinet vote. Coalition talks in Israel involving Gadi Eisenkot were still unfinished this morning; this edition does not treat a change of prime minister as confirmed. Briefed covered a U.S.-led board warning about the Gaza ceasefire on Nov. 24; this is the cabinet's trial-deployment decision.",
+   "briefing": {
+    "quickFacts": [
+     "Security cabinet approved a trial deployment Sunday",
+     "Foreign Ministry: one defined mission, disarming Hamas; no reconstruction until then",
+     "Officials say the decision followed U.S. pressure",
+     "Officials say the first troops are expected from Morocco and Uganda"
+    ],
+    "notYetConfirmed": [
+     "Troop numbers, timing, and a start date for the deployment",
+     "Whether a ceasefire condition attached to disarmament will be met"
+    ],
+    "whatHappensNext": [
+     "Any announcement of a deployment date, contributing countries, or a Status of Forces agreement"
+    ]
+   }
+  },
+  {
+   "id": "iran-rial",
+   "region": "world",
+   "location": "Iran",
+   "headline": "Iran's currency falls past three million rials to the dollar",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/11/29/irans-currency-hits-new-grim-milestone-of-3-million-rials-to-the-dollar"
+    },
+    {
+     "name": "finance.yahoo.com",
+     "url": "https://finance.yahoo.com/economy/policy/articles/irans-rial-breaks-irr3mn-per-095123679.html"
+    }
+   ],
+   "officialSources": [],
+   "summary": "Iran's rial has fallen past 3 million to the U.S. dollar on the open market in Tehran, Al Jazeera reported, compared with about 2.6 million last week and 1.15 million a year ago. Some market wrap-ups have used 3.05 million; this edition uses \"past 3 million,\" matching Al Jazeera's main account. Official figures from the Statistical Center of Iran for October put inflation at 88.7 percent year on year, with a 12-month average of 76.8 percent and food inflation above 113 percent. Central bank chief Abdolnaser Hemmati said on state television that the currency crisis has rattled the market. The decline comes amid U.S. sanctions and a naval blockade, nine months into the war with the United States and Israel. Saturday's Briefed edition covered the blockade itself; this item is the new exchange-rate and inflation milestone, not a recap of that report.",
+   "briefing": {
+    "quickFacts": [
+     "Open-market rate past 3 million rials to the dollar; about 2.6 million last week; 1.15 million a year ago",
+     "Official October inflation: 88.7 percent year on year",
+     "Food prices up more than 113 percent",
+     "Context: U.S. sanctions and a naval blockade"
+    ],
+    "notYetConfirmed": [
+     "A single official exchange rate; the 3 million figure is an open-market rate",
+     "How long essential-goods imports can be sustained at this rate"
+    ],
+    "whatHappensNext": [
+     "Further open-market moves, and any new official inflation release"
+    ]
+   }
+  },
+  {
+   "id": "hasan-execution",
+   "region": "us",
+   "location": "Kansas",
+   "headline": "Judge hears the Fort Hood shooter's bid to delay Thursday's execution",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "courtlistener.com",
+     "url": "https://www.courtlistener.com/docket/75170891/hasan-v-sergent/"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/11/30/nx-s1-6057149/fort-hood-shooter-seeks-to-delay-execution-with-last-minute-legal-challenge"
+    },
+    {
+     "name": "Associated Press",
+     "url": "https://apnews.com/article/fort-hood-nidal-hasan-army-execution-shooter-443201f980dbeb3b5a81c2230861853b"
+    }
+   ],
+   "officialSources": [
+    "https://www.ksd.uscourts.gov/news/hasan-v-sergent-26-cv-03460-awm-set-public-hearing-monday-november-30"
+   ],
+   "summary": "Nidal Hasan, convicted of killing 13 people and wounding more than 30 at Fort Hood, Texas, in 2009, has asked a federal judge to stay his execution by firing squad, scheduled for Thursday, Dec. 3. If carried out, it would be the first U.S. military execution since 1961. A public hearing is set for 10:00 a.m. Central Time (11:00 a.m. Eastern) today before Judge Anthony Mattivi in Kansas City, Kansas, in Hasan v. Sergent, 5:26-cv-03460. The court ordered Hasan to appear in person. The public docket was rechecked at about 6:32 a.m. Eastern on Nov. 30, before this script was locked: the last filing was Hasan's Nov. 28 reply, and no stay had been entered. Briefed reported the stay request on Nov. 25, before a status conference that set today's hearing. The government opposes the stay.",
+   "briefing": {
+    "quickFacts": [
+     "Hearing 10 a.m. Central today; Hasan was ordered to appear in person",
+     "Execution scheduled Dec. 3; no stay on the public docket as of 6:32 a.m. Eastern",
+     "Would be the first U.S. military execution since 1961",
+     "Hasan was convicted of killing 13 people at Fort Hood in 2009"
+    ],
+    "notYetConfirmed": [
+     "The outcome of this morning's hearing, which had not begun when this edition was built",
+     "Whether the Dec. 3 date will hold"
+    ],
+    "whatHappensNext": [
+     "A ruling on the stay request; if the date changes, later Briefed editions should re-open the thread"
+    ]
+   }
+  },
+  {
+   "id": "postal-international-prices",
+   "region": "us",
+   "location": "National",
+   "headline": "Postal Service raises international shipping prices 7.9 percent on average",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "about.usps.com",
+     "url": "https://about.usps.com/newsroom/national-releases/2026/1112-usps-recommends-shipping-price-adjustments-for-2027.htm"
+    }
+   ],
+   "officialSources": [
+    "https://www.federalregister.gov/documents/2026/11/30/2026-24269/international-competitive-services-product-and-price-changes"
+   ],
+   "summary": "A notice published today in the Federal Register raises prices for the Postal Service's main international package services by an average of 7.9 percent, effective Jan. 17, 2027. The 7.9 percent average applies to Priority Mail Express International, Priority Mail International, and First-Class Package International Service. It does not apply to ordinary letters. The Postal Service had previewed shipping adjustments in a Nov. 12 newsroom release; today's Federal Register notice is the formal publication. This edition did not find a major independent news write-up of the Nov. 30 notice this morning.",
+   "briefing": {
+    "quickFacts": [
+     "7.9 percent average increase for main international package services",
+     "Effective January 17, 2027",
+     "Does not apply to ordinary letters",
+     "Published in today's Federal Register"
+    ],
+    "notYetConfirmed": [
+     "How the increase will vary by destination or package size, beyond the stated average"
+    ],
+    "whatHappensNext": [
+     "The new prices take effect Jan. 17, 2027"
+    ]
+   }
+  }
+ ],
+ "audio": {
+  "url": "https://github.com/ljis-dot/ljiindustries-site/releases/download/briefed-2026-11-30/Briefed-2026-11-30-full-twohost.mp3",
+  "durationSeconds": 151.118,
+  "aiVoices": true,
+  "chapters": [
+   {
+    "storyId": null,
+    "title": null,
+    "start": 0.0,
+    "end": 4.269
+   },
+   {
+    "storyId": "congo-ebola",
+    "title": "Ebola deaths in Congo pass six thousand as vaccine trials begin",
+    "start": 4.269,
+    "end": 23.788
+   },
+   {
+    "storyId": "spain-election-results",
+    "title": "Spain's conservatives and Vox win a majority as S\u00e1nchez steps down",
+    "start": 23.788,
+    "end": 52.414
+   },
+   {
+    "storyId": "gaza-stabilization-force",
+    "title": "Israel approves a trial deployment of a Gaza stabilization force",
+    "start": 52.414,
+    "end": 76.233
+   },
+   {
+    "storyId": "iran-rial",
+    "title": "Iran's currency falls past three million rials to the dollar",
+    "start": 76.233,
+    "end": 98.46
+   },
+   {
+    "storyId": "hasan-execution",
+    "title": "Judge hears the Fort Hood shooter's bid to delay Thursday's execution",
+    "start": 98.46,
+    "end": 120.386
+   },
+   {
+    "storyId": "postal-international-prices",
+    "title": "Postal Service raises international shipping prices 7.9 percent on average",
+    "start": 120.386,
+    "end": 140.705
+   },
+   {
+    "storyId": null,
+    "title": "Close",
+    "start": 140.705,
+    "end": 151.08
+   }
+  ]
+ },
+ "video": {
+  "url": "/briefed/media/2026-11-30/Briefed-2026-11-30-web.mp4",
+  "durationSeconds": 151.08,
+  "aiVoices": true,
+  "chapters": [
+   {
+    "storyId": null,
+    "title": "Intro",
+    "start": 0.0,
+    "end": 4.269
+   },
+   {
+    "storyId": "congo-ebola",
+    "title": "Ebola deaths in Congo pass six thousand as vaccine trials begin",
+    "start": 4.269,
+    "end": 23.788
+   },
+   {
+    "storyId": "spain-election-results",
+    "title": "Spain's conservatives and Vox win a majority as S\u00e1nchez steps down",
+    "start": 23.788,
+    "end": 52.414
+   },
+   {
+    "storyId": "gaza-stabilization-force",
+    "title": "Israel approves a trial deployment of a Gaza stabilization force",
+    "start": 52.414,
+    "end": 76.233
+   },
+   {
+    "storyId": "iran-rial",
+    "title": "Iran's currency falls past three million rials to the dollar",
+    "start": 76.233,
+    "end": 98.46
+   },
+   {
+    "storyId": "hasan-execution",
+    "title": "Judge hears the Fort Hood shooter's bid to delay Thursday's execution",
+    "start": 98.46,
+    "end": 120.386
+   },
+   {
+    "storyId": "postal-international-prices",
+    "title": "Postal Service raises international shipping prices 7.9 percent on average",
+    "start": 120.386,
+    "end": 140.705
+   },
+   {
+    "storyId": null,
+    "title": "Close",
+    "start": 140.705,
+    "end": 151.08
+   }
+  ],
+  "poster": "/briefed/media/2026-11-30/Briefed-2026-11-30-poster.jpg"
+ }
+}
