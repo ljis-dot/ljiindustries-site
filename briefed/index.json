@@ -2,6 +2,13 @@
  "schemaVersion": 1,
  "editions": [
   {
+   "date": "2026-12-01",
+   "lead": "23 million under flood watch as Southern California storm hits",
+   "url": "/briefed/2026-12-01/",
+   "json": "/briefed/2026-12-01.json",
+   "hasAudio": true
+  },
+  {
    "date": "2026-11-30",
    "lead": "Ebola deaths in Congo pass six thousand as vaccine trials begin",
    "url": "/briefed/2026-11-30/",
