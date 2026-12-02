@@ -1,0 +1,308 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-12-02",
+ "generatedAt": "2026-12-02",
+ "stories": [
+  {
+   "id": "hormuz-oil-tugs",
+   "region": "world",
+   "location": "Strait of Hormuz",
+   "headline": "Oil tops $96 as Iran targets tugboats in Strait of Hormuz",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html"
+    },
+    {
+     "name": "Investing.com",
+     "url": "https://www.investing.com/news/commodities-news/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-5060200"
+    },
+    {
+     "name": "ukmto.org",
+     "url": "https://www.ukmto.org/-/media/ukmto/products/20261130-ukmto%5Fwarning%5F227-26.pdf"
+    },
+    {
+     "name": "news.bloomberglaw.com",
+     "url": "https://news.bloomberglaw.com/international-trade/iran-adds-tugs-to-hormuz-blacklist-as-pressure-on-shipping-grows"
+    },
+    {
+     "name": "bairdmaritime.com",
+     "url": "https://www.bairdmaritime.com/tugs/offshore-tugs-and-operations/iran-blacklists-hormuz-support-vessels"
+    }
+   ],
+   "officialSources": [],
+   "summary": "Brent crude futures were $96.06 a barrel at 1030 GMT Wednesday (5:30 a.m. ET) and $96.30 at 1105 GMT, up about 1.3 to 1.6 percent, after jumping more than $4 on Tuesday, CNBC and Reuters reported; U.S. benchmark West Texas Intermediate was about $87.43 to $87.70. Both contracts posted monthly losses in November. Iran's Persian Gulf Strait Authority said on Nov. 24 that it added 26 tugboats and offshore-support vessels to its list of banned ships, accusing them of helping vessels use the southern, Oman-side route without Iranian permission, Bloomberg Law and Baird Maritime reported; Bloomberg Law says the list now holds 266 vessels. The British military's maritime trade agency (UKMTO) warned in notice 227-26 that a tug was struck on the port side by an unknown projectile about 10 nautical miles northeast of Dibba, United Arab Emirates, on Nov. 28 at 2300 UTC (6 p.m. ET); no casualties or environmental impact were reported. Iran's Revolutionary Guards navy said three tankers struck sea mines in the strait on Tuesday and that two more tankers caught fire after striking mines Tuesday night, one near Oman's port of Khasab and one in the eastern part of the waterway, Reuters reported; the vessels were not named and the claim has not been independently verified. ING analysts said in a Wednesday note that the incidents support a higher risk premium but that they are unlikely to see significantly higher prices, because oil continues to flow from the Persian Gulf. For Americans, the link is gasoline and diesel prices.",
+   "briefing": {
+    "quickFacts": [
+     "Brent crude was about $96 a barrel Wednesday morning, up more than $4 on Tuesday",
+     "Iran added 26 tugs and support boats to its banned-ships list on Nov. 24; the list now holds 266 vessels, per Bloomberg Law",
+     "The British maritime agency reported a tug hit by an unknown projectile off the United Arab Emirates on Nov. 28; no casualties",
+     "For Americans, the link is gasoline and diesel prices"
+    ],
+    "notYetConfirmed": [
+     "The Revolutionary Guards' claim that five tankers hit mines Tuesday and Tuesday night; the vessels were not named",
+     "Who fired the projectile that hit the tug on Nov. 28"
+    ],
+    "whatHappensNext": [
+     "Whether Iran adds more service vessels to its list, and whether more ships are attacked; oil prices follow shipping news in the strait"
+    ]
+   },
+   "whyItMattersToUS": "The link for Americans is gasoline and diesel prices."
+  },
+  {
+   "id": "scotus-ar15-bans",
+   "region": "us",
+   "location": "Washington",
+   "headline": "Supreme Court hears AR-15 ban challenges affecting nearly a dozen states",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "SCOTUSblog",
+     "url": "https://www.scotusblog.com/2026/11/court-to-hear-major-gun-rights-case-on-whether-ar-15s-and-similar-semiautomatic-rifles-can-be-ba/"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-hears-major-gun-cases-challenging-bans-ar-15s-rcna610289"
+    },
+    {
+     "name": "Associated Press",
+     "url": "https://apnews.com/article/supreme-court-assault-weapons-bans-trump-administration-7371d9a97111adb88f681d051bdff427"
+    },
+    {
+     "name": "law.cornell.edu",
+     "url": "https://www.law.cornell.edu/supct/cert/25-238"
+    }
+   ],
+   "officialSources": [
+    "https://www.supremecourt.gov/oral_arguments/argument_transcript/2026"
+   ],
+   "summary": "The Supreme Court hears argument Wednesday, Dec. 2, in two consolidated cases, Khaya v. Cook County, Illinois (No. 25-238), and Grant v. Higgins (No. 25-566, Connecticut). The question presented is whether the Second and Fourteenth Amendments guarantee the right to possess AR-15-platform and similar semiautomatic rifles. The court allotted one hour in total for both cases; the court convenes at 10 a.m. ET. Cook County enacted its ban in 1993; Connecticut passed its law in the wake of the 2012 Sandy Hook shooting, SCOTUSblog reported. The Seventh and Second Circuits upheld the bans. The challengers argue that tens of millions of Americans own AR-15-style rifles for lawful purposes such as self-defense, hunting and target shooting, so they are \"in common use\" and cannot be banned. Cook County and Connecticut argue that AR-15s are unusually dangerous and that bans fit a historical tradition of regulating such weapons. NBC News reported that California, New York and eight other states, plus the District of Columbia, have similar bans that a ruling could affect; AP describes it as nearly a dozen states and several cities. It is the court's first major gun-rights test since its 2022 decision in New York State Rifle & Pistol Association v. Bruen. Checked before the argument began; no reporting from the bench was available yet. The court usually issues decisions by late June or early July.",
+   "briefing": {
+    "quickFacts": [
+     "Two consolidated cases, one hour of argument: Khaya v. Cook County and Grant v. Higgins",
+     "Nearly a dozen states, plus several cities, have bans a ruling could affect",
+     "Challengers: tens of millions of Americans own these rifles lawfully. Defenders: the rifles are unusually dangerous and fit a tradition of regulation",
+     "A decision is expected by early July"
+    ],
+    "notYetConfirmed": [
+     "How the justices lean; argument had not begun when this was written",
+     "Whether the court will reach the merits; on Nov. 24 it deferred Cook County's request to dismiss the case as moot until after argument"
+    ],
+    "whatHappensNext": [
+     "Argument at 10 a.m. ET Wednesday; the official transcript and audio are posted on the court's website the same day; a ruling is expected by early July"
+    ]
+   }
+  },
+  {
+   "id": "kharkiv-bus-station-strike",
+   "region": "world",
+   "location": "Ukraine",
+   "headline": "Russian strike on Kharkiv bus station kills 6, wounds 13",
+   "status": "reported-only",
+   "outlets": [
+    {
+     "name": "Associated Press",
+     "url": "https://apnews.com/article/russia-ukraine-war-kharkiv-attack-5f9fcd99992f6305a0a738c6a37637cc"
+    },
+    {
+     "name": "kyivpost.com",
+     "url": "https://www.kyivpost.com/post/91825"
+    },
+    {
+     "name": "hromadske.ua",
+     "url": "https://hromadske.ua/en/war/275364-russian-strike-hits-kharkiv-bus-station-killing-at-least-six"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.com/ukrainian/articles/cm2kl444jp8xo"
+    },
+    {
+     "name": "en.interfax.com.ua",
+     "url": "https://en.interfax.com.ua/news/general/1245803.html"
+    }
+   ],
+   "officialSources": [],
+   "summary": "A Russian strike hit the central bus station in Kharkiv, northeastern Ukraine, on Wednesday morning, killing six people and wounding 13, local officials said. Mayor Ihor Terekhov first reported the strike around 10:10 a.m. local time and said the weapon was a \"Banderol\" jet-powered drone-missile; the wounded count rose from 8 to 12 and then to 13 after the regional military administration head, Oleh Syniehubov, reported another injured person, Kyiv Post reported (AP's early report said 12 wounded). President Volodymyr Zelensky said the strike hit \"when many people were waiting to depart.\" Ukraine's State Emergency Service said the strike started a fire that damaged buses, cars and other structures, and Zelensky said a nearby residential high-rise was also damaged. Ukraine's Air Force said Russia launched 77 drones overnight and that 57 were shot down or suppressed. Kyiv Post counts at least 11 people killed across Ukraine on Wednesday, including in the Poltava and Dnipropetrovsk regions. For the U.S., NATO foreign ministers, including Secretary of State Marco Rubio, are meeting in Brussels on Wednesday on Russian missile and drone threats. The photo on the card is a file photo of the station, not a photo of the strike.",
+   "briefing": {
+    "quickFacts": [
+     "Six people were killed and 13 wounded at the central bus station, per local officials",
+     "The mayor said the weapon was a \"Banderol\" jet-powered drone-missile",
+     "Russia launched 77 drones overnight; Ukraine's Air Force says 57 were shot down or suppressed",
+     "NATO foreign ministers, including Secretary of State Marco Rubio, meet in Brussels today"
+    ],
+    "notYetConfirmed": [
+     "The final casualty count; the State Emergency Service said numbers were still being verified",
+     "Russia's account of the strike"
+    ],
+    "whatHappensNext": [
+     "Rescue and damage assessment in Kharkiv; the NATO foreign ministers' meeting in Brussels"
+    ]
+   },
+   "whyItMattersToUS": "NATO foreign ministers, including Secretary of State Marco Rubio, meet in Brussels today on Russian missile and drone threats."
+  },
+  {
+   "id": "cfpb-gao-enforcement",
+   "region": "us",
+   "location": "National",
+   "headline": "Consumer bureau opened 1 new enforcement case under new priorities, watchdog finds",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "legistorm.com",
+     "url": "https://www.legistorm.com/reports/view/gao/109678/Significant_Changes_to_Agency_Priorities_and_Workforce.html"
+    }
+   ],
+   "officialSources": [
+    "https://www.gao.gov/products/gao-27-108672"
+   ],
+   "summary": "The Consumer Financial Protection Bureau has initiated one enforcement action since implementing its new supervision and enforcement priorities, according to a Government Accountability Office report (GAO-27-108672) released Dec. 1. The bureau has historically started 8 to 56 enforcement actions a year. The report finds the bureau closed 83 percent of its ongoing examinations and dismissed or withdrew 57 percent of its enforcement cases, saying they were not aligned with its new priorities, and that it stopped joint examination and enforcement work with states. In 2026 the bureau proposed a reduction-in-force plan that would cut its workforce by 67 percent (1,152 full-time-equivalent employees); the plan is subject to ongoing litigation. Staff declined almost 40 percent (679 employees) between January 2025 and July 2026 through retirements and voluntary separations. Complaints about credit reporting rose more than 4,200 percent from 2018 to 2025. The bureau said its changes were designed to reduce regulatory burden and objected to what it called editorial bias; GAO says it stands by its facts. The bureau oversees consumer financial products such as mortgages, credit cards and student loans.",
+   "briefing": {
+    "quickFacts": [
+     "One new enforcement action since the bureau adopted its new priorities, versus 8 to 56 a year historically",
+     "83 percent of ongoing examinations closed; 57 percent of enforcement cases dismissed or withdrawn",
+     "A proposed 67 percent workforce cut is in litigation; staff already fell almost 40 percent",
+     "Credit-reporting complaints rose more than 4,200 percent from 2018 to 2025"
+    ],
+    "notYetConfirmed": [
+     "Whether the proposed workforce cut will go ahead; it is in litigation",
+     "The bureau did not answer GAO's questions on supervision trends"
+    ],
+    "whatHappensNext": [
+     "The litigation over the workforce cut; a plan to require all staff to work from headquarters is on hold pending review by a new Senate-confirmed director, per the report"
+    ]
+   }
+  },
+  {
+   "id": "minnesota-deportation-transfers",
+   "region": "us",
+   "location": "Minnesota",
+   "headline": "71% of immigrants flown out of Minnesota within 48 hours were deported",
+   "status": "reported-only",
+   "outlets": [
+    {
+     "name": "mprnews.org",
+     "url": "https://www.mprnews.org/story/2026/12/01/minnesota-ice-metro-surge-disappeared"
+    }
+   ],
+   "officialSources": [
+    "https://www.dhs.gov/news/2026/11/12/ice-breaks-records-fiscal-year-2026-most-arrests-and-deportations-agencys-history"
+   ],
+   "summary": "About 71 percent of immigrants swiftly sent out of Minnesota were deported, according to an analysis of Immigration and Customs Enforcement data, making them nearly twice as likely to be removed from the country as those who stayed in Minnesota. The finding comes from a monthslong joint investigation by The Marshall Project, the Minnesota Star Tribune, Sahan Journal, MPR News and ProPublica, published Dec. 1. Thousands of people were detained during Operation Metro Surge between last December and February; more than half were sent out of Minnesota within 48 hours of arrest. The outlets could identify only about one-third of the number of people the agency said it detained, because the government does not publish names; the analysis draws on anonymized data released to the Deportation Data Project, which the outlets call limited and incomplete. Asked about the findings, the Department of Homeland Security said in a statement that agents targeted public safety threats, did not pressure people to self-deport, and that every detainee had access to a lawyer. Separately, the department said in November that fiscal year 2026 brought record immigration arrests (more than 491,000) and deportations (483,200).",
+   "briefing": {
+    "quickFacts": [
+     "About 71 percent of those flown out of Minnesota within 48 hours were deported, nearly twice the rate for those held in the state",
+     "More than half of the thousands detained during Operation Metro Surge were moved out within 48 hours",
+     "The outlets could identify about a third of the people the agency said it detained",
+     "Homeland Security says agents targeted public safety threats and that every detainee had access to a lawyer"
+    ],
+    "notYetConfirmed": [
+     "The full number of people detained; the government has not released names or a complete list",
+     "Individual cases; the department asked for names and the outlets declined to provide them"
+    ],
+    "whatHappensNext": [
+     "No official next step had been announced as of this morning; the investigation's findings rest on limited, incomplete federal data"
+    ]
+   }
+  }
+ ],
+ "audio": {
+  "url": "https://github.com/ljis-dot/ljiindustries-site/releases/download/briefed-2026-12-02/Briefed-2026-12-02-full-twohost.mp3",
+  "durationSeconds": 154.41,
+  "aiVoices": true,
+  "chapters": [
+   {
+    "storyId": null,
+    "title": null,
+    "start": 0.0,
+    "end": 4.269
+   },
+   {
+    "storyId": "hormuz-oil-tugs",
+    "title": "Oil tops $96 as Iran targets tugboats in Strait of Hormuz",
+    "start": 4.269,
+    "end": 32.081
+   },
+   {
+    "storyId": "scotus-ar15-bans",
+    "title": "Supreme Court hears AR-15 ban challenges affecting nearly a dozen states",
+    "start": 32.081,
+    "end": 58.8
+   },
+   {
+    "storyId": "kharkiv-bus-station-strike",
+    "title": "Russian strike on Kharkiv bus station kills 6, wounds 13",
+    "start": 58.8,
+    "end": 89.06
+   },
+   {
+    "storyId": "cfpb-gao-enforcement",
+    "title": "Consumer bureau opened 1 new enforcement case under new priorities, watchdog finds",
+    "start": 89.06,
+    "end": 119.932
+   },
+   {
+    "storyId": "minnesota-deportation-transfers",
+    "title": "71% of immigrants flown out of Minnesota within 48 hours were deported",
+    "start": 119.932,
+    "end": 146.312
+   },
+   {
+    "storyId": null,
+    "title": "Close",
+    "start": 146.312,
+    "end": 154.377
+   }
+  ]
+ },
+ "video": {
+  "url": "/briefed/media/2026-12-02/Briefed-2026-12-02-web.mp4",
+  "durationSeconds": 154.377,
+  "aiVoices": true,
+  "chapters": [
+   {
+    "storyId": null,
+    "title": "Intro",
+    "start": 0.0,
+    "end": 4.269
+   },
+   {
+    "storyId": "hormuz-oil-tugs",
+    "title": "Oil tops $96 as Iran targets tugboats in Strait of Hormuz",
+    "start": 4.269,
+    "end": 32.081
+   },
+   {
+    "storyId": "scotus-ar15-bans",
+    "title": "Supreme Court hears AR-15 ban challenges affecting nearly a dozen states",
+    "start": 32.081,
+    "end": 58.8
+   },
+   {
+    "storyId": "kharkiv-bus-station-strike",
+    "title": "Russian strike on Kharkiv bus station kills 6, wounds 13",
+    "start": 58.8,
+    "end": 89.06
+   },
+   {
+    "storyId": "cfpb-gao-enforcement",
+    "title": "Consumer bureau opened 1 new enforcement case under new priorities, watchdog finds",
+    "start": 89.06,
+    "end": 119.932
+   },
+   {
+    "storyId": "minnesota-deportation-transfers",
+    "title": "71% of immigrants flown out of Minnesota within 48 hours were deported",
+    "start": 119.932,
+    "end": 146.312
+   },
+   {
+    "storyId": null,
+    "title": "Close",
+    "start": 146.312,
+    "end": 154.377
+   }
+  ],
+  "poster": "/briefed/media/2026-12-02/Briefed-2026-12-02-poster.jpg"
+ }
+}
