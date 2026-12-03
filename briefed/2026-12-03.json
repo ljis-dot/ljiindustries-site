@@ -1,0 +1,263 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-12-03",
+ "generatedAt": "2026-12-03",
+ "stories": [
+  {
+   "id": "school-meals-proposal",
+   "region": "us",
+   "location": "National",
+   "headline": "School meals for 30 million kids: more protein, less added sugar proposed",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "schoolnutrition.org",
+     "url": "https://schoolnutrition.org/sna-news/sna-responds-to-usda-proposed-rule-with-financial-reality-check/"
+    },
+    {
+     "name": "cspi.org",
+     "url": "https://www.cspi.org/statement/federal-nutrition-announcements-need-more-precision-investment"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html"
+    },
+    {
+     "name": "USA Today",
+     "url": "https://www.usatoday.com/story/news/health/2026/12/02/rfk-jr-usda-proposed-new-school-lunch-guidelines/93054630007/"
+    }
+   ],
+   "officialSources": [
+    "https://www.usda.gov/about-usda/news/press-releases/2026/12/02/usda-hhs-advance-president-trumps-maha-agenda-proposed-school-lunch-reforms-and-draft-definition",
+    "https://www.fns.usda.gov/schoolmeals/fr-120426"
+   ],
+   "summary": "Agriculture Secretary Brooke Rollins and Health and Human Services Secretary Robert F. Kennedy Jr. on Dec. 2 announced a proposed rule to change federal school meal standards, along with a draft research definition of ultraprocessed food. About 30 million children ate school lunch on an average day in fiscal 2025, according to Agriculture Department data. The proposed rule would require a protein food (meat or meat alternate) at school breakfast and increase protein at lunch, restrict non-nutritive sweeteners, prohibit deep-fat frying and partially fried foods in school meals, stop counting juice toward the fruit and vegetable components at school lunch and breakfast, and require all grains to be 100 percent whole grain by July 2029, according to the School Nutrition Association's summary. Weekly added-sugar limits would fall to less than 5 percent of calories at lunch and less than 8 percent at breakfast, phased in starting July 1, 2028, according to the rule. Whole and reduced-fat milk are already allowed again in school lunch under the Whole Milk for Healthy Kids Act, signed Jan. 14, 2026. \"More protein, more whole food, less added sugar, and fewer highly processed foods,\" Rollins said. The rule's own analysis estimates about $7.9 billion in costs over five years, with a range of $4.8 billion to $13 billion. The School Nutrition Association, which represents school meal staff, said the standards would worsen a financial crisis without more federal funding and asked for a 120-day comment period instead of 30. The Center for Science in the Public Interest called the rule's requirements \"unscientific and costly\" and said higher protein amounts for high school students are not supported by research. The draft ultraprocessed food definition is meant for research; it is not a ban or a label. The Consumer Brands Association said it lacks \"a credible scientific basis.\" The proposed rule is set for Federal Register publication Dec. 4, with comments due Jan. 4, 2027.",
+   "briefing": {
+    "quickFacts": [
+     "About 30 million kids eat school lunch on an average day",
+     "Protein would be required at breakfast; artificial sweeteners and deep-fat frying would be barred",
+     "Weekly added sugar would be capped below 5 percent of lunch calories and 8 percent of breakfast calories, starting in 2028",
+     "Whole milk is already allowed again under a January 2026 law"
+    ],
+    "notYetConfirmed": [
+     "The final shape of the rule, which can change after public comments",
+     "Whether Congress or the department adds money for schools to meet the new standards"
+    ],
+    "whatHappensNext": [
+     "Public comments are due Jan. 4, 2027; the department expects a final rule in time for some provisions in mid-2027, with others phased in"
+    ]
+   }
+  },
+  {
+   "id": "encryption-warning",
+   "region": "us",
+   "location": "National",
+   "headline": "Eight tech giants join National Security Agency: upgrade your encryption now",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/tech/tech-news/tech-giants-statement-upgrade-encryption-ai-advances-anthropic-nsa-rcna612556"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"
+    }
+   ],
+   "officialSources": [
+    "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+    "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+   ],
+   "summary": "Eight technology companies, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle, issued a joint statement late Wednesday urging organizations to move to post-quantum encryption standards as soon as possible, NBC News and Axios reported. It came after a Dec. 2 advisory from the National Security Agency telling owners and vendors of national security systems to \"immediately accelerate the transition to post-quantum cryptography.\" In a separate joint statement, the Office of the National Cyber Director, the National Security Agency and the Cybersecurity and Infrastructure Security Agency said American AI companies \"have disclosed discoveries that impact the security of some cryptography currently in use,\" and that their current assessment is that the advances \"do not present an immediate and widespread threat to that cryptography.\" Neither the agencies nor the companies have said what was discovered. Cloudflare chief executive Matthew Prince wrote on X, \"Do not ignore this. Do not underestimate it,\" and said people should \"assume anything that uses RSA or Elliptic Curve cryptography\" is affected. Anthropic separately said on Monday that mathematical findings involving its models \"do not have practical, real-world consequences for today's security systems\"; Prince said the two matters are \"completely separate things.\" Bitcoin fell as much as 11 percent, to a low of about $52,077, its lowest since August 2024, CNBC reported, citing CoinMetrics. A June executive order (14412) had already directed agencies to speed the move to post-quantum cryptography.",
+   "briefing": {
+    "quickFacts": [
+     "Eight companies backed the warning: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle",
+     "The National Security Agency advised an immediate move to post-quantum standards for national security systems",
+     "Federal cyber officials say there is no \"immediate and widespread threat\" to the cryptography in question",
+     "Bitcoin fell as much as 11 percent early Thursday, CNBC reported"
+    ],
+    "notYetConfirmed": [
+     "What the AI companies discovered, and which systems are affected; officials have not disclosed details",
+     "Cloudflare's chief executive says to assume RSA and elliptic curve cryptography are affected; the agencies have not named specific standards"
+    ],
+    "whatHappensNext": [
+     "Cloudflare and other companies are expected to announce further steps; watch for firm timelines and any new details about the discoveries"
+    ]
+   }
+  },
+  {
+   "id": "shutdown-iran-war-funding",
+   "region": "us",
+   "location": "Washington",
+   "headline": "Shutdown deadline Dec. 11: senators weigh limits on Iran war funding",
+   "status": "reported-only",
+   "outlets": [
+    {
+     "name": "breakingdefense.com",
+     "url": "https://breakingdefense.com/2026/12/senate-democrats-propose-adding-iran-war-funding-restrictions-to-cr/"
+    },
+    {
+     "name": "Politico",
+     "url": "https://www.politico.com/news/2026/12/02/iran-war-funding-government-shutdown-01190675"
+    },
+    {
+     "name": "The Hill",
+     "url": "https://thehill.com/homenews/senate/6252417-democrats-republicans-negotiate-cr/"
+    },
+    {
+     "name": "Roll Call",
+     "url": "https://rollcall.com/2026/12/01/iran-war-divergent-funding-plans-cloud-year-end-spending-deal/"
+    }
+   ],
+   "officialSources": [],
+   "summary": "Federal government funding runs out Dec. 11. Democratic Sens. Tammy Duckworth of Illinois, Tim Kaine of Virginia and Jeff Merkley of Oregon have proposed an amendment to a stopgap funding bill that would bar its money from being used \"to fund the use of force in or against Iran\" until Congress authorizes force against Iran, with exceptions if Iran attacks U.S. personnel or facilities, Breaking Defense reported. Roll Call reported that exceptions also cover evacuating U.S. citizens, intelligence activities and some \"non-operational support.\" The amendment would also require readiness reports every 45 days for a year. Republicans are weighing it in exchange for emergency money to replenish munitions, Politico and The Hill reported. Senate Majority Leader John Thune said Republicans are \"looking at it,\" and Sen. John Kennedy, a Republican appropriator, told reporters, \"We can live with it.\" Senate Armed Services Chairman Roger Wicker said the language \"needs more work.\" Leaders are also considering attaching the yearly defense policy bill to the stopgap. These are negotiations, not a deal.",
+   "briefing": {
+    "quickFacts": [
+     "Government funding runs out Dec. 11",
+     "The amendment would bar stopgap money for force against Iran unless Congress authorizes it, with self-defense exceptions",
+     "Republicans are weighing it against emergency money to refill munitions stockpiles",
+     "Leaders may attach the yearly defense policy bill to the stopgap"
+    ],
+    "notYetConfirmed": [
+     "Whether Republican and Democratic leaders agree on the amendment's wording and the size of any munitions money",
+     "Whether the defense policy bill rides on the stopgap"
+    ],
+    "whatHappensNext": [
+     "Senators have until Dec. 11 to pass a stopgap and avoid a partial shutdown; it needs 60 votes in the Senate"
+    ]
+   }
+  },
+  {
+   "id": "permitting-overhaul",
+   "region": "us",
+   "location": "Washington",
+   "headline": "Permitting overhaul clears Congress 249-176; Trump set to sign today",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/congress/house-passes-major-energy-projects-infrastructure-permitting-reform-rcna612247"
+    },
+    {
+     "name": "Roll Call",
+     "url": "https://rollcall.com/2026/12/01/permitting-overhaul-package-on-way-to-trumps-desk"
+    },
+    {
+     "name": "Associated Press",
+     "url": "https://apnews.com/article/trump-energy-projects-permitting-bill-e36c563b6bb8bdb4d8a090db4729a2bc"
+    }
+   ],
+   "officialSources": [
+    "https://www.congress.gov/bill/119th-congress/house-bill/2347/all-actions",
+    "https://www.whitehouse.gov/releases/2026/12/most-significant-bipartisan-victory-in-decades-congress-sends-landmark-permitting-reform-to-president-trumps-desk/"
+   ],
+   "summary": "The House on Tuesday, Dec. 1, voted 249-176 to agree to the Senate's version of H.R. 2347, the Bipartisan American Affordability and Jobs Act of 2026, clearing it for President Trump, according to Congress.gov. NBC News reported that 202 Republicans, 46 Democrats and one independent voted yes; Roll Call reported 11 Republicans voted no. The Senate passed it 62-33 on Nov. 19. A White House official said Trump will sign it Thursday at the Interior Department, Reuters and AP reported; the president's schedule lists remarks there at 2:15 p.m. ET. The bill, written by Sens. Shelley Moore Capito, R-W.Va., Sheldon Whitehouse, D-R.I., Mike Lee, R-Utah, and Martin Heinrich, D-N.M., streamlines environmental review and permitting under the National Environmental Policy Act, Clean Water Act, National Historic Preservation Act and Endangered Species Act for projects including pipelines, power plants, transmission lines and housing. It sets a 150-day limit for lawsuits challenging environmental reviews, changes the Federal Power Act to ease construction of large interstate transmission lines with cost protections for other ratepayers, requires data center developers to pay for the grid upgrades their projects need, and limits a future administration's ability to reconsider permits already granted, Roll Call reported. The White House called it the \"most significant bipartisan victory in decades\" and says it will unlock more than $1 trillion in projects; that figure is the administration's. Opponents included Sen. Jeff Merkley, D-Ore., who objected that amendments were not considered; Republican Sens. Josh Hawley and Mike Rounds, who voted no over eminent domain for power lines; House Democratic leaders, who said it \"guts\" the National Environmental Policy Act and undermines tribal sovereignty; and environmental groups including the Natural Resources Defense Council and the League of Conservation Voters. The Native American Rights Fund said it would weaken protections for sacred places.",
+   "briefing": {
+    "quickFacts": [
+     "The House cleared the bill 249-176 on Dec. 1; the Senate passed it 62-33 on Nov. 19",
+     "46 House Democrats voted yes and 11 House Republicans voted no",
+     "Lawsuits against a project's environmental review would have to be filed within 150 days",
+     "Data center developers would pay for the grid upgrades their projects need"
+    ],
+    "notYetConfirmed": [
+     "The signing: the White House says the president will sign it Thursday; it is not law until he does",
+     "The White House estimate of more than $1 trillion in unlocked projects"
+    ],
+    "whatHappensNext": [
+     "Trump is scheduled to speak at the Interior Department at 2:15 p.m. ET; sponsors are looking at attaching unpassed changes, including on eminent domain and historic preservation, to the year-end funding bill"
+    ]
+   }
+  }
+ ],
+ "audio": {
+  "url": "https://github.com/ljis-dot/ljiindustries-site/releases/download/briefed-2026-12-03/Briefed-2026-12-03-full-twohost.mp3",
+  "durationSeconds": 160.967,
+  "aiVoices": true,
+  "chapters": [
+   {
+    "storyId": null,
+    "title": null,
+    "start": 0.0,
+    "end": 4.259
+   },
+   {
+    "storyId": "school-meals-proposal",
+    "title": "School meals for 30 million kids: more protein, less added sugar proposed",
+    "start": 4.259,
+    "end": 44.219
+   },
+   {
+    "storyId": "encryption-warning",
+    "title": "Eight tech giants join National Security Agency: upgrade your encryption now",
+    "start": 44.219,
+    "end": 83.398
+   },
+   {
+    "storyId": "shutdown-iran-war-funding",
+    "title": "Shutdown deadline Dec. 11: senators weigh limits on Iran war funding",
+    "start": 83.398,
+    "end": 116.517
+   },
+   {
+    "storyId": "permitting-overhaul",
+    "title": "Permitting overhaul clears Congress 249-176; Trump set to sign today",
+    "start": 116.517,
+    "end": 152.51
+   },
+   {
+    "storyId": null,
+    "title": "Close",
+    "start": 152.51,
+    "end": 160.915
+   }
+  ]
+ },
+ "video": {
+  "url": "/briefed/media/2026-12-03/Briefed-2026-12-03-web.mp4",
+  "durationSeconds": 160.915,
+  "aiVoices": true,
+  "chapters": [
+   {
+    "storyId": null,
+    "title": "Intro",
+    "start": 0.0,
+    "end": 4.259
+   },
+   {
+    "storyId": "school-meals-proposal",
+    "title": "School meals for 30 million kids: more protein, less added sugar proposed",
+    "start": 4.259,
+    "end": 44.219
+   },
+   {
+    "storyId": "encryption-warning",
+    "title": "Eight tech giants join National Security Agency: upgrade your encryption now",
+    "start": 44.219,
+    "end": 83.398
+   },
+   {
+    "storyId": "shutdown-iran-war-funding",
+    "title": "Shutdown deadline Dec. 11: senators weigh limits on Iran war funding",
+    "start": 83.398,
+    "end": 116.517
+   },
+   {
+    "storyId": "permitting-overhaul",
+    "title": "Permitting overhaul clears Congress 249-176; Trump set to sign today",
+    "start": 116.517,
+    "end": 152.51
+   },
+   {
+    "storyId": null,
+    "title": "Close",
+    "start": 152.51,
+    "end": 160.915
+   }
+  ],
+  "poster": "/briefed/media/2026-12-03/Briefed-2026-12-03-poster.jpg"
+ }
+}
