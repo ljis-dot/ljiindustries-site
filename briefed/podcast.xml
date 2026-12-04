@@ -6,7 +6,7 @@
     <language>en-us</language>
     <copyright>Briefed News</copyright>
     <description>The day's top US news in about two minutes, facts only, every story checked against at least two outlets. Full edition and sources at ljiindustries.com/briefed.</description>
-    <lastBuildDate>Thu, 03 Dec 2026 07:00:00 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 07:00:00 -0500</lastBuildDate>
     <atom:link href="https://ljiindustries.com/briefed/podcast.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://ljiindustries.com/briefed/podcast-cover.jpg</url>
@@ -25,6 +25,18 @@
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Briefed · Fri, Dec 4: Unemployment claims drop to 181,000, lowest since 1969</title>
+      <description>Americans filed 181,000 new unemployment claims in the week ended Nov. 28, the fewest since May 1969, the Labor Department says; economists expected 195,000, and the Thanksgiving holiday likely exaggerated the drop. The November jobs report is due Friday at 8:30 a.m. ET. Nvidia chief executive Jensen Huang told the Senate Banking Committee under oath that computers containing Nvidia chips are being smuggled; he said the company has not sold restricted chips to customers it believed were diverting them. Republican Chairman Tim Scott and Democrat Elizabeth Warren both pressed him; he faces a classified House hearing Dec. 9. The Federal Emergency Management Agency denied New Mexico's request for disaster aid after record October flooding that killed three people and damaged 836 properties in San Juan County, 72 destroyed; the governor's office says the letter gave no reason beyond 'not warranted,' and the state will appeal. The Army set Fort Hood gunman Nidal Hasan's firing-squad execution for Saturday at 1 p.m. Central after an appeals court lifted a stay; his final Supreme Court request is pending. The 2009 attack killed 13 people. A U.S.-led international force says up to 500 troops from countries including Morocco, Kosovo and Albania will deploy to Rafah in Gaza within 60 days, a first step in President Trump's Gaza plan; no American troops will enter Gaza. Sources: Labor Department, AP, Reuters, Bloomberg Law, CNBC, Senate Banking Committee, NPR, Office of the New Mexico Governor, San Juan County, KRQE, Supreme Court docket, SCOTUSblog, BBC, AFP, Al Jazeera, The Guardian. Full edition and sources: ljiindustries.com/briefed/2026-12-04/</description>
+      <link>https://ljiindustries.com/briefed/2026-12-04/</link>
+      <guid isPermaLink="false">briefed-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 07:00:00 -0500</pubDate>
+      <enclosure url="https://ljiindustries.com/briefed/2026-12-04/Briefed-2026-12-04.mp3" length="3050101" type="audio/mpeg"/>
+      <itunes:title>Briefed · Fri, Dec 4: Unemployment claims drop to 181,000, lowest since 1969</itunes:title>
+      <itunes:author>Briefed News</itunes:author>
+      <itunes:duration>2:32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Briefed · Thu, Dec 3: School meals for 30 million kids: more protein, less added sugar proposed</title>
       <description>About 30 million kids eat school lunch, and the Agriculture Department and Health and Human Services have proposed new school meal rules: protein at breakfast, no artificial sweeteners or deep-fat frying, juice no longer counted as fruit, and added sugar capped below 5 percent of weekly lunch calories and 8 percent at breakfast starting in 2028. Officials say it puts more real food on children's plates; the School Nutrition Association warns of costs, and the Center for Science in the Public Interest calls parts of it unscientific. Comments are due Jan. 4. Eight tech companies, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle, joined the National Security Agency in urging organizations to move to post-quantum encryption now. Federal cyber officials say AI companies disclosed discoveries that impact the security of some cryptography currently in use; they have not said what was found and say there is no immediate and widespread threat. Bitcoin fell as much as 11 percent early Thursday. Government funding runs out Dec. 11, and senators are negotiating an amendment from Sens. Tammy Duckworth, Tim Kaine and Jeff Merkley that would bar stopgap money for force against Iran unless Congress authorizes it. Republicans are weighing it against emergency money to refill munitions; these are talks, not a deal. The House voted 249-176 on Tuesday to clear the Bipartisan American Affordability and Jobs Act, a permitting overhaul the Senate passed 62-33; President Trump is set to sign it today. It speeds environmental reviews, sets a 150-day limit on lawsuits and makes data centers pay for their grid upgrades. Supporters call it a rare bipartisan win; environmental and tribal groups say it weakens protections. Sources: Agriculture Department, School Nutrition Association, Center for Science in the Public Interest, USA Today, National Security Agency, Cybersecurity and Infrastructure Security Agency, NBC News, Axios, CNBC, Breaking Defense, Politico, The Hill, Roll Call, Congress.gov, the White House, AP. Full edition and sources: ljiindustries.com/briefed/2026-12-03/</description>

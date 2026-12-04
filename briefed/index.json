@@ -2,6 +2,13 @@
  "schemaVersion": 1,
  "editions": [
   {
+   "date": "2026-12-04",
+   "lead": "Unemployment claims drop to 181,000, lowest since 1969",
+   "url": "/briefed/2026-12-04/",
+   "json": "/briefed/2026-12-04.json",
+   "hasAudio": true
+  },
+  {
    "date": "2026-12-03",
    "lead": "School meals for 30 million kids: more protein, less added sugar proposed",
    "url": "/briefed/2026-12-03/",

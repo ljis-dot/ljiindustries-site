@@ -1,263 +1,306 @@
 {
  "schemaVersion": 1,
- "date": "2026-12-03",
- "generatedAt": "2026-12-03",
+ "date": "2026-12-04",
+ "generatedAt": "2026-12-04",
  "stories": [
   {
-   "id": "school-meals-proposal",
+   "id": "jobless-claims-low",
    "region": "us",
    "location": "National",
-   "headline": "School meals for 30 million kids: more protein, less added sugar proposed",
+   "headline": "Unemployment claims drop to 181,000, lowest since 1969",
    "status": "sourced",
    "outlets": [
     {
-     "name": "schoolnutrition.org",
-     "url": "https://schoolnutrition.org/sna-news/sna-responds-to-usda-proposed-rule-with-financial-reality-check/"
+     "name": "Associated Press",
+     "url": "https://apnews.com/article/jobs-layoffs-economy-consumers-e4f86442b550736793527887f84f4cbb"
     },
     {
-     "name": "cspi.org",
-     "url": "https://www.cspi.org/statement/federal-nutrition-announcements-need-more-precision-investment"
+     "name": "Investing.com",
+     "url": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-decline-further-5064579"
+    },
+    {
+     "name": "news.bloomberglaw.com",
+     "url": "https://news.bloomberglaw.com/daily-labor-report/us-jobless-claims-drop-to-lowest-since-1960s-in-holiday-week-2"
     },
     {
      "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html"
-    },
-    {
-     "name": "USA Today",
-     "url": "https://www.usatoday.com/story/news/health/2026/12/02/rfk-jr-usda-proposed-new-school-lunch-guidelines/93054630007/"
+     "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html"
     }
    ],
    "officialSources": [
-    "https://www.usda.gov/about-usda/news/press-releases/2026/12/02/usda-hhs-advance-president-trumps-maha-agenda-proposed-school-lunch-reforms-and-draft-definition",
-    "https://www.fns.usda.gov/schoolmeals/fr-120426"
+    "https://oui.doleta.gov/press/2026/120326.pdf"
    ],
-   "summary": "Agriculture Secretary Brooke Rollins and Health and Human Services Secretary Robert F. Kennedy Jr. on Dec. 2 announced a proposed rule to change federal school meal standards, along with a draft research definition of ultraprocessed food. About 30 million children ate school lunch on an average day in fiscal 2025, according to Agriculture Department data. The proposed rule would require a protein food (meat or meat alternate) at school breakfast and increase protein at lunch, restrict non-nutritive sweeteners, prohibit deep-fat frying and partially fried foods in school meals, stop counting juice toward the fruit and vegetable components at school lunch and breakfast, and require all grains to be 100 percent whole grain by July 2029, according to the School Nutrition Association's summary. Weekly added-sugar limits would fall to less than 5 percent of calories at lunch and less than 8 percent at breakfast, phased in starting July 1, 2028, according to the rule. Whole and reduced-fat milk are already allowed again in school lunch under the Whole Milk for Healthy Kids Act, signed Jan. 14, 2026. \"More protein, more whole food, less added sugar, and fewer highly processed foods,\" Rollins said. The rule's own analysis estimates about $7.9 billion in costs over five years, with a range of $4.8 billion to $13 billion. The School Nutrition Association, which represents school meal staff, said the standards would worsen a financial crisis without more federal funding and asked for a 120-day comment period instead of 30. The Center for Science in the Public Interest called the rule's requirements \"unscientific and costly\" and said higher protein amounts for high school students are not supported by research. The draft ultraprocessed food definition is meant for research; it is not a ban or a label. The Consumer Brands Association said it lacks \"a credible scientific basis.\" The proposed rule is set for Federal Register publication Dec. 4, with comments due Jan. 4, 2027.",
+   "summary": "Initial claims for state unemployment benefits fell by 10,000 to a seasonally adjusted 181,000 in the week ended Nov. 28, the Labor Department reported Thursday, the lowest reading since May 1969. The prior week was revised up to 191,000. Economists polled by Reuters had expected 195,000. The four-week moving average, which smooths out weekly swings, fell 2,500 to 194,000. Reuters and Bloomberg noted the Thanksgiving holiday likely exaggerated the drop, since claims are volatile around holidays, but claims have run low since mid-July, which AP described as a sign that layoffs remain scarce. Continuing claims, a gauge of people still receiving benefits, rose 44,000 to 1.73 million in the week ended Nov. 21. Separately, outplacement firm Challenger, Gray & Christmas said announced layoffs jumped 71 percent in November to 75,321, though planned job cuts for the year are down 41 percent from the same period of 2025. Some economists say low claims partly reflect a smaller labor force amid the immigration crackdown and retirements, Reuters reported. The Labor Department's November jobs report is due Friday at 8:30 a.m. ET; economists expect about 86,000 jobs added and unemployment at 4.1 percent, CNBC reported.",
    "briefing": {
     "quickFacts": [
-     "About 30 million kids eat school lunch on an average day",
-     "Protein would be required at breakfast; artificial sweeteners and deep-fat frying would be barred",
-     "Weekly added sugar would be capped below 5 percent of lunch calories and 8 percent of breakfast calories, starting in 2028",
-     "Whole milk is already allowed again under a January 2026 law"
+     "181,000 new claims in the week ended Nov. 28, the fewest since May 1969",
+     "Economists had expected 195,000; the four-week average fell to 194,000",
+     "Continuing claims rose to 1.73 million",
+     "Announced layoffs rose 71 percent in November, Challenger, Gray & Christmas said"
     ],
     "notYetConfirmed": [
-     "The final shape of the rule, which can change after public comments",
-     "Whether Congress or the department adds money for schools to meet the new standards"
+     "How much of the drop is a Thanksgiving-week quirk; next week's figure will show whether it holds"
     ],
     "whatHappensNext": [
-     "Public comments are due Jan. 4, 2027; the department expects a final rule in time for some provisions in mid-2027, with others phased in"
+     "The November jobs report comes out Friday at 8:30 a.m. ET; the next weekly claims report is Thursday, Dec. 10"
     ]
    }
   },
   {
-   "id": "encryption-warning",
-   "region": "us",
-   "location": "National",
-   "headline": "Eight tech giants join National Security Agency: upgrade your encryption now",
-   "status": "sourced",
-   "outlets": [
-    {
-     "name": "NBC News",
-     "url": "https://www.nbcnews.com/tech/tech-news/tech-giants-statement-upgrade-encryption-ai-advances-anthropic-nsa-rcna612556"
-    },
-    {
-     "name": "Axios",
-     "url": "https://www.axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"
-    }
-   ],
-   "officialSources": [
-    "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-    "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
-   ],
-   "summary": "Eight technology companies, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle, issued a joint statement late Wednesday urging organizations to move to post-quantum encryption standards as soon as possible, NBC News and Axios reported. It came after a Dec. 2 advisory from the National Security Agency telling owners and vendors of national security systems to \"immediately accelerate the transition to post-quantum cryptography.\" In a separate joint statement, the Office of the National Cyber Director, the National Security Agency and the Cybersecurity and Infrastructure Security Agency said American AI companies \"have disclosed discoveries that impact the security of some cryptography currently in use,\" and that their current assessment is that the advances \"do not present an immediate and widespread threat to that cryptography.\" Neither the agencies nor the companies have said what was discovered. Cloudflare chief executive Matthew Prince wrote on X, \"Do not ignore this. Do not underestimate it,\" and said people should \"assume anything that uses RSA or Elliptic Curve cryptography\" is affected. Anthropic separately said on Monday that mathematical findings involving its models \"do not have practical, real-world consequences for today's security systems\"; Prince said the two matters are \"completely separate things.\" Bitcoin fell as much as 11 percent, to a low of about $52,077, its lowest since August 2024, CNBC reported, citing CoinMetrics. A June executive order (14412) had already directed agencies to speed the move to post-quantum cryptography.",
-   "briefing": {
-    "quickFacts": [
-     "Eight companies backed the warning: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle",
-     "The National Security Agency advised an immediate move to post-quantum standards for national security systems",
-     "Federal cyber officials say there is no \"immediate and widespread threat\" to the cryptography in question",
-     "Bitcoin fell as much as 11 percent early Thursday, CNBC reported"
-    ],
-    "notYetConfirmed": [
-     "What the AI companies discovered, and which systems are affected; officials have not disclosed details",
-     "Cloudflare's chief executive says to assume RSA and elliptic curve cryptography are affected; the agencies have not named specific standards"
-    ],
-    "whatHappensNext": [
-     "Cloudflare and other companies are expected to announce further steps; watch for firm timelines and any new details about the discoveries"
-    ]
-   }
-  },
-  {
-   "id": "shutdown-iran-war-funding",
+   "id": "nvidia-smuggling-testimony",
    "region": "us",
    "location": "Washington",
-   "headline": "Shutdown deadline Dec. 11: senators weigh limits on Iran war funding",
-   "status": "reported-only",
+   "headline": "Nvidia chief tells senators chips are being smuggled",
+   "status": "sourced",
    "outlets": [
     {
-     "name": "breakingdefense.com",
-     "url": "https://breakingdefense.com/2026/12/senate-democrats-propose-adding-iran-war-funding-restrictions-to-cr/"
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing"
     },
     {
-     "name": "Politico",
-     "url": "https://www.politico.com/news/2026/12/02/iran-war-funding-government-shutdown-01190675"
+     "name": "Reuters",
+     "url": "https://www.reuters.com/5f374b32b07b/world/china/takeaways-nvidia-ceo-jensen-huangs-grilling-by-us-senators-2026-12-03/"
     },
     {
-     "name": "The Hill",
-     "url": "https://thehill.com/homenews/senate/6252417-democrats-republicans-negotiate-cr/"
+     "name": "aa.com.tr",
+     "url": "https://aa.com.tr/en/world/morning-briefing-dec-4-2026/4147370"
+    }
+   ],
+   "officialSources": [
+    "https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf"
+   ],
+   "summary": "Nvidia chief executive Jensen Huang, reinstated last month after resigning Nov. 12, testified under oath to the Senate Banking Committee on Thursday. Asked by Chairman Tim Scott, R-S.C., whether chip smuggling is happening, Huang said, \"Regretfully, I do believe that computers are being smuggled with our chips in it,\" Anadolu and other outlets reported. In his written statement, Huang said Nvidia has not sold \"any restricted chips\" to any customer it believed was diverting or would divert them to China, that it will keep investigating and cooperating with inquiries about Megaspeed, the company where Alice Huang worked (Megaspeed denies wrongdoing), and that \"no company alone can stop smuggling.\" Scott told him, \"you can be part of the cleanup crew or the cover-up crew.\" Ranking member Elizabeth Warren, D-Mass., called it \"a huge national security scandal and a huge corruption scandal.\" NPR reported, citing a person familiar with the matter, that the Justice Department has subpoenaed Nvidia in export-control investigations and that the company is cooperating and is not viewed as a target. The House Intelligence Committee has asked Huang to appear at a classified hearing Dec. 9, and Commerce Secretary Howard Lutnick is set to testify behind closed doors to the Senate Banking Committee Dec. 17.",
+   "briefing": {
+    "quickFacts": [
+     "Huang, under oath: computers with Nvidia chips \"are being smuggled\"",
+     "He says Nvidia did not knowingly sell restricted chips to diverters",
+     "Lawmakers of both parties questioned him sharply",
+     "Justice Department subpoenas reported; Nvidia not viewed as a target, NPR reported"
+    ],
+    "notYetConfirmed": [
+     "The scope of the Justice Department investigations, which have not been announced publicly"
+    ],
+    "whatHappensNext": [
+     "Classified House Intelligence hearing Dec. 9; Lutnick before Senate Banking Dec. 17"
+    ]
+   }
+  },
+  {
+   "id": "new-mexico-flood-aid-denied",
+   "region": "us",
+   "location": "New Mexico",
+   "headline": "New Mexico denied federal flood aid; 72 properties destroyed",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "forth.news",
+     "url": "https://www.forth.news/lists/nmgov/ChfG3t6oQ5NW4yQgsPtN6"
     },
     {
-     "name": "Roll Call",
-     "url": "https://rollcall.com/2026/12/01/iran-war-divergent-funding-plans-cloud-year-end-spending-deal/"
+     "name": "ksje.com",
+     "url": "https://www.ksje.com/news/local-news/county-to-appeal-federal-disaster-aid-denial/"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/04/nx-s1-6047507/fema-denies-new-mexicos-request-for-recovery-help-after-historic-flash-floods"
+    },
+    {
+     "name": "krqe.com",
+     "url": "https://www.krqe.com/news/new-mexico/fema-rejects-new-mexicos-request-related-to-late-october-flooding/"
     }
    ],
    "officialSources": [],
-   "summary": "Federal government funding runs out Dec. 11. Democratic Sens. Tammy Duckworth of Illinois, Tim Kaine of Virginia and Jeff Merkley of Oregon have proposed an amendment to a stopgap funding bill that would bar its money from being used \"to fund the use of force in or against Iran\" until Congress authorizes force against Iran, with exceptions if Iran attacks U.S. personnel or facilities, Breaking Defense reported. Roll Call reported that exceptions also cover evacuating U.S. citizens, intelligence activities and some \"non-operational support.\" The amendment would also require readiness reports every 45 days for a year. Republicans are weighing it in exchange for emergency money to replenish munitions, Politico and The Hill reported. Senate Majority Leader John Thune said Republicans are \"looking at it,\" and Sen. John Kennedy, a Republican appropriator, told reporters, \"We can live with it.\" Senate Armed Services Chairman Roger Wicker said the language \"needs more work.\" Leaders are also considering attaching the yearly defense policy bill to the stopgap. These are negotiations, not a deal.",
+   "summary": "The Federal Emergency Management Agency on Dec. 2 denied New Mexico's request for a major disaster declaration for severe storms, a tornado and flooding from Oct. 22 to 30, rejecting individual assistance for households, public assistance and statewide hazard mitigation, according to Gov. Michelle Lujan Grisham's office. The governor's office said FEMA Administrator Cameron Hamilton's one-page letter stated only that \"supplemental federal assistance under the Stafford Act is not warranted\" based on \"all the information available.\" The storms brought record flooding on the San Juan River; the state says 200 to 300 people were rescued in San Juan County, three people died when floodwaters swept a vehicle away in Santa Fe County, and recovery will cost $200 million to $300 million. San Juan County reports 836 damaged properties, 72 of them destroyed and 388 with major damage, not counting the Navajo Nation portion of the county, and more than $100 million in damage. A separate request for September flooding and Hurricane Polo was partly approved for public infrastructure repair. Lujan Grisham, a Democrat, called the denial \"outrageous\" and criticized the administration's spending priorities. The state says it will appeal within the 30 days federal rules allow. National coverage has been limited; NPR reported on the recovery Friday.",
    "briefing": {
     "quickFacts": [
-     "Government funding runs out Dec. 11",
-     "The amendment would bar stopgap money for force against Iran unless Congress authorizes it, with self-defense exceptions",
-     "Republicans are weighing it against emergency money to refill munitions stockpiles",
-     "Leaders may attach the yearly defense policy bill to the stopgap"
+     "All three October aid requests were denied",
+     "836 properties damaged in San Juan County, 72 destroyed",
+     "Three people died; 200 to 300 were rescued",
+     "The state estimates $200 million to $300 million in recovery costs"
     ],
     "notYetConfirmed": [
-     "Whether Republican and Democratic leaders agree on the amendment's wording and the size of any munitions money",
-     "Whether the defense policy bill rides on the stopgap"
+     "The federal government's reasons; the letter gave none beyond \"not warranted\""
     ],
     "whatHappensNext": [
-     "Senators have until Dec. 11 to pass a stopgap and avoid a partial shutdown; it needs 60 votes in the Senate"
+     "New Mexico will appeal within 30 days through FEMA Region 6 with more damage documentation; San Juan County leaders are writing to President Trump"
     ]
    }
   },
   {
-   "id": "permitting-overhaul",
+   "id": "fort-hood-execution",
    "region": "us",
-   "location": "Washington",
-   "headline": "Permitting overhaul clears Congress 249-176; Trump set to sign today",
+   "location": "Texas",
+   "headline": "Fort Hood gunman faces firing squad Saturday; 13 were killed",
    "status": "sourced",
    "outlets": [
     {
-     "name": "NBC News",
-     "url": "https://www.nbcnews.com/politics/congress/house-passes-major-energy-projects-infrastructure-permitting-reform-rcna612247"
+     "name": "SCOTUSblog",
+     "url": "https://www.scotusblog.com/2026/12/fort-hood-shooter-asks-supreme-court-to-put-his-execution-on-hold/"
     },
     {
-     "name": "Roll Call",
-     "url": "https://rollcall.com/2026/12/01/permitting-overhaul-package-on-way-to-trumps-desk"
+     "name": "BBC",
+     "url": "https://www.bbc.com/news/articles/cm3rg7gpewl7o"
     },
     {
      "name": "Associated Press",
-     "url": "https://apnews.com/article/trump-energy-projects-permitting-bill-e36c563b6bb8bdb4d8a090db4729a2bc"
+     "url": "https://apnews.com/article/fort-hood-nidal-hasan-army-execution-shooter-2c648854425bc0e9068c92f7b7f77ddc"
     }
    ],
    "officialSources": [
-    "https://www.congress.gov/bill/119th-congress/house-bill/2347/all-actions",
-    "https://www.whitehouse.gov/releases/2026/12/most-significant-bipartisan-victory-in-decades-congress-sends-landmark-permitting-reform-to-president-trumps-desk/"
+    "https://www.supremecourt.gov/docket/docketfiles/html/public/26A785.html"
    ],
-   "summary": "The House on Tuesday, Dec. 1, voted 249-176 to agree to the Senate's version of H.R. 2347, the Bipartisan American Affordability and Jobs Act of 2026, clearing it for President Trump, according to Congress.gov. NBC News reported that 202 Republicans, 46 Democrats and one independent voted yes; Roll Call reported 11 Republicans voted no. The Senate passed it 62-33 on Nov. 19. A White House official said Trump will sign it Thursday at the Interior Department, Reuters and AP reported; the president's schedule lists remarks there at 2:15 p.m. ET. The bill, written by Sens. Shelley Moore Capito, R-W.Va., Sheldon Whitehouse, D-R.I., Mike Lee, R-Utah, and Martin Heinrich, D-N.M., streamlines environmental review and permitting under the National Environmental Policy Act, Clean Water Act, National Historic Preservation Act and Endangered Species Act for projects including pipelines, power plants, transmission lines and housing. It sets a 150-day limit for lawsuits challenging environmental reviews, changes the Federal Power Act to ease construction of large interstate transmission lines with cost protections for other ratepayers, requires data center developers to pay for the grid upgrades their projects need, and limits a future administration's ability to reconsider permits already granted, Roll Call reported. The White House called it the \"most significant bipartisan victory in decades\" and says it will unlock more than $1 trillion in projects; that figure is the administration's. Opponents included Sen. Jeff Merkley, D-Ore., who objected that amendments were not considered; Republican Sens. Josh Hawley and Mike Rounds, who voted no over eminent domain for power lines; House Democratic leaders, who said it \"guts\" the National Environmental Policy Act and undermines tribal sovereignty; and environmental groups including the Natural Resources Defense Council and the League of Conservation Voters. The Native American Rights Fund said it would weaken protections for sacred places.",
+   "summary": "The Army has scheduled the execution of Nidal Malik Hasan by firing squad for Saturday, Dec. 5, at 1 p.m. Central time at Fort Hood, Texas, after the 10th Circuit Court of Appeals vacated a district court's stay, BBC and AP reported. Acting Army Secretary Adam Telle moved the date from Dec. 3 to allow for court proceedings and travel by victims' families. Hasan, a former Army psychiatrist, killed 13 people and wounded more than 30 in the Nov. 5, 2009, attack. His lawyers asked the Supreme Court for a stay on Dec. 2 (application 26A785); the government filed its response and Hasan's lawyers replied on Dec. 3. As of Friday morning the Supreme Court docket showed no ruling. The appeals panel called his argument that he was defending Taliban fighters \"patently frivolous\" and found that remarks by President Trump and Defense Secretary Pete Hegseth did not show improper influence. The execution would be the first U.S. military execution since 1961.",
    "briefing": {
     "quickFacts": [
-     "The House cleared the bill 249-176 on Dec. 1; the Senate passed it 62-33 on Nov. 19",
-     "46 House Democrats voted yes and 11 House Republicans voted no",
-     "Lawsuits against a project's environmental review would have to be filed within 150 days",
-     "Data center developers would pay for the grid upgrades their projects need"
+     "Execution set for Saturday, Dec. 5, 1 p.m. Central, at Fort Hood",
+     "13 killed and more than 30 wounded in the 2009 attack",
+     "Supreme Court stay request pending as of Friday morning",
+     "First U.S. military execution since 1961, if carried out"
     ],
     "notYetConfirmed": [
-     "The signing: the White House says the president will sign it Thursday; it is not law until he does",
-     "The White House estimate of more than $1 trillion in unlocked projects"
+     "Whether the Supreme Court will grant or deny the stay"
     ],
     "whatHappensNext": [
-     "Trump is scheduled to speak at the Interior Department at 2:15 p.m. ET; sponsors are looking at attaching unpassed changes, including on eminent domain and historic preservation, to the year-end funding bill"
+     "A Supreme Court order on application 26A785 could come at any time before Saturday afternoon"
     ]
    }
+  },
+  {
+   "id": "gaza-stabilization-force",
+   "region": "world",
+   "location": "Gaza",
+   "headline": "500 foreign troops to deploy in Gaza within 60 days",
+   "status": "reported-only",
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/3/five-hundred-international-troops-to-deploy-to-gaza-within-two-months"
+    },
+    {
+     "name": "dawn.com",
+     "url": "https://www.dawn.com/news/2048905/500-foreign-troops-in-gaza-within-60-days-isf-chief"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers"
+    }
+   ],
+   "officialSources": [],
+   "summary": "The U.S.-led International Stabilization Force will deploy up to 500 personnel to an Israeli-held area of Gaza within 60 days, its commander, U.S. Maj. Gen. Jasper Jeffers, told reporters Thursday at the U.S.-led coordination center in Kiryat Gat, Israel, Reuters and AFP reported. The force will build a temporary base in Rafah, in southern Gaza, and start with \"the basics,\" securing roads, bases and other sites. Jeffers described the mission as to \"establish security and control and facilitate demilitarisation\" but gave no details on how or when Hamas would be disarmed. Morocco, Kosovo and Albania have signed formal agreements to contribute troops, according to the Board of Peace; talks with other countries continue. Washington says the force is under U.S. command but no American forces will deploy into Gaza. Israel's interim prime minister, Benjamin Netanyahu, approved a limited pilot deployment this week. The force is a central part of President Trump's Gaza plan, which began with the October 2025 ceasefire. Hamas has agreed to disarm under a Board of Peace plan that includes parallel Israeli withdrawals, which Israel has rejected. United Nations Secretary-General Ant\u00f3nio Guterres said this week that flooding has damaged more than 2,800 shelters in Gaza.",
+   "briefing": {
+    "quickFacts": [
+     "Up to 500 troops within 60 days, based in Rafah",
+     "Morocco, Kosovo and Albania have signed on so far",
+     "Under U.S. command, but no American troops will enter Gaza",
+     "First step of President Trump's Gaza plan after more than a year of delay"
+    ],
+    "notYetConfirmed": [
+     "How and when the force would help disarm Hamas; the commander gave no details"
+    ],
+    "whatHappensNext": [
+     "Deployment to Rafah by about early February; more contributing countries could be announced"
+    ]
+   },
+   "whyItMattersToUS": "U.S.-led force under U.S. command; first step of President Trump's Gaza plan"
   }
  ],
  "audio": {
-  "url": "https://github.com/ljis-dot/ljiindustries-site/releases/download/briefed-2026-12-03/Briefed-2026-12-03-full-twohost.mp3",
-  "durationSeconds": 160.967,
+  "url": "https://github.com/ljis-dot/ljiindustries-site/releases/download/briefed-2026-12-04/Briefed-2026-12-04-full-twohost.mp3",
+  "durationSeconds": 152.477,
   "aiVoices": true,
   "chapters": [
    {
     "storyId": null,
     "title": null,
     "start": 0.0,
-    "end": 4.259
+    "end": 4.279
    },
    {
-    "storyId": "school-meals-proposal",
-    "title": "School meals for 30 million kids: more protein, less added sugar proposed",
-    "start": 4.259,
-    "end": 44.219
+    "storyId": "jobless-claims-low",
+    "title": "Unemployment claims drop to 181,000, lowest since 1969",
+    "start": 4.279,
+    "end": 32.405
    },
    {
-    "storyId": "encryption-warning",
-    "title": "Eight tech giants join National Security Agency: upgrade your encryption now",
-    "start": 44.219,
-    "end": 83.398
+    "storyId": "nvidia-smuggling-testimony",
+    "title": "Nvidia chief tells senators chips are being smuggled",
+    "start": 32.405,
+    "end": 61.031
    },
    {
-    "storyId": "shutdown-iran-war-funding",
-    "title": "Shutdown deadline Dec. 11: senators weigh limits on Iran war funding",
-    "start": 83.398,
-    "end": 116.517
+    "storyId": "new-mexico-flood-aid-denied",
+    "title": "New Mexico denied federal flood aid; 72 properties destroyed",
+    "start": 61.031,
+    "end": 93.497
    },
    {
-    "storyId": "permitting-overhaul",
-    "title": "Permitting overhaul clears Congress 249-176; Trump set to sign today",
-    "start": 116.517,
-    "end": 152.51
+    "storyId": "fort-hood-execution",
+    "title": "Fort Hood gunman faces firing squad Saturday; 13 were killed",
+    "start": 93.497,
+    "end": 117.017
+   },
+   {
+    "storyId": "gaza-stabilization-force",
+    "title": "500 foreign troops to deploy in Gaza within 60 days",
+    "start": 117.017,
+    "end": 144.363
    },
    {
     "storyId": null,
     "title": "Close",
-    "start": 152.51,
-    "end": 160.915
+    "start": 144.363,
+    "end": 152.428
    }
   ]
  },
  "video": {
-  "url": "/briefed/media/2026-12-03/Briefed-2026-12-03-web.mp4",
-  "durationSeconds": 160.915,
+  "url": "/briefed/media/2026-12-04/Briefed-2026-12-04-web.mp4",
+  "durationSeconds": 152.428,
   "aiVoices": true,
   "chapters": [
    {
     "storyId": null,
     "title": "Intro",
     "start": 0.0,
-    "end": 4.259
+    "end": 4.279
    },
    {
-    "storyId": "school-meals-proposal",
-    "title": "School meals for 30 million kids: more protein, less added sugar proposed",
-    "start": 4.259,
-    "end": 44.219
+    "storyId": "jobless-claims-low",
+    "title": "Unemployment claims drop to 181,000, lowest since 1969",
+    "start": 4.279,
+    "end": 32.405
    },
    {
-    "storyId": "encryption-warning",
-    "title": "Eight tech giants join National Security Agency: upgrade your encryption now",
-    "start": 44.219,
-    "end": 83.398
+    "storyId": "nvidia-smuggling-testimony",
+    "title": "Nvidia chief tells senators chips are being smuggled",
+    "start": 32.405,
+    "end": 61.031
    },
    {
-    "storyId": "shutdown-iran-war-funding",
-    "title": "Shutdown deadline Dec. 11: senators weigh limits on Iran war funding",
-    "start": 83.398,
-    "end": 116.517
+    "storyId": "new-mexico-flood-aid-denied",
+    "title": "New Mexico denied federal flood aid; 72 properties destroyed",
+    "start": 61.031,
+    "end": 93.497
    },
    {
-    "storyId": "permitting-overhaul",
-    "title": "Permitting overhaul clears Congress 249-176; Trump set to sign today",
-    "start": 116.517,
-    "end": 152.51
+    "storyId": "fort-hood-execution",
+    "title": "Fort Hood gunman faces firing squad Saturday; 13 were killed",
+    "start": 93.497,
+    "end": 117.017
+   },
+   {
+    "storyId": "gaza-stabilization-force",
+    "title": "500 foreign troops to deploy in Gaza within 60 days",
+    "start": 117.017,
+    "end": 144.363
    },
    {
     "storyId": null,
     "title": "Close",
-    "start": 152.51,
-    "end": 160.915
+    "start": 144.363,
+    "end": 152.428
    }
   ],
-  "poster": "/briefed/media/2026-12-03/Briefed-2026-12-03-poster.jpg"
+  "poster": "/briefed/media/2026-12-04/Briefed-2026-12-04-poster.jpg"
  }
 }
