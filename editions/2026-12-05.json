@@ -1,0 +1,260 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-12-05",
+ "generatedAt": "2026-12-05",
+ "stories": [
+  {
+   "id": "bolton-sentenced",
+   "region": "us",
+   "location": "Maryland",
+   "headline": "Bolton gets 6 months in prison, $2.25 million fine over classified files",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "Associated Press",
+     "url": "https://apnews.com/article/bolton-trump-classified-information-sentence-3651cef49f0a7c6d6ea4a0cec0a59842"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/justice-department/former-white-house-national-security-adviser-john-bolton-sentenced-rcna612723"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.com/news/articles/cwvg2ryy4np3o"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/john-bolton-sentencing-classified-info-book-trump-critic/"
+    }
+   ],
+   "officialSources": [
+    "https://www.justice.gov/opa/pr/former-us-national-security-advisor-john-r-bolton-ii-sentenced-violating-espionage-act"
+   ],
+   "summary": "Former national security adviser John Bolton, 78, was sentenced Friday in federal court in Greenbelt, Maryland, to six months in prison and a $2.25 million fine for the transmission and retention of national defense information, the Justice Department said. Bolton pleaded guilty in June to one count; he had been indicted on 18 counts in October 2025. According to court documents, he wrote classified information, up to the Top Secret level, into personal \"diary\" entries and sent them to two family members over non-government email and a messaging app, and kept copies at his Bethesda home. Prosecutors said a cyber actor believed to be linked to Iran later hacked his personal email, and that he reported the hack without telling agents the account held national defense information. Prosecutors sought five years; Bolton asked for probation. U.S. District Judge Theodore Chuang said Bolton \"absolutely should have known better\" and that probation would be insufficient, while noting more than 135 letters of support and his age and lack of a criminal record. Bolton told the court, \"I broke the law,\" and said he would never intentionally hurt the country. He must report to prison Feb. 8, 2027, with no supervised release afterward, and forfeits his federal pension under the plea deal, the BBC and The Hill reported. President Trump wrote on Truth Social that Bolton is \"a total sleazebag\" and that \"this is what should happen.\"",
+   "briefing": {
+    "quickFacts": [
+     "Six months in prison and a $2.25 million fine; reports Feb. 8, 2027",
+     "Prosecutors asked for five years; Bolton asked for probation",
+     "Classified details went into diary entries sent to two relatives, prosecutors say",
+     "Bolton forfeits his federal pension under the plea agreement"
+    ],
+    "notYetConfirmed": [
+     "Which federal prison Bolton will report to"
+    ],
+    "whatHappensNext": [
+     "Bolton remains free until he self-surrenders Feb. 8; the plea deal also requires debriefings and 100 hours of community service, CBS News reported"
+    ]
+   }
+  },
+  {
+   "id": "f16-down-hormuz",
+   "region": "world",
+   "location": "Strait of Hormuz",
+   "headline": "F-16 goes down near the Strait of Hormuz; drone boat rescues pilot",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "Associated Press",
+     "url": "https://apnews.com/article/f16-pilot-rescued-strait-hormuz-96ed1f4b390d5e3e8be845d7e1181b46"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/05/f-16-downed-iran-hormuz-usv"
+    },
+    {
+     "name": "Investing.com",
+     "url": "https://www.investing.com/news/world-news/irans-military-blames-friendly-fire-for-us-f16-crash-mehr-retracts-claim-iran-downed-jet-5068735"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
+    }
+   ],
+   "officialSources": [],
+   "summary": "A U.S. Air Force F-16 went down Friday near the Strait of Hormuz. U.S. Central Command said late Friday that it rescued the pilot \"following an emergency ejection near the coast of Oman,\" that the pilot is in good condition, and that the cause is under investigation. A U.S. official told AP that a drone boat helped rescue the pilot; Axios reported it was an unmanned surface vessel. Early U.S. assessments, reported by CBS News, CNN and The Washington Post, pointed to a likely Iranian surface-to-air missile. On Saturday, Iran's Khatam al-Anbiya military headquarters said the jet was mistakenly shot down by another U.S. F-16, citing its own air defense data; that claim has not been verified, and Iran's semi-official Mehr news agency withdrew an earlier report that Iranian air defenses downed the jet, Reuters reported. President Trump told Fox News the pilot is in \"great shape\" and that \"nobody knows exactly what happened with the plane.\" The U.S. military has lost more than 81 aircraft in the conflict with Iran, which is past nine months, according to the Congressional Research Service, Axios reported. Why it matters to the U.S.: if Iran is found to have shot down the jet, it could prompt American retaliation and an escalation in fighting.",
+   "briefing": {
+    "quickFacts": [
+     "The pilot ejected near Oman's coast and is in good condition, the military says",
+     "An unmanned drone boat helped with the rescue",
+     "U.S. officials first suspected an Iranian missile; Iran's military says it was friendly fire",
+     "The cause is under investigation"
+    ],
+    "notYetConfirmed": [
+     "What brought the jet down; both the U.S. officials' early assessment and Iran's friendly-fire account are unverified"
+    ],
+    "whatHappensNext": [
+     "Central Command's investigation; any U.S. response depends on its findings"
+    ]
+   },
+   "whyItMattersToUS": "U.S. Air Force jet and pilot; the U.S. is at war with Iran"
+  },
+  {
+   "id": "november-jobs-loss",
+   "region": "us",
+   "location": "National",
+   "headline": "Payrolls fall 6,000 in November; unemployment at 4%",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.com/news/articles/c5y4jgzp8n3mo"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/business/economy/november-jobs-report-contraction-rcna612790"
+    },
+    {
+     "name": "Investing.com",
+     "url": "https://www.investing.com/news/economy-news/wall-st-futures-retreat-as-openai-report-rekindles-ai-concerns-5066825"
+    }
+   ],
+   "officialSources": [
+    "https://www.bls.gov/news.release/empsit.nr0.htm"
+   ],
+   "summary": "U.S. employers cut a seasonally adjusted 6,000 jobs in November, the Bureau of Labor Statistics reported Friday, far short of the roughly 86,000 gain economists expected, CNBC reported. The unemployment rate edged down to 4.0 percent from 4.1 percent as the labor force shrank by 178,000. Revisions cut September to a gain of 3,000 (down 57,000) and October to 144,000 (down 21,000), lowering the two months by a combined 78,000. Health care added 17,000 jobs and manufacturing 13,000, while transportation and warehousing lost 13,000 and retail 6,000. Average hourly earnings rose 0.2 percent for the month and 3.0 percent from a year earlier, slower than inflation, the BBC reported. Navy Federal Credit Union economist Heather Long called it \"a shocking jobs report.\" Stocks fell Friday, led by artificial intelligence and chip shares: the S&P 500 lost 1.47 percent and the Nasdaq 2.37 percent, Reuters reported. The Federal Reserve meets next week and is still widely expected to raise interest rates by a quarter point.",
+   "briefing": {
+    "quickFacts": [
+     "Payrolls fell 6,000; economists expected about 86,000 added",
+     "Unemployment rate 4.0 percent; 6.9 million people unemployed",
+     "September and October revised down a combined 78,000",
+     "Wages up 3.0 percent from a year ago"
+    ],
+    "notYetConfirmed": [
+     "Whether the Fed changes its plans; Apollo's Torsten Slok said a hike is \"no longer obvious,\" CNBC reported"
+    ],
+    "whatHappensNext": [
+     "The Federal Reserve's rate decision Wednesday, Dec. 9; the December jobs report is due Jan. 8, 2027"
+    ]
+   }
+  },
+  {
+   "id": "syria-navy-chief-killed",
+   "region": "world",
+   "location": "Saudi Arabia",
+   "headline": "Syria's navy chief among 4 officers killed in Saudi Arabia",
+   "status": "reported-only",
+   "outlets": [
+    {
+     "name": "Associated Press",
+     "url": "https://apnews.com/article/saudi-arabia-syrians-killed-houthi-f7861e3c2e78eb3b8a1dabe79d6b2937"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.com/news/articles/cmwy8161dg59o"
+    },
+    {
+     "name": "latimes.com",
+     "url": "https://www.latimes.com/world-nation/story/2026-12-03/navy-commander-among-4-syrian-officers-killed-in-houthi-attack-in-saudi-arabia-officials-say"
+    }
+   ],
+   "officialSources": [],
+   "summary": "Syria's navy commander, Maj. Gen. Mohammad al-Saud, and three other Syrian officers were killed Thursday at a military base in Saudi Arabia, and the accounts of how they died conflict. Two Syrian officials and a regional official told AP that a strike by Yemen's Iran-backed Houthi rebels killed them, and Syrian officials told Reuters the same. A Houthi military adviser told AFP the group fired ballistic missiles at a Saudi base near the border, and the Houthi military spokesman said attacks on two camps in southern Saudi Arabia killed or wounded a \"large number\" of Saudi officers, without mentioning Syrians. Syria's Defense Ministry and Saudi Arabia's Defense Ministry said the officers died during a joint naval training exercise, from what Syria called \"an accidental error,\" and Saudi Arabia said a joint committee is investigating. The deaths are the first official confirmation that Syrian troops are in Saudi Arabia, under a defense agreement signed in November, AP reported. Why it matters to the U.S.: the Houthis are backed by Iran, which is at war with the U.S., and their attacks on Saudi Arabia, a U.S. partner, have helped push up oil prices, the BBC reported.",
+   "briefing": {
+    "quickFacts": [
+     "Four Syrian officers killed, including the navy commander",
+     "Officials told AP and Reuters it was a Houthi strike",
+     "Syrian and Saudi defense ministries described an accident during joint training",
+     "A joint Saudi-Syrian investigation is underway"
+    ],
+    "notYetConfirmed": [
+     "The cause of the deaths; the official accounts conflict"
+    ],
+    "whatHappensNext": [
+     "Findings from the joint investigation committee"
+    ]
+   },
+   "whyItMattersToUS": "Houthis are backed by Iran, which is at war with the U.S.; Saudi Arabia is a U.S. partner"
+  }
+ ],
+ "audio": {
+  "url": "https://github.com/ljis-dot/ljiindustries-site/releases/download/briefed-2026-12-05/Briefed-2026-12-05-full-twohost.mp3",
+  "durationSeconds": 154.932,
+  "aiVoices": true,
+  "chapters": [
+   {
+    "storyId": null,
+    "title": null,
+    "start": 0.0,
+    "end": 4.29
+   },
+   {
+    "storyId": "bolton-sentenced",
+    "title": "Bolton gets 6 months in prison, $2.25 million fine over classified files",
+    "start": 4.29,
+    "end": 42.343
+   },
+   {
+    "storyId": "f16-down-hormuz",
+    "title": "F-16 goes down near the Strait of Hormuz; drone boat rescues pilot",
+    "start": 42.343,
+    "end": 74.809
+   },
+   {
+    "storyId": "november-jobs-loss",
+    "title": "Payrolls fall 6,000 in November; unemployment at 4%",
+    "start": 74.809,
+    "end": 111.115
+   },
+   {
+    "storyId": "syria-navy-chief-killed",
+    "title": "Syria's navy chief among 4 officers killed in Saudi Arabia",
+    "start": 111.115,
+    "end": 146.494
+   },
+   {
+    "storyId": null,
+    "title": "Close",
+    "start": 146.494,
+    "end": 154.899
+   }
+  ]
+ },
+ "video": {
+  "url": "/briefed/media/2026-12-05/Briefed-2026-12-05-web.mp4",
+  "durationSeconds": 154.899,
+  "aiVoices": true,
+  "chapters": [
+   {
+    "storyId": null,
+    "title": "Intro",
+    "start": 0.0,
+    "end": 4.29
+   },
+   {
+    "storyId": "bolton-sentenced",
+    "title": "Bolton gets 6 months in prison, $2.25 million fine over classified files",
+    "start": 4.29,
+    "end": 42.343
+   },
+   {
+    "storyId": "f16-down-hormuz",
+    "title": "F-16 goes down near the Strait of Hormuz; drone boat rescues pilot",
+    "start": 42.343,
+    "end": 74.809
+   },
+   {
+    "storyId": "november-jobs-loss",
+    "title": "Payrolls fall 6,000 in November; unemployment at 4%",
+    "start": 74.809,
+    "end": 111.115
+   },
+   {
+    "storyId": "syria-navy-chief-killed",
+    "title": "Syria's navy chief among 4 officers killed in Saudi Arabia",
+    "start": 111.115,
+    "end": 146.494
+   },
+   {
+    "storyId": null,
+    "title": "Close",
+    "start": 146.494,
+    "end": 154.899
+   }
+  ],
+  "poster": "/briefed/media/2026-12-05/Briefed-2026-12-05-poster.jpg"
+ }
+}

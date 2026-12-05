@@ -1,306 +1,260 @@
 {
  "schemaVersion": 1,
- "date": "2026-12-04",
- "generatedAt": "2026-12-04",
+ "date": "2026-12-05",
+ "generatedAt": "2026-12-05",
  "stories": [
   {
-   "id": "jobless-claims-low",
+   "id": "bolton-sentenced",
    "region": "us",
-   "location": "National",
-   "headline": "Unemployment claims drop to 181,000, lowest since 1969",
+   "location": "Maryland",
+   "headline": "Bolton gets 6 months in prison, $2.25 million fine over classified files",
    "status": "sourced",
    "outlets": [
     {
      "name": "Associated Press",
-     "url": "https://apnews.com/article/jobs-layoffs-economy-consumers-e4f86442b550736793527887f84f4cbb"
+     "url": "https://apnews.com/article/bolton-trump-classified-information-sentence-3651cef49f0a7c6d6ea4a0cec0a59842"
     },
     {
-     "name": "Investing.com",
-     "url": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-decline-further-5064579"
-    },
-    {
-     "name": "news.bloomberglaw.com",
-     "url": "https://news.bloomberglaw.com/daily-labor-report/us-jobless-claims-drop-to-lowest-since-1960s-in-holiday-week-2"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html"
-    }
-   ],
-   "officialSources": [
-    "https://oui.doleta.gov/press/2026/120326.pdf"
-   ],
-   "summary": "Initial claims for state unemployment benefits fell by 10,000 to a seasonally adjusted 181,000 in the week ended Nov. 28, the Labor Department reported Thursday, the lowest reading since May 1969. The prior week was revised up to 191,000. Economists polled by Reuters had expected 195,000. The four-week moving average, which smooths out weekly swings, fell 2,500 to 194,000. Reuters and Bloomberg noted the Thanksgiving holiday likely exaggerated the drop, since claims are volatile around holidays, but claims have run low since mid-July, which AP described as a sign that layoffs remain scarce. Continuing claims, a gauge of people still receiving benefits, rose 44,000 to 1.73 million in the week ended Nov. 21. Separately, outplacement firm Challenger, Gray & Christmas said announced layoffs jumped 71 percent in November to 75,321, though planned job cuts for the year are down 41 percent from the same period of 2025. Some economists say low claims partly reflect a smaller labor force amid the immigration crackdown and retirements, Reuters reported. The Labor Department's November jobs report is due Friday at 8:30 a.m. ET; economists expect about 86,000 jobs added and unemployment at 4.1 percent, CNBC reported.",
-   "briefing": {
-    "quickFacts": [
-     "181,000 new claims in the week ended Nov. 28, the fewest since May 1969",
-     "Economists had expected 195,000; the four-week average fell to 194,000",
-     "Continuing claims rose to 1.73 million",
-     "Announced layoffs rose 71 percent in November, Challenger, Gray & Christmas said"
-    ],
-    "notYetConfirmed": [
-     "How much of the drop is a Thanksgiving-week quirk; next week's figure will show whether it holds"
-    ],
-    "whatHappensNext": [
-     "The November jobs report comes out Friday at 8:30 a.m. ET; the next weekly claims report is Thursday, Dec. 10"
-    ]
-   }
-  },
-  {
-   "id": "nvidia-smuggling-testimony",
-   "region": "us",
-   "location": "Washington",
-   "headline": "Nvidia chief tells senators chips are being smuggled",
-   "status": "sourced",
-   "outlets": [
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing"
-    },
-    {
-     "name": "Reuters",
-     "url": "https://www.reuters.com/5f374b32b07b/world/china/takeaways-nvidia-ceo-jensen-huangs-grilling-by-us-senators-2026-12-03/"
-    },
-    {
-     "name": "aa.com.tr",
-     "url": "https://aa.com.tr/en/world/morning-briefing-dec-4-2026/4147370"
-    }
-   ],
-   "officialSources": [
-    "https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf"
-   ],
-   "summary": "Nvidia chief executive Jensen Huang, reinstated last month after resigning Nov. 12, testified under oath to the Senate Banking Committee on Thursday. Asked by Chairman Tim Scott, R-S.C., whether chip smuggling is happening, Huang said, \"Regretfully, I do believe that computers are being smuggled with our chips in it,\" Anadolu and other outlets reported. In his written statement, Huang said Nvidia has not sold \"any restricted chips\" to any customer it believed was diverting or would divert them to China, that it will keep investigating and cooperating with inquiries about Megaspeed, the company where Alice Huang worked (Megaspeed denies wrongdoing), and that \"no company alone can stop smuggling.\" Scott told him, \"you can be part of the cleanup crew or the cover-up crew.\" Ranking member Elizabeth Warren, D-Mass., called it \"a huge national security scandal and a huge corruption scandal.\" NPR reported, citing a person familiar with the matter, that the Justice Department has subpoenaed Nvidia in export-control investigations and that the company is cooperating and is not viewed as a target. The House Intelligence Committee has asked Huang to appear at a classified hearing Dec. 9, and Commerce Secretary Howard Lutnick is set to testify behind closed doors to the Senate Banking Committee Dec. 17.",
-   "briefing": {
-    "quickFacts": [
-     "Huang, under oath: computers with Nvidia chips \"are being smuggled\"",
-     "He says Nvidia did not knowingly sell restricted chips to diverters",
-     "Lawmakers of both parties questioned him sharply",
-     "Justice Department subpoenas reported; Nvidia not viewed as a target, NPR reported"
-    ],
-    "notYetConfirmed": [
-     "The scope of the Justice Department investigations, which have not been announced publicly"
-    ],
-    "whatHappensNext": [
-     "Classified House Intelligence hearing Dec. 9; Lutnick before Senate Banking Dec. 17"
-    ]
-   }
-  },
-  {
-   "id": "new-mexico-flood-aid-denied",
-   "region": "us",
-   "location": "New Mexico",
-   "headline": "New Mexico denied federal flood aid; 72 properties destroyed",
-   "status": "sourced",
-   "outlets": [
-    {
-     "name": "forth.news",
-     "url": "https://www.forth.news/lists/nmgov/ChfG3t6oQ5NW4yQgsPtN6"
-    },
-    {
-     "name": "ksje.com",
-     "url": "https://www.ksje.com/news/local-news/county-to-appeal-federal-disaster-aid-denial/"
-    },
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/04/nx-s1-6047507/fema-denies-new-mexicos-request-for-recovery-help-after-historic-flash-floods"
-    },
-    {
-     "name": "krqe.com",
-     "url": "https://www.krqe.com/news/new-mexico/fema-rejects-new-mexicos-request-related-to-late-october-flooding/"
-    }
-   ],
-   "officialSources": [],
-   "summary": "The Federal Emergency Management Agency on Dec. 2 denied New Mexico's request for a major disaster declaration for severe storms, a tornado and flooding from Oct. 22 to 30, rejecting individual assistance for households, public assistance and statewide hazard mitigation, according to Gov. Michelle Lujan Grisham's office. The governor's office said FEMA Administrator Cameron Hamilton's one-page letter stated only that \"supplemental federal assistance under the Stafford Act is not warranted\" based on \"all the information available.\" The storms brought record flooding on the San Juan River; the state says 200 to 300 people were rescued in San Juan County, three people died when floodwaters swept a vehicle away in Santa Fe County, and recovery will cost $200 million to $300 million. San Juan County reports 836 damaged properties, 72 of them destroyed and 388 with major damage, not counting the Navajo Nation portion of the county, and more than $100 million in damage. A separate request for September flooding and Hurricane Polo was partly approved for public infrastructure repair. Lujan Grisham, a Democrat, called the denial \"outrageous\" and criticized the administration's spending priorities. The state says it will appeal within the 30 days federal rules allow. National coverage has been limited; NPR reported on the recovery Friday.",
-   "briefing": {
-    "quickFacts": [
-     "All three October aid requests were denied",
-     "836 properties damaged in San Juan County, 72 destroyed",
-     "Three people died; 200 to 300 were rescued",
-     "The state estimates $200 million to $300 million in recovery costs"
-    ],
-    "notYetConfirmed": [
-     "The federal government's reasons; the letter gave none beyond \"not warranted\""
-    ],
-    "whatHappensNext": [
-     "New Mexico will appeal within 30 days through FEMA Region 6 with more damage documentation; San Juan County leaders are writing to President Trump"
-    ]
-   }
-  },
-  {
-   "id": "fort-hood-execution",
-   "region": "us",
-   "location": "Texas",
-   "headline": "Fort Hood gunman faces firing squad Saturday; 13 were killed",
-   "status": "sourced",
-   "outlets": [
-    {
-     "name": "SCOTUSblog",
-     "url": "https://www.scotusblog.com/2026/12/fort-hood-shooter-asks-supreme-court-to-put-his-execution-on-hold/"
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/justice-department/former-white-house-national-security-adviser-john-bolton-sentenced-rcna612723"
     },
     {
      "name": "BBC",
-     "url": "https://www.bbc.com/news/articles/cm3rg7gpewl7o"
+     "url": "https://www.bbc.com/news/articles/cwvg2ryy4np3o"
     },
     {
-     "name": "Associated Press",
-     "url": "https://apnews.com/article/fort-hood-nidal-hasan-army-execution-shooter-2c648854425bc0e9068c92f7b7f77ddc"
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/john-bolton-sentencing-classified-info-book-trump-critic/"
     }
    ],
    "officialSources": [
-    "https://www.supremecourt.gov/docket/docketfiles/html/public/26A785.html"
+    "https://www.justice.gov/opa/pr/former-us-national-security-advisor-john-r-bolton-ii-sentenced-violating-espionage-act"
    ],
-   "summary": "The Army has scheduled the execution of Nidal Malik Hasan by firing squad for Saturday, Dec. 5, at 1 p.m. Central time at Fort Hood, Texas, after the 10th Circuit Court of Appeals vacated a district court's stay, BBC and AP reported. Acting Army Secretary Adam Telle moved the date from Dec. 3 to allow for court proceedings and travel by victims' families. Hasan, a former Army psychiatrist, killed 13 people and wounded more than 30 in the Nov. 5, 2009, attack. His lawyers asked the Supreme Court for a stay on Dec. 2 (application 26A785); the government filed its response and Hasan's lawyers replied on Dec. 3. As of Friday morning the Supreme Court docket showed no ruling. The appeals panel called his argument that he was defending Taliban fighters \"patently frivolous\" and found that remarks by President Trump and Defense Secretary Pete Hegseth did not show improper influence. The execution would be the first U.S. military execution since 1961.",
+   "summary": "Former national security adviser John Bolton, 78, was sentenced Friday in federal court in Greenbelt, Maryland, to six months in prison and a $2.25 million fine for the transmission and retention of national defense information, the Justice Department said. Bolton pleaded guilty in June to one count; he had been indicted on 18 counts in October 2025. According to court documents, he wrote classified information, up to the Top Secret level, into personal \"diary\" entries and sent them to two family members over non-government email and a messaging app, and kept copies at his Bethesda home. Prosecutors said a cyber actor believed to be linked to Iran later hacked his personal email, and that he reported the hack without telling agents the account held national defense information. Prosecutors sought five years; Bolton asked for probation. U.S. District Judge Theodore Chuang said Bolton \"absolutely should have known better\" and that probation would be insufficient, while noting more than 135 letters of support and his age and lack of a criminal record. Bolton told the court, \"I broke the law,\" and said he would never intentionally hurt the country. He must report to prison Feb. 8, 2027, with no supervised release afterward, and forfeits his federal pension under the plea deal, the BBC and The Hill reported. President Trump wrote on Truth Social that Bolton is \"a total sleazebag\" and that \"this is what should happen.\"",
    "briefing": {
     "quickFacts": [
-     "Execution set for Saturday, Dec. 5, 1 p.m. Central, at Fort Hood",
-     "13 killed and more than 30 wounded in the 2009 attack",
-     "Supreme Court stay request pending as of Friday morning",
-     "First U.S. military execution since 1961, if carried out"
+     "Six months in prison and a $2.25 million fine; reports Feb. 8, 2027",
+     "Prosecutors asked for five years; Bolton asked for probation",
+     "Classified details went into diary entries sent to two relatives, prosecutors say",
+     "Bolton forfeits his federal pension under the plea agreement"
     ],
     "notYetConfirmed": [
-     "Whether the Supreme Court will grant or deny the stay"
+     "Which federal prison Bolton will report to"
     ],
     "whatHappensNext": [
-     "A Supreme Court order on application 26A785 could come at any time before Saturday afternoon"
+     "Bolton remains free until he self-surrenders Feb. 8; the plea deal also requires debriefings and 100 hours of community service, CBS News reported"
     ]
    }
   },
   {
-   "id": "gaza-stabilization-force",
+   "id": "f16-down-hormuz",
    "region": "world",
-   "location": "Gaza",
-   "headline": "500 foreign troops to deploy in Gaza within 60 days",
-   "status": "reported-only",
+   "location": "Strait of Hormuz",
+   "headline": "F-16 goes down near the Strait of Hormuz; drone boat rescues pilot",
+   "status": "sourced",
    "outlets": [
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/3/five-hundred-international-troops-to-deploy-to-gaza-within-two-months"
+     "name": "Associated Press",
+     "url": "https://apnews.com/article/f16-pilot-rescued-strait-hormuz-96ed1f4b390d5e3e8be845d7e1181b46"
     },
     {
-     "name": "dawn.com",
-     "url": "https://www.dawn.com/news/2048905/500-foreign-troops-in-gaza-within-60-days-isf-chief"
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/05/f-16-downed-iran-hormuz-usv"
     },
     {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers"
+     "name": "Investing.com",
+     "url": "https://www.investing.com/news/world-news/irans-military-blames-friendly-fire-for-us-f16-crash-mehr-retracts-claim-iran-downed-jet-5068735"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
     }
    ],
    "officialSources": [],
-   "summary": "The U.S.-led International Stabilization Force will deploy up to 500 personnel to an Israeli-held area of Gaza within 60 days, its commander, U.S. Maj. Gen. Jasper Jeffers, told reporters Thursday at the U.S.-led coordination center in Kiryat Gat, Israel, Reuters and AFP reported. The force will build a temporary base in Rafah, in southern Gaza, and start with \"the basics,\" securing roads, bases and other sites. Jeffers described the mission as to \"establish security and control and facilitate demilitarisation\" but gave no details on how or when Hamas would be disarmed. Morocco, Kosovo and Albania have signed formal agreements to contribute troops, according to the Board of Peace; talks with other countries continue. Washington says the force is under U.S. command but no American forces will deploy into Gaza. Israel's interim prime minister, Benjamin Netanyahu, approved a limited pilot deployment this week. The force is a central part of President Trump's Gaza plan, which began with the October 2025 ceasefire. Hamas has agreed to disarm under a Board of Peace plan that includes parallel Israeli withdrawals, which Israel has rejected. United Nations Secretary-General Ant\u00f3nio Guterres said this week that flooding has damaged more than 2,800 shelters in Gaza.",
+   "summary": "A U.S. Air Force F-16 went down Friday near the Strait of Hormuz. U.S. Central Command said late Friday that it rescued the pilot \"following an emergency ejection near the coast of Oman,\" that the pilot is in good condition, and that the cause is under investigation. A U.S. official told AP that a drone boat helped rescue the pilot; Axios reported it was an unmanned surface vessel. Early U.S. assessments, reported by CBS News, CNN and The Washington Post, pointed to a likely Iranian surface-to-air missile. On Saturday, Iran's Khatam al-Anbiya military headquarters said the jet was mistakenly shot down by another U.S. F-16, citing its own air defense data; that claim has not been verified, and Iran's semi-official Mehr news agency withdrew an earlier report that Iranian air defenses downed the jet, Reuters reported. President Trump told Fox News the pilot is in \"great shape\" and that \"nobody knows exactly what happened with the plane.\" The U.S. military has lost more than 81 aircraft in the conflict with Iran, which is past nine months, according to the Congressional Research Service, Axios reported. Why it matters to the U.S.: if Iran is found to have shot down the jet, it could prompt American retaliation and an escalation in fighting.",
    "briefing": {
     "quickFacts": [
-     "Up to 500 troops within 60 days, based in Rafah",
-     "Morocco, Kosovo and Albania have signed on so far",
-     "Under U.S. command, but no American troops will enter Gaza",
-     "First step of President Trump's Gaza plan after more than a year of delay"
+     "The pilot ejected near Oman's coast and is in good condition, the military says",
+     "An unmanned drone boat helped with the rescue",
+     "U.S. officials first suspected an Iranian missile; Iran's military says it was friendly fire",
+     "The cause is under investigation"
     ],
     "notYetConfirmed": [
-     "How and when the force would help disarm Hamas; the commander gave no details"
+     "What brought the jet down; both the U.S. officials' early assessment and Iran's friendly-fire account are unverified"
     ],
     "whatHappensNext": [
-     "Deployment to Rafah by about early February; more contributing countries could be announced"
+     "Central Command's investigation; any U.S. response depends on its findings"
     ]
    },
-   "whyItMattersToUS": "U.S.-led force under U.S. command; first step of President Trump's Gaza plan"
+   "whyItMattersToUS": "U.S. Air Force jet and pilot; the U.S. is at war with Iran"
+  },
+  {
+   "id": "november-jobs-loss",
+   "region": "us",
+   "location": "National",
+   "headline": "Payrolls fall 6,000 in November; unemployment at 4%",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.com/news/articles/c5y4jgzp8n3mo"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/business/economy/november-jobs-report-contraction-rcna612790"
+    },
+    {
+     "name": "Investing.com",
+     "url": "https://www.investing.com/news/economy-news/wall-st-futures-retreat-as-openai-report-rekindles-ai-concerns-5066825"
+    }
+   ],
+   "officialSources": [
+    "https://www.bls.gov/news.release/empsit.nr0.htm"
+   ],
+   "summary": "U.S. employers cut a seasonally adjusted 6,000 jobs in November, the Bureau of Labor Statistics reported Friday, far short of the roughly 86,000 gain economists expected, CNBC reported. The unemployment rate edged down to 4.0 percent from 4.1 percent as the labor force shrank by 178,000. Revisions cut September to a gain of 3,000 (down 57,000) and October to 144,000 (down 21,000), lowering the two months by a combined 78,000. Health care added 17,000 jobs and manufacturing 13,000, while transportation and warehousing lost 13,000 and retail 6,000. Average hourly earnings rose 0.2 percent for the month and 3.0 percent from a year earlier, slower than inflation, the BBC reported. Navy Federal Credit Union economist Heather Long called it \"a shocking jobs report.\" Stocks fell Friday, led by artificial intelligence and chip shares: the S&P 500 lost 1.47 percent and the Nasdaq 2.37 percent, Reuters reported. The Federal Reserve meets next week and is still widely expected to raise interest rates by a quarter point.",
+   "briefing": {
+    "quickFacts": [
+     "Payrolls fell 6,000; economists expected about 86,000 added",
+     "Unemployment rate 4.0 percent; 6.9 million people unemployed",
+     "September and October revised down a combined 78,000",
+     "Wages up 3.0 percent from a year ago"
+    ],
+    "notYetConfirmed": [
+     "Whether the Fed changes its plans; Apollo's Torsten Slok said a hike is \"no longer obvious,\" CNBC reported"
+    ],
+    "whatHappensNext": [
+     "The Federal Reserve's rate decision Wednesday, Dec. 9; the December jobs report is due Jan. 8, 2027"
+    ]
+   }
+  },
+  {
+   "id": "syria-navy-chief-killed",
+   "region": "world",
+   "location": "Saudi Arabia",
+   "headline": "Syria's navy chief among 4 officers killed in Saudi Arabia",
+   "status": "reported-only",
+   "outlets": [
+    {
+     "name": "Associated Press",
+     "url": "https://apnews.com/article/saudi-arabia-syrians-killed-houthi-f7861e3c2e78eb3b8a1dabe79d6b2937"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.com/news/articles/cmwy8161dg59o"
+    },
+    {
+     "name": "latimes.com",
+     "url": "https://www.latimes.com/world-nation/story/2026-12-03/navy-commander-among-4-syrian-officers-killed-in-houthi-attack-in-saudi-arabia-officials-say"
+    }
+   ],
+   "officialSources": [],
+   "summary": "Syria's navy commander, Maj. Gen. Mohammad al-Saud, and three other Syrian officers were killed Thursday at a military base in Saudi Arabia, and the accounts of how they died conflict. Two Syrian officials and a regional official told AP that a strike by Yemen's Iran-backed Houthi rebels killed them, and Syrian officials told Reuters the same. A Houthi military adviser told AFP the group fired ballistic missiles at a Saudi base near the border, and the Houthi military spokesman said attacks on two camps in southern Saudi Arabia killed or wounded a \"large number\" of Saudi officers, without mentioning Syrians. Syria's Defense Ministry and Saudi Arabia's Defense Ministry said the officers died during a joint naval training exercise, from what Syria called \"an accidental error,\" and Saudi Arabia said a joint committee is investigating. The deaths are the first official confirmation that Syrian troops are in Saudi Arabia, under a defense agreement signed in November, AP reported. Why it matters to the U.S.: the Houthis are backed by Iran, which is at war with the U.S., and their attacks on Saudi Arabia, a U.S. partner, have helped push up oil prices, the BBC reported.",
+   "briefing": {
+    "quickFacts": [
+     "Four Syrian officers killed, including the navy commander",
+     "Officials told AP and Reuters it was a Houthi strike",
+     "Syrian and Saudi defense ministries described an accident during joint training",
+     "A joint Saudi-Syrian investigation is underway"
+    ],
+    "notYetConfirmed": [
+     "The cause of the deaths; the official accounts conflict"
+    ],
+    "whatHappensNext": [
+     "Findings from the joint investigation committee"
+    ]
+   },
+   "whyItMattersToUS": "Houthis are backed by Iran, which is at war with the U.S.; Saudi Arabia is a U.S. partner"
   }
  ],
  "audio": {
-  "url": "https://github.com/ljis-dot/ljiindustries-site/releases/download/briefed-2026-12-04/Briefed-2026-12-04-full-twohost.mp3",
-  "durationSeconds": 152.477,
+  "url": "https://github.com/ljis-dot/ljiindustries-site/releases/download/briefed-2026-12-05/Briefed-2026-12-05-full-twohost.mp3",
+  "durationSeconds": 154.932,
   "aiVoices": true,
   "chapters": [
    {
     "storyId": null,
     "title": null,
     "start": 0.0,
-    "end": 4.279
+    "end": 4.29
    },
    {
-    "storyId": "jobless-claims-low",
-    "title": "Unemployment claims drop to 181,000, lowest since 1969",
-    "start": 4.279,
-    "end": 32.405
+    "storyId": "bolton-sentenced",
+    "title": "Bolton gets 6 months in prison, $2.25 million fine over classified files",
+    "start": 4.29,
+    "end": 42.343
    },
    {
-    "storyId": "nvidia-smuggling-testimony",
-    "title": "Nvidia chief tells senators chips are being smuggled",
-    "start": 32.405,
-    "end": 61.031
+    "storyId": "f16-down-hormuz",
+    "title": "F-16 goes down near the Strait of Hormuz; drone boat rescues pilot",
+    "start": 42.343,
+    "end": 74.809
    },
    {
-    "storyId": "new-mexico-flood-aid-denied",
-    "title": "New Mexico denied federal flood aid; 72 properties destroyed",
-    "start": 61.031,
-    "end": 93.497
+    "storyId": "november-jobs-loss",
+    "title": "Payrolls fall 6,000 in November; unemployment at 4%",
+    "start": 74.809,
+    "end": 111.115
    },
    {
-    "storyId": "fort-hood-execution",
-    "title": "Fort Hood gunman faces firing squad Saturday; 13 were killed",
-    "start": 93.497,
-    "end": 117.017
-   },
-   {
-    "storyId": "gaza-stabilization-force",
-    "title": "500 foreign troops to deploy in Gaza within 60 days",
-    "start": 117.017,
-    "end": 144.363
+    "storyId": "syria-navy-chief-killed",
+    "title": "Syria's navy chief among 4 officers killed in Saudi Arabia",
+    "start": 111.115,
+    "end": 146.494
    },
    {
     "storyId": null,
     "title": "Close",
-    "start": 144.363,
-    "end": 152.428
+    "start": 146.494,
+    "end": 154.899
    }
   ]
  },
  "video": {
-  "url": "/briefed/media/2026-12-04/Briefed-2026-12-04-web.mp4",
-  "durationSeconds": 152.428,
+  "url": "/briefed/media/2026-12-05/Briefed-2026-12-05-web.mp4",
+  "durationSeconds": 154.899,
   "aiVoices": true,
   "chapters": [
    {
     "storyId": null,
     "title": "Intro",
     "start": 0.0,
-    "end": 4.279
+    "end": 4.29
    },
    {
-    "storyId": "jobless-claims-low",
-    "title": "Unemployment claims drop to 181,000, lowest since 1969",
-    "start": 4.279,
-    "end": 32.405
+    "storyId": "bolton-sentenced",
+    "title": "Bolton gets 6 months in prison, $2.25 million fine over classified files",
+    "start": 4.29,
+    "end": 42.343
    },
    {
-    "storyId": "nvidia-smuggling-testimony",
-    "title": "Nvidia chief tells senators chips are being smuggled",
-    "start": 32.405,
-    "end": 61.031
+    "storyId": "f16-down-hormuz",
+    "title": "F-16 goes down near the Strait of Hormuz; drone boat rescues pilot",
+    "start": 42.343,
+    "end": 74.809
    },
    {
-    "storyId": "new-mexico-flood-aid-denied",
-    "title": "New Mexico denied federal flood aid; 72 properties destroyed",
-    "start": 61.031,
-    "end": 93.497
+    "storyId": "november-jobs-loss",
+    "title": "Payrolls fall 6,000 in November; unemployment at 4%",
+    "start": 74.809,
+    "end": 111.115
    },
    {
-    "storyId": "fort-hood-execution",
-    "title": "Fort Hood gunman faces firing squad Saturday; 13 were killed",
-    "start": 93.497,
-    "end": 117.017
-   },
-   {
-    "storyId": "gaza-stabilization-force",
-    "title": "500 foreign troops to deploy in Gaza within 60 days",
-    "start": 117.017,
-    "end": 144.363
+    "storyId": "syria-navy-chief-killed",
+    "title": "Syria's navy chief among 4 officers killed in Saudi Arabia",
+    "start": 111.115,
+    "end": 146.494
    },
    {
     "storyId": null,
     "title": "Close",
-    "start": 144.363,
-    "end": 152.428
+    "start": 146.494,
+    "end": 154.899
    }
   ],
-  "poster": "/briefed/media/2026-12-04/Briefed-2026-12-04-poster.jpg"
+  "poster": "/briefed/media/2026-12-05/Briefed-2026-12-05-poster.jpg"
  }
 }
