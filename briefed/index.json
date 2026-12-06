@@ -2,6 +2,13 @@
  "schemaVersion": 1,
  "editions": [
   {
+   "date": "2026-12-06",
+   "lead": "Army executes Fort Hood gunman Nidal Hasan, first military execution since 1961",
+   "url": "/briefed/2026-12-06/",
+   "json": "/briefed/2026-12-06.json",
+   "hasAudio": true
+  },
+  {
    "date": "2026-12-05",
    "lead": "Bolton gets 6 months in prison, $2.25 million fine over classified files",
    "url": "/briefed/2026-12-05/",

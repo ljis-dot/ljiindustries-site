@@ -1,0 +1,359 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-12-06",
+ "generatedAt": "2026-12-06",
+ "stories": [
+  {
+   "id": "fort-hood-hasan-executed",
+   "region": "us",
+   "location": "Texas",
+   "headline": "Army executes Fort Hood gunman Nidal Hasan, first military execution since 1961",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "Associated Press",
+     "url": "https://apnews.com/article/nidal-hasan-firing-squad-execution-fort-hood-b51d6938e90e97eff319af229f0a2487"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.com/news/articles/cv8e0507432jo"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html"
+    },
+    {
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/national-security/2026/12/05/fort-hood-shooter-nidal-hasan-set-be-executed-by-firing-squad/"
+    }
+   ],
+   "officialSources": [],
+   "summary": "The U.S. Army executed former Army Maj. Nidal Malik Hasan by firing squad Saturday at Fort Hood, Texas, the base where he killed 13 people and wounded more than 30 in a 2009 attack on soldiers preparing to deploy. It was the first U.S. military execution since 1961 and the first by firing squad since 1945, AP and The Washington Post reported. Hasan, 56, was pronounced dead at 1:17 p.m. Central time, the Army said in a news release. The Army said the firing squad was made up of 14 volunteer soldiers from the Army Corrections Brigade: four with live rounds, nine with blanks and one officer in charge. The Army said 55 victims and family members witnessed the execution, along with military personnel, legal representatives and designated media. The Supreme Court on Friday denied his lawyers' request to postpone it, the BBC reported. Hasan, a former Army psychiatrist, was convicted at a 2013 court-martial and sentenced to death. Reported counts of the wounded vary between 30 and 32; Briefed uses \"more than 30.\"",
+   "briefing": {
+    "quickFacts": [
+     "First U.S. military execution since 1961",
+     "Pronounced dead at 1:17 p.m. Central time Saturday, the Army said",
+     "Hasan killed 13 people at Fort Hood on Nov. 5, 2009",
+     "The Supreme Court declined Friday to halt the execution"
+    ],
+    "notYetConfirmed": [
+     "Nothing material; accounts differ only on the number wounded (30 to 32)"
+    ],
+    "whatHappensNext": [
+     "Briefed previewed the execution Dec. 4; no further proceedings are pending"
+    ]
+   }
+  },
+  {
+   "id": "foreign-aid-council-files",
+   "region": "us",
+   "location": "Washington",
+   "headline": "Files show foreign aid agency kept its disinformation council quiet",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "devex.com",
+     "url": "https://www.devex.com/news/exclusive-ex-administrator-samantha-power-responds-to-usaid-file-release-113982"
+    },
+    {
+     "name": "washingtonexaminer.com",
+     "url": "https://www.washingtonexaminer.com/news/investigations/4822999/usaid-replaced-disinformation-governance-board-avoid-backlash/"
+    }
+   ],
+   "officialSources": [
+    "https://www.usaid.gov/files/chatlog_vzakem_jowalsh_20220606.pdf",
+    "https://www.usaid.gov/files/acvfa-dis-misinformation-2dd981ce973d.pdf",
+    "https://www.usaid.gov/files/Re_%20Clearance.pdf",
+    "https://www.usaid.gov/files/IRC%20Insitutionalization%20Possibilities.pdf",
+    "https://www.usaid.gov/files/Sub-Pac%20of%20the%20IRC.pdf",
+    "https://www.usaid.gov/files/IRC%20OE-Program%20Funding%20Request.pdf",
+    "https://www.usaid.gov/files/DAPP%20Queries%20on%200.%20IM%20IRC%20Communications%20Campaigns%20Report.pdf"
+   ],
+   "summary": "Internal records the Trump administration posted on the former U.S. Agency for International Development's website in its second batch of \"USAID Files\" (211 documents, released Dec. 3–4) show how agency officials set up an Information Resilience Council in 2022 to counter \"mis-, dis- and malinformation\" abroad, and planned to keep it out of public view. In a June 6, 2022 chat, Deputy Assistant Administrator Johnny Walsh told Vera Zakem, the agency's disinformation lead, \"the press question is easy - don't talk to them,\" then \"or rather, don't comment on anything, including off record.\" Zakem wrote that the words \"content moderation\" or \"the GEC\" (the State Department's Global Engagement Center) could not appear anywhere: \"We are gonna get into way more trouble like DHS governance board,\" a reference to the Homeland Security Department's Disinformation Governance Board. On Oct. 5, 2022, Walsh wrote that staff were \"under instructions to keep that extremely non-public (due to a PR disaster that DHS experienced over a similar body).\" The council launched that fall while its formal action memo was still in clearance; on Oct. 31 and Nov. 4, 2022, officials agreed to \"quietly pull the thing back\" as overtaken by events because the council had already launched. Planning notes from May 2024 record a \"desire to keep this low-profile,\" and a Dec. 16, 2024 email says the agency's Policy Advisory Council approved making it a standing sub-committee. Caveats in the same records: a $10.04 million budget request (a discussion document that included $1 million for counter-disinformation technology with MIT Lincoln Laboratory) was a request only, and Briefed found no record it was awarded; an Oct. 1, 2024 memo says $299,000 from the front office funded ad campaigns in Kenya, Serbia, Nepal and the Solomon Islands; and Briefed found no record in the files of the council targeting Americans, though one analysis notes some overseas messaging could reach U.S. audiences. Former Administrator Samantha Power called the first batch of files, released in November, \"cherry-picked\" in a statement to Devex; Briefed found no response from former officials to this second batch.",
+   "briefing": {
+    "quickFacts": [
+     "211 documents released Dec. 3–4; the council was planned in mid-2022 and launched that fall",
+     "Officials' words: \"don't comment on anything, including off record\"; \"extremely non-public\"; \"low-profile\"",
+     "Launched before its formal approval memo cleared; voted permanent in December 2024",
+     "$10.04 million was requested only; $299,000 in documented ads in four countries; no record of targeting Americans"
+    ],
+    "notYetConfirmed": [
+     "Whether any of the $10.04 million request was ever funded",
+     "Any response from former officials to this batch"
+    ],
+    "whatHappensNext": [
+     "Possible congressional reaction; the administration has not said whether more batches are coming"
+    ]
+   }
+  },
+  {
+   "id": "permitting-law-signed",
+   "region": "us",
+   "location": "National",
+   "headline": "Trump signs bipartisan law to speed permits for energy projects",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html"
+    },
+    {
+     "name": "everycrsreport.com",
+     "url": "https://www.everycrsreport.com/reports/R49510.html"
+    }
+   ],
+   "officialSources": [
+    "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
+    "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-signs-bipartisan-american-affordability-and-jobs-act-into-law/",
+    "https://www.congress.gov/bill/119th-congress/house-bill/2347/all-actions"
+   ],
+   "summary": "President Trump on Thursday, Dec. 3, signed H.R. 2347, the Bipartisan American Affordability and Jobs Act of 2026, now Public Law 119-155, at the Interior Department. The White House says it streamlines requirements under the National Environmental Policy Act, the Clean Water Act, the Endangered Species Act and the National Historic Preservation Act, expands federal authority over interstate transmission lines, and speeds onshore and offshore energy projects. The law sets deadlines for environmental reviews and narrows their scope, restricts the government's ability to revoke permits, lets developers sue over unreasonably delayed permits, limits states' and tribes' ability to block projects under the Clean Water Act, and gives the Federal Energy Regulatory Commission more power to approve transmission lines, CNBC reported. It cuts the deadline to challenge environmental reviews in court to 150 days after final action, down from up to two years for some projects, according to the Congressional Research Service. It also requires data center developers to pay for the power generation and transmission their facilities need, the White House said. The House cleared it 249-176 on Dec. 1 after the Senate passed it 62-33 on Nov. 19. The White House projects it could cut electric bills by up to $366 a year and unlock up to $1.5 trillion in investment; those figures are the administration's. The American Clean Power Association's Jason Grumet said a major project's permitting could drop from six to eight years to two to three. The Sierra Club said the law \"strips power away from communities and Tribes,\" and many Democrats said it weakens environmental laws.",
+   "briefing": {
+    "quickFacts": [
+     "Signed Dec. 3; Public Law 119-155",
+     "150 days to sue over an environmental review",
+     "Permits harder to revoke; data center developers pay for their power",
+     "White House estimate: up to $1.5 trillion in investment"
+    ],
+    "notYetConfirmed": [
+     "How agencies will apply the new deadlines, and whether the administration will treat wind and solar projects the same as oil and gas"
+    ],
+    "whatHappensNext": [
+     "Agencies write rules and guidance to carry out the law"
+    ]
+   }
+  },
+  {
+   "id": "hormuz-tankers-explosions",
+   "region": "world",
+   "location": "Gulf of Oman",
+   "headline": "Iran says 5 oil tankers exploded near the Strait of Hormuz; claim unverified",
+   "status": "reported-only",
+   "outlets": [
+    {
+     "name": "ukmto.org",
+     "url": "https://www.ukmto.org/-/media/ukmto/products/20261205-ukmto_warning_231-26.pdf"
+    },
+    {
+     "name": "ukmto.org",
+     "url": "https://www.ukmto.org/-/media/ukmto/products/20261205-ukmto_warning_233-26-update_001.pdf"
+    },
+    {
+     "name": "DW",
+     "url": "https://www.dw.com/en/iran-says-5-tankers-struck-by-explosions-in-strait-of-hormuz/a-80151330"
+    },
+    {
+     "name": "Associated Press",
+     "url": "https://apnews.com/article/john-ratcliffe-cia-interview-trump-putin-iran-c94182c9d487e53d61d7f8af4516e247"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/national-security/cia-director-end-month-iran-will-no-oil-revenue-rcna613046"
+    }
+   ],
+   "officialSources": [],
+   "summary": "The navy of Iran's Revolutionary Guard said Saturday that five oil tankers caught fire after explosions in the eastern waters of the Strait of Hormuz, in a statement carried by Iranian media. It accused the ships of carrying crude through a \"fabricated and unauthorized southern route\" with their tracking systems off, and of ship-to-ship transfers to supertankers. The statement did not name the ships, say what caused the explosions or claim responsibility, and AP said it could not verify the account. Separately, the United Kingdom Maritime Trade Operations center reported attacks on tankers off Fujairah in the United Arab Emirates: warning 231-26 said a tanker 18 nautical miles east of Fujairah was struck by an unknown projectile, with all crew safe, and warning 233-26 said three crew from a tanker at anchor 10 nautical miles east of Fujairah were taken to hospital. No official source has linked Iran's five-tanker claim to the British agency's reports. CIA Director John Ratcliffe said Saturday that President Trump is exercising \"strategic patience\" against Iran through economic pressure, AP reported, and NBC News reported he said the U.S. blockade would cut off Iran's oil revenue by the end of December. Why it matters to the U.S.: the U.S. is at war with Iran and enforcing a blockade, and tanker attacks in the region can push up oil and gasoline prices.",
+   "briefing": {
+    "quickFacts": [
+     "Iran's Revolutionary Guard says 5 tankers exploded and burned; unverified",
+     "Iran blamed \"unauthorized routes\" and did not claim the attacks",
+     "British maritime agency: tankers struck off Fujairah; 3 crew hospitalized (warning 233-26)",
+     "CIA director: \"strategic patience\""
+    ],
+    "notYetConfirmed": [
+     "Which ships Iran is describing, what caused the explosions, and who was responsible"
+    ],
+    "whatHappensNext": [
+     "Further maritime warnings; any U.S. response"
+    ]
+   },
+   "whyItMattersToUS": "The U.S. is at war with Iran and enforcing a blockade; tanker attacks can raise oil prices"
+  },
+  {
+   "id": "ukraine-strikes-kaniv-dam",
+   "region": "world",
+   "location": "Ukraine",
+   "headline": "Russian strikes kill at least 12 across Ukraine, target Kaniv dam",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/5f374b32b07b/world/europe/four-killed-by-russian-attacks-ukraine-zelenskiy-says-2026-12-05/"
+    },
+    {
+     "name": "independent.co.uk",
+     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-putin-zelensky-cia-chief-peace-b3097245.html"
+    },
+    {
+     "name": "Associated Press",
+     "url": "https://apnews.com/article/john-ratcliffe-cia-interview-trump-putin-iran-c94182c9d487e53d61d7f8af4516e247"
+    }
+   ],
+   "officialSources": [],
+   "summary": "Russian attacks overnight and on Saturday killed at least 12 people across Ukraine, Ukrainian officials said, as missiles targeted Kyiv and the Kaniv hydroelectric power station on the Dnipro River, Reuters reported. Four people were killed in an afternoon strike on Zaporizhzhia and two by a glide bomb on the front-line village of Balabyne, regional governor Mykhailo Semikin said; one person was killed in Rivne and one in a drone strike on Izium. Prime Minister Serhii Koretskyi said the Kaniv plant was one of the attack's main targets and that it \"has no military purpose.\" The road across the dam was closed and later reopened, police said; officials have not published an assessment of damage to the plant. At the Reagan National Defense Forum in California, CIA Director John Ratcliffe said Vladimir Putin is unlikely to consider a diplomatic end to the war until at least spring, and that if Ukraine holds through the winter, \"even he will be in a position to have to consider some of the diplomatic options that he won't right now.\"",
+   "briefing": {
+    "quickFacts": [
+     "At least 12 killed, Ukrainian officials said",
+     "Missiles targeted the Kaniv dam on the Dnipro; its road crossing closed, then reopened",
+     "4 killed in Zaporizhzhia",
+     "CIA director: Putin unlikely to consider ending the war before spring"
+    ],
+    "notYetConfirmed": [
+     "Extent of damage to the Kaniv hydroelectric plant"
+    ],
+    "whatHappensNext": [
+     "Damage assessment at Kaniv; Ukraine and its allies have asked Russia to set a date for talks"
+    ]
+   },
+   "whyItMattersToUS": "U.S. intelligence assessment from the CIA director on when Putin may consider talks"
+  },
+  {
+   "id": "vulcan-elements-35-million",
+   "region": "us",
+   "location": "National",
+   "headline": "Firm linked to Trump Jr. got $35 million despite a missed condition, report says",
+   "status": "reported-only",
+   "outlets": [
+    {
+     "name": "propublica.org",
+     "url": "https://www.propublica.org/article/vulcan-elements-donald-trump-jr-government-payment"
+    },
+    {
+     "name": "independent.co.uk",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/donald-trump-jr-government-contract-b3096904.html"
+    },
+    {
+     "name": "mediaite.com",
+     "url": "https://www.mediaite.com/media/news/donald-trump-jr-linked-company-receiving-35-million-from-government-despite-not-meeting-payment-requirements-report/"
+    }
+   ],
+   "officialSources": [],
+   "summary": "The Commerce Department paid $35 million in September to Vulcan Elements, a rare earth magnet startup, even though the company did not meet a requirement tied to the money, ProPublica reported Dec. 4, citing interviews and documents. To unlock the first $35 million tranche of a $50 million CHIPS and Science Act award, Vulcan was required to spend $50 million on specific equipment; it spent about $42 million and received a waiver, ProPublica reported. An official involved in the deal told ProPublica they had never seen a company paid in full after missing a spending requirement: \"This was one of a kind.\" Donald Trump Jr.'s venture firm, 1789 Capital, has invested in Vulcan. A lawyer for 1789 Capital said it is a \"passive, minority investor,\" had no interaction with any federal official about the award or waiver, and that \"the same is true of Donald Trump Jr.\" Vulcan denied any impropriety and has said it delivered more production capacity under budget. The Commerce Department said funds are distributed only \"upon proof of eligible expenses per the contract,\" Mediaite reported. Briefed found no public primary document on the waiver; this account is as reported by ProPublica, with follow-up coverage by The Independent and Mediaite.",
+   "briefing": {
+    "quickFacts": [
+     "$35 million paid in September, ProPublica reports",
+     "Condition: spend $50 million on equipment; Vulcan spent about $42 million",
+     "An official called the waiver \"one of a kind\"",
+     "1789 Capital says it is a passive minority investor with no role"
+    ],
+    "notYetConfirmed": [
+     "No public primary document on the waiver"
+    ],
+    "whatHappensNext": [
+     "Rep. Jamie Raskin's ongoing inquiry into 1789 Capital-linked companies, The Independent reported"
+    ]
+   }
+  }
+ ],
+ "audio": {
+  "url": "https://github.com/ljis-dot/ljiindustries-site/releases/download/briefed-2026-12-06/Briefed-2026-12-06-full-twohost.mp3",
+  "durationSeconds": 162.273,
+  "aiVoices": true,
+  "chapters": [
+   {
+    "storyId": null,
+    "title": null,
+    "start": 0.0,
+    "end": 4.279
+   },
+   {
+    "storyId": "fort-hood-hasan-executed",
+    "title": "Army executes Fort Hood gunman Nidal Hasan, first military execution since 1961",
+    "start": 4.279,
+    "end": 26.672
+   },
+   {
+    "storyId": "foreign-aid-council-files",
+    "title": "Files show foreign aid agency kept its disinformation council quiet",
+    "start": 26.672,
+    "end": 61.384
+   },
+   {
+    "storyId": "permitting-law-signed",
+    "title": "Trump signs bipartisan law to speed permits for energy projects",
+    "start": 61.384,
+    "end": 84.577
+   },
+   {
+    "storyId": "hormuz-tankers-explosions",
+    "title": "Iran says 5 oil tankers exploded near the Strait of Hormuz; claim unverified",
+    "start": 84.577,
+    "end": 112.89
+   },
+   {
+    "storyId": "ukraine-strikes-kaniv-dam",
+    "title": "Russian strikes kill at least 12 across Ukraine, target Kaniv dam",
+    "start": 112.89,
+    "end": 129.382
+   },
+   {
+    "storyId": "vulcan-elements-35-million",
+    "title": "Firm linked to Trump Jr. got $35 million despite a missed condition, report says",
+    "start": 129.382,
+    "end": 154.168
+   },
+   {
+    "storyId": null,
+    "title": "Close",
+    "start": 154.168,
+    "end": 162.234
+   }
+  ]
+ },
+ "video": {
+  "url": "/briefed/media/2026-12-06/Briefed-2026-12-06-web.mp4",
+  "durationSeconds": 162.234,
+  "aiVoices": true,
+  "chapters": [
+   {
+    "storyId": null,
+    "title": "Intro",
+    "start": 0.0,
+    "end": 4.279
+   },
+   {
+    "storyId": "fort-hood-hasan-executed",
+    "title": "Army executes Fort Hood gunman Nidal Hasan, first military execution since 1961",
+    "start": 4.279,
+    "end": 26.672
+   },
+   {
+    "storyId": "foreign-aid-council-files",
+    "title": "Files show foreign aid agency kept its disinformation council quiet",
+    "start": 26.672,
+    "end": 61.384
+   },
+   {
+    "storyId": "permitting-law-signed",
+    "title": "Trump signs bipartisan law to speed permits for energy projects",
+    "start": 61.384,
+    "end": 84.577
+   },
+   {
+    "storyId": "hormuz-tankers-explosions",
+    "title": "Iran says 5 oil tankers exploded near the Strait of Hormuz; claim unverified",
+    "start": 84.577,
+    "end": 112.89
+   },
+   {
+    "storyId": "ukraine-strikes-kaniv-dam",
+    "title": "Russian strikes kill at least 12 across Ukraine, target Kaniv dam",
+    "start": 112.89,
+    "end": 129.382
+   },
+   {
+    "storyId": "vulcan-elements-35-million",
+    "title": "Firm linked to Trump Jr. got $35 million despite a missed condition, report says",
+    "start": 129.382,
+    "end": 154.168
+   },
+   {
+    "storyId": null,
+    "title": "Close",
+    "start": 154.168,
+    "end": 162.234
+   }
+  ],
+  "poster": "/briefed/media/2026-12-06/Briefed-2026-12-06-poster.jpg"
+ }
+}
