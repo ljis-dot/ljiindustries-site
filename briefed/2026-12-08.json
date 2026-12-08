@@ -1,0 +1,366 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-12-08",
+ "generatedAt": "2026-12-08",
+ "stories": [
+  {
+   "id": "pentagon-shutdown-ukraine-aid-memo",
+   "region": "us",
+   "location": "Washington",
+   "headline": "Pentagon draft order would halt Ukraine aid if the government shuts down",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo"
+    },
+    {
+     "name": "Investing.com",
+     "url": "https://www.investing.com/news/economy-news/pentagon-readies-ukraine-aid-halt-european-troop-drawdown-if-no-budget-deal-in-congress-memo-says-5072313"
+    },
+    {
+     "name": "Politico",
+     "url": "https://www.politico.com/news/2026/12/07/hegseth-says-no-budget-deal-means-end-of-ukraine-aid-european-troop-withdrawals-01197336"
+    },
+    {
+     "name": "The Hill",
+     "url": "https://thehill.com/homenews/house/6264348-threat-government-shutdown-deadline/"
+    },
+    {
+     "name": "Roll Call",
+     "url": "https://rollcall.com/2026/12/07/slimmer-spending-package-weighed-by-house-leaders/"
+    }
+   ],
+   "officialSources": [],
+   "summary": "Defense Secretary Pete Hegseth has drafted a directive that would suspend \"all activities in support of Ukraine\" by U.S. European Command and all Pentagon components if the government shuts down, according to the unsigned draft memo seen by Reuters and first reported by The Wall Street Journal. It also directs European Command, which covers about 50 countries and territories, to \"begin redeployment\" of some U.S. troops in the region; it does not say how many or from which countries, the BBC reported. The draft says the steps would be needed because of \"insufficient funding\" in a shutdown. Government funding runs until midnight Friday. On Monday President Trump posted that if \"the Democrats force a Shutdown, we will be forced to move our Troops from Asia, Europe (including Ukraine and NATO), Africa,\" and said there would be no further foreign aid, including to Ukraine. The U.S. has some 80,000 to 100,000 troops in Europe, the BBC reported. In Congress, House Republican leaders are pushing a narrower stopgap that would fund most of the government through March 19, while Senate leaders want a larger year-end package that could include the defense policy bill and a farm bill, The Hill and Roll Call reported. Active-duty troops keep working in a shutdown, though pay can be delayed.",
+   "briefing": {
+    "quickFacts": [
+     "Draft memo: suspend \"all activities in support of Ukraine\" if funding lapses",
+     "European Command would \"begin redeployment\" of some troops; no numbers given",
+     "Funding runs out at midnight Friday, Dec. 11",
+     "House stopgap would run through March 19; the Senate wants a bigger package"
+    ],
+    "notYetConfirmed": [
+     "Whether the memo will be signed, and how many troops would move"
+    ],
+    "whatHappensNext": [
+     "House and Senate votes on a funding bill before the Friday midnight deadline"
+    ]
+   }
+  },
+  {
+   "id": "tiktok-settlement-dc-projects",
+   "region": "us",
+   "location": "Washington",
+   "headline": "$300 million from TikTok settlement goes to Trump\u2019s D.C. projects",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/trumps-triumphal-arch-d-c-makeover-tiktok-settlement/"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/07/nx-s1-6067974/trump-wants-to-fund-his-arch-with-tiktok-settlement-money-critics-call-it-illegal"
+    }
+   ],
+   "officialSources": [],
+   "summary": "Vice President JD Vance confirmed Monday that the administration used the first $300 million of TikTok's $400 million settlement with the Justice Department, over claims it violated children's online privacy law, for President Trump's projects to remake parts of Washington. \"We did, I think, generously create a kind of mechanism to ensure that American tax dollars didn't have to go into that effort,\" Vance said, the BBC reported. A White House spokesperson said the use \"was thoroughly vetted and found to be legal by the Department of Justice,\" and a department spokesperson said it \"was done in accordance with the laws set by Congress.\" Settlements like this one usually go to the Treasury, where Congress decides how the money is spent, or to people who were harmed; legal ethics experts told the BBC the move is unusual and largely without precedent. The Washington Post and New York Times reported that TikTok agreed to send the money to a National Park Service account. Whether any of it pays for Trump's planned 250-foot arch is disputed: NPR reported the money would help fund the arch, a Justice Department spokesperson told the BBC none of it would be used for the arch, and CBS News quoted the department as saying the funds were not intended to pay for all of it. Sen. Patty Murray, the top Democrat on the Senate Appropriations Committee, said Trump is \"literally stealing from American families.\"",
+   "briefing": {
+    "quickFacts": [
+     "$400 million settlement announced in August; $300 million paid first",
+     "Vance confirmed the use Monday",
+     "White House: vetted and found legal by the Justice Department",
+     "Settlement money usually goes to the Treasury, where Congress controls spending"
+    ],
+    "notYetConfirmed": [
+     "Whether any of the money funds the planned arch; reports and the Justice Department differ",
+     "How many other settlements were routed the same way"
+    ],
+    "whatHappensNext": [
+     "Democrats, who take control of Congress in January, are expected to contest the spending"
+    ]
+   }
+  },
+  {
+   "id": "obamacare-enrollment-fraud-730-million",
+   "region": "us",
+   "location": "Kansas City, Mo.",
+   "headline": "31 charged in alleged $730 million Obamacare enrollment fraud",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "Associated Press",
+     "url": "https://apnews.com/article/vance-fraud-aca-obamacare-venezuela-horses-de18c736000bb3b1baf8ed9c96ee4ba0"
+    },
+    {
+     "name": "kmbc.com",
+     "url": "https://www.kmbc.com/article/kansas-city-730-million-health-insurance-fraud-indictment/74634103"
+    }
+   ],
+   "officialSources": [
+    "https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme"
+   ],
+   "summary": "A Kansas City grand jury indicted 31 South American nationals, 30 from Venezuela and one from Colombia, in what prosecutors call a scheme to defraud the government and insurers through the Affordable Care Act marketplace, the Justice Department said Monday; Vice President Vance and Attorney General Todd Blanche announced the case at the White House. Prosecutors say the defendants used other people's identities to get 333 Missouri health insurance broker licenses, then enrolled at least 536,000 people, most of them fictitious, in about 144,800 federally subsidized policies to collect per-enrollee commissions. The Treasury paid about $730 million in premiums as a result, the indictment alleges, and would have paid about $1.69 billion had the policies run their full terms. The defendants allegedly received at least $9 million in commissions and bought houses, vehicles, a horse farm and thoroughbred racehorses; the government seeks forfeiture of 49 bank accounts, 6 vehicles, 5 properties and 7 racehorses. They face 92 counts, including wire fraud and aggravated identity theft. An indictment is an allegation; all defendants are presumed innocent.",
+   "briefing": {
+    "quickFacts": [
+     "31 defendants, 92 counts, Western District of Missouri",
+     "333 broker licenses obtained with stolen identities, prosecutors say",
+     "At least 536,000 mostly fictitious enrollees; about $730 million in premiums paid",
+     "At least $9 million in commissions allegedly received"
+    ],
+    "notYetConfirmed": [
+     "These are charges, not convictions"
+    ],
+    "whatHappensNext": [
+     "Court proceedings in Kansas City; forfeiture claims on the seized assets"
+    ]
+   }
+  },
+  {
+   "id": "federal-workers-discrimination-hearings",
+   "region": "us",
+   "location": "Washington",
+   "headline": "Federal workers lose guaranteed hearing in discrimination complaints",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "govexec.com",
+     "url": "https://www.govexec.com/management/2026/12/eeoc-approves-final-rule-overhauling-federal-employees-path-file-discrimination-complaints/417609/"
+    },
+    {
+     "name": "federalnewsnetwork.com",
+     "url": "https://federalnewsnetwork.com/workforce-rightsgovernance/2026/12/eeoc-approves-major-overhaul-of-how-it-processes-federal-sector-complaints/"
+    },
+    {
+     "name": "afge.org",
+     "url": "https://www.afge.org/publication/afge-says-overhaul-of-federal-eeo-process-fails-workers-and-public/"
+    }
+   ],
+   "officialSources": [
+    "https://www.eeoc.gov/newsroom/eeoc-adopts-final-rule-improve-workplace-discrimination-complaint-process-federal"
+   ],
+   "summary": "The Equal Employment Opportunity Commission voted 2-1 on Monday to adopt a final rule overhauling how federal employees pursue discrimination complaints. Under the rule, workers no longer have a guaranteed right to ask for a hearing before an administrative judge; every accepted complaint ends in a final agency decision, and the commission may refer an appeal to a judge when it finds more proceedings \"necessary or efficient,\" Government Executive, Federal News Network and the commission reported. Class complaints will be handled by federal courts, and mandatory pre-complaint counseling is replaced by a \"request for resolution\" step. Chair Andrea Lucas said employees now wait 2.63 years on average for a decision from an administrative judge. Workers keep the right to appeal to the commission and to sue in federal court. The American Federation of Government Employees, the largest federal workers' union, said the changes let agencies act as \"the alleged discriminator, the jury, and the judge\" and that it is weighing its options, including litigation. The rule takes effect 120 days after it is published in the Federal Register and applies to new matters.",
+   "briefing": {
+    "quickFacts": [
+     "Commission vote: 2 to 1",
+     "No guaranteed hearing before an administrative judge; class complaints go to federal courts",
+     "Chair: average wait of 2.63 years for a judge's decision",
+     "Appeals to the commission and federal lawsuits remain available"
+    ],
+    "notYetConfirmed": [
+     "Whether the union sues to block the rule"
+    ],
+    "whatHappensNext": [
+     "Publication in the Federal Register; the rule takes effect 120 days later"
+    ]
+   }
+  },
+  {
+   "id": "farm-bill-food-aid-cost-shift-delay",
+   "region": "us",
+   "location": "Washington",
+   "headline": "Farm bill deal delays shifting food aid costs to states until 2030",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "stateline.org",
+     "url": "https://stateline.org/2026/12/07/repub/farm-bill-deal-would-delay-increased-state-cost-share-for-nutrition-assistance/"
+    },
+    {
+     "name": "time.com",
+     "url": "https://time.com/article/2026/12/07/snap-food-assistance-delay-farm-bill/"
+    },
+    {
+     "name": "agri-pulse.com",
+     "url": "https://www.agri-pulse.com/articles/25611-farm-bill-draft-unveiled-with-snap-deal-new-e15-text-and-no-save-our-bacon"
+    },
+    {
+     "name": "farmpolicynews.illinois.edu",
+     "url": "https://farmpolicynews.illinois.edu/2026/12/farm-bill-deal-reached-snap-cost-share-delay-year-round-e15-included-prop-12-fix-excluded/"
+    },
+    {
+     "name": "washingtonexaminer.com",
+     "url": "https://www.washingtonexaminer.com/news/house/4825866/farm-bill-agreement-government-funding-talks/"
+    }
+   ],
+   "officialSources": [],
+   "summary": "The Republican chairs and top Democrats of the House and Senate Agriculture committees released a negotiated five-year farm bill Sunday night that would delay, from 2028 to 2030, when states must start paying a share of benefits under the Supplemental Nutrition Assistance Program, or food stamps, Stateline and Agri-Pulse reported. The cost share, created by the 2025 tax and spending law, depends on each state's payment error rate. Sen. Amy Klobuchar of Minnesota, the top Democrat on the Senate committee, said the deal would \"protect state and local budgets by giving states two years to reduce error rates.\" The text would also allow year-round sales of E15, gasoline with up to 15% ethanol. The House Freedom Caucus opposes the delay: \"Accountability should start now,\" it posted Monday. Social safety net advocates have warned that the cost shift, combined with stricter work requirements, could cut off food aid for millions of Americans, Stateline reported. The bill is not law; it needs House and Senate votes, and Senate leaders want to attach it to this week's funding package.",
+   "briefing": {
+    "quickFacts": [
+     "State cost share would start in 2030 instead of 2028",
+     "Year-round sales of gasoline with 15% ethanol",
+     "House Freedom Caucus opposes the delay",
+     "Advocates say the cost shift could cut millions off food aid"
+    ],
+    "notYetConfirmed": [
+     "Whether the farm bill rides on the government funding package"
+    ],
+    "whatHappensNext": [
+     "Possible votes this week alongside the funding bill"
+    ]
+   }
+  },
+  {
+   "id": "qatar-tanker-hit-hormuz",
+   "region": "world",
+   "location": "Strait of Hormuz",
+   "headline": "Qatari gas tanker hit in Strait of Hormuz; Iran claims 4 tankers struck mines",
+   "status": "reported-only",
+   "outlets": [
+    {
+     "name": "ukmto.org",
+     "url": "https://www.ukmto.org/recent-incidents"
+    },
+    {
+     "name": "Associated Press",
+     "url": "https://apnews.com/article/iran-israel-eisenkot-houthis-december-7-2026-beb844aaa3dc06103923d0bf7f5aec91"
+    },
+    {
+     "name": "seatrade-maritime.com",
+     "url": "https://www.seatrade-maritime.com/security/qatar-calls-attack-on-lng-carrier-umm-slal-a-dangerous-escalation-"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/08/oil-wti-brent-hormuz-shipping.html"
+    },
+    {
+     "name": "turkiyetoday.com",
+     "url": "https://www.turkiyetoday.com/region/qatar-accuses-iran-of-striking-lng-tanker-in-dangerous-escalation-3234074"
+    }
+   ],
+   "officialSources": [],
+   "summary": "A liquefied natural gas tanker was struck by an unknown projectile about 9 nautical miles northeast of Khasab, Oman, on Monday while leaving the Strait of Hormuz, and a fire broke out on board, the British military's maritime trade agency said in warning 237-26; the crew were reported safe and no environmental damage was reported. Qatar's gas shipping company Nakilat confirmed its tanker Umm Salal was hit, and Qatar's Foreign Ministry blamed Iran, calling it a \"hostile act\" and a \"dangerous escalation.\" Separately, Iran's Revolutionary Guard navy said three tankers caught fire after hitting naval mines and Iran's regular navy said a fourth did; those claims have not been independently verified, AP reported. Why it matters to the U.S.: U.S. forces are blockading Iran's ports and escorting tankers through the strait, a route for about a fifth of the world's oil. So far markets have shrugged: Brent crude fell for a fourth straight session Tuesday, to about $89.50 a barrel, CNBC reported.",
+   "briefing": {
+    "quickFacts": [
+     "Tanker Umm Salal hit by a projectile; fire on board; crew safe",
+     "Qatar blames Iran",
+     "Iran claims 4 tankers struck mines; unverified",
+     "Brent crude near $89.50, down a fourth session"
+    ],
+    "notYetConfirmed": [
+     "Who fired the projectile; Iran has not claimed the strike on the Qatari tanker"
+    ],
+    "whatHappensNext": [
+     "Damage assessment by Nakilat; Qatar says it reserves the right to respond"
+    ]
+   },
+   "whyItMattersToUS": "U.S. forces are blockading Iran's ports; the strait carries about a fifth of the world's oil"
+  }
+ ],
+ "audio": {
+  "url": "https://github.com/ljis-dot/ljiindustries-site/releases/download/briefed-2026-12-08/Briefed-2026-12-08-full-twohost.mp3",
+  "durationSeconds": 157.727,
+  "aiVoices": true,
+  "chapters": [
+   {
+    "storyId": null,
+    "title": null,
+    "start": 0.0,
+    "end": 4.281
+   },
+   {
+    "storyId": "pentagon-shutdown-ukraine-aid-memo",
+    "title": "Pentagon draft order would halt Ukraine aid if the government shuts down",
+    "start": 4.281,
+    "end": 30.5
+   },
+   {
+    "storyId": "tiktok-settlement-dc-projects",
+    "title": "$300 million from TikTok settlement goes to Trump\u2019s D.C. projects",
+    "start": 30.5,
+    "end": 55.94
+   },
+   {
+    "storyId": "obamacare-enrollment-fraud-730-million",
+    "title": "31 charged in alleged $730 million Obamacare enrollment fraud",
+    "start": 55.94,
+    "end": 79.759
+   },
+   {
+    "storyId": "federal-workers-discrimination-hearings",
+    "title": "Federal workers lose guaranteed hearing in discrimination complaints",
+    "start": 79.759,
+    "end": 104.859
+   },
+   {
+    "storyId": "farm-bill-food-aid-cost-shift-delay",
+    "title": "Farm bill deal delays shifting food aid costs to states until 2030",
+    "start": 104.859,
+    "end": 125.805
+   },
+   {
+    "storyId": "qatar-tanker-hit-hormuz",
+    "title": "Qatari gas tanker hit in Strait of Hormuz; Iran claims 4 tankers struck mines",
+    "start": 125.805,
+    "end": 149.624
+   },
+   {
+    "storyId": null,
+    "title": "Close",
+    "start": 149.624,
+    "end": 157.69
+   }
+  ]
+ },
+ "video": {
+  "url": "/briefed/media/2026-12-08/Briefed-2026-12-08-web.mp4",
+  "durationSeconds": 157.69,
+  "aiVoices": true,
+  "chapters": [
+   {
+    "storyId": null,
+    "title": "Intro",
+    "start": 0.0,
+    "end": 4.281
+   },
+   {
+    "storyId": "pentagon-shutdown-ukraine-aid-memo",
+    "title": "Pentagon draft order would halt Ukraine aid if the government shuts down",
+    "start": 4.281,
+    "end": 30.5
+   },
+   {
+    "storyId": "tiktok-settlement-dc-projects",
+    "title": "$300 million from TikTok settlement goes to Trump\u2019s D.C. projects",
+    "start": 30.5,
+    "end": 55.94
+   },
+   {
+    "storyId": "obamacare-enrollment-fraud-730-million",
+    "title": "31 charged in alleged $730 million Obamacare enrollment fraud",
+    "start": 55.94,
+    "end": 79.759
+   },
+   {
+    "storyId": "federal-workers-discrimination-hearings",
+    "title": "Federal workers lose guaranteed hearing in discrimination complaints",
+    "start": 79.759,
+    "end": 104.859
+   },
+   {
+    "storyId": "farm-bill-food-aid-cost-shift-delay",
+    "title": "Farm bill deal delays shifting food aid costs to states until 2030",
+    "start": 104.859,
+    "end": 125.805
+   },
+   {
+    "storyId": "qatar-tanker-hit-hormuz",
+    "title": "Qatari gas tanker hit in Strait of Hormuz; Iran claims 4 tankers struck mines",
+    "start": 125.805,
+    "end": 149.624
+   },
+   {
+    "storyId": null,
+    "title": "Close",
+    "start": 149.624,
+    "end": 157.69
+   }
+  ],
+  "poster": "/briefed/media/2026-12-08/Briefed-2026-12-08-poster.jpg"
+ }
+}
