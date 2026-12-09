@@ -1,366 +1,336 @@
 {
  "schemaVersion": 1,
- "date": "2026-12-08",
- "generatedAt": "2026-12-08",
+ "date": "2026-12-09",
+ "generatedAt": "2026-12-09",
  "stories": [
   {
-   "id": "pentagon-shutdown-ukraine-aid-memo",
+   "id": "fed-rate-decision-trump-cut-push",
    "region": "us",
    "location": "Washington",
-   "headline": "Pentagon draft order would halt Ukraine aid if the government shuts down",
+   "headline": "Fed expected to raise rates today despite Trump\u2019s push for a \u2018giant\u2019 cut",
    "status": "sourced",
    "outlets": [
     {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo"
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/business/economy/federal-reserve-interest-rate-decision-preview-rcna613367"
     },
     {
-     "name": "Investing.com",
-     "url": "https://www.investing.com/news/economy-news/pentagon-readies-ukraine-aid-halt-european-troop-drawdown-if-no-budget-deal-in-congress-memo-says-5072313"
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html"
     },
     {
-     "name": "Politico",
-     "url": "https://www.politico.com/news/2026/12/07/hegseth-says-no-budget-deal-means-end-of-ukraine-aid-european-troop-withdrawals-01197336"
-    },
-    {
-     "name": "The Hill",
-     "url": "https://thehill.com/homenews/house/6264348-threat-government-shutdown-deadline/"
-    },
-    {
-     "name": "Roll Call",
-     "url": "https://rollcall.com/2026/12/07/slimmer-spending-package-weighed-by-house-leaders/"
+     "name": "Reuters",
+     "url": "https://www.reuters.com/business/wall-street-sees-fed-walking-tightrope-rates-after-hikes-2026-12-09/"
     }
    ],
-   "officialSources": [],
-   "summary": "Defense Secretary Pete Hegseth has drafted a directive that would suspend \"all activities in support of Ukraine\" by U.S. European Command and all Pentagon components if the government shuts down, according to the unsigned draft memo seen by Reuters and first reported by The Wall Street Journal. It also directs European Command, which covers about 50 countries and territories, to \"begin redeployment\" of some U.S. troops in the region; it does not say how many or from which countries, the BBC reported. The draft says the steps would be needed because of \"insufficient funding\" in a shutdown. Government funding runs until midnight Friday. On Monday President Trump posted that if \"the Democrats force a Shutdown, we will be forced to move our Troops from Asia, Europe (including Ukraine and NATO), Africa,\" and said there would be no further foreign aid, including to Ukraine. The U.S. has some 80,000 to 100,000 troops in Europe, the BBC reported. In Congress, House Republican leaders are pushing a narrower stopgap that would fund most of the government through March 19, while Senate leaders want a larger year-end package that could include the defense policy bill and a farm bill, The Hill and Roll Call reported. Active-duty troops keep working in a shutdown, though pay can be delayed.",
+   "officialSources": [
+    "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+   ],
+   "summary": "The Federal Reserve is widely expected to raise its key interest rate by a quarter of a percentage point on Wednesday, from a range of 3.75% to 4% to a range of 4% to 4.25%, even as President Trump demands a \"giant\" cut. Markets put the odds of a quarter-point increase at about 95% as of Tuesday afternoon, NBC News reported, and inflation has run above the Fed's 2% target for almost six years, Reuters reported. It would be the second increase under Chair Kevin Warsh, whom Trump appointed. Natalie Harp, an assistant to the president, emailed members of the Fed's Board of Governors over the weekend to pass on a message from Trump urging lower rates, two people familiar with the email told CNBC; a White House official told CNBC, \"The Fed is totally political,\" and a Fed spokesperson declined to comment. Trump also posted on Sunday that \"U.S. INTEREST RATES ARE FAR TOO HIGH.\" The Fed's statement and new economic projections are due at 2 p.m. ET, with Warsh's news conference at 2:30 p.m.",
    "briefing": {
     "quickFacts": [
-     "Draft memo: suspend \"all activities in support of Ukraine\" if funding lapses",
-     "European Command would \"begin redeployment\" of some troops; no numbers given",
-     "Funding runs out at midnight Friday, Dec. 11",
-     "House stopgap would run through March 19; the Senate wants a bigger package"
+     "Expected: a quarter-point increase to a 4% to 4.25% range",
+     "Market odds of about 95%, NBC News reported Tuesday",
+     "Trump aide Natalie Harp emailed Fed governors urging lower rates, CNBC reported",
+     "Decision at 2 p.m. ET; news conference at 2:30 p.m."
     ],
     "notYetConfirmed": [
-     "Whether the memo will be signed, and how many troops would move"
+     "The decision itself, which comes after this edition",
+     "The exact contents of the email to the governors, which CNBC could not determine"
     ],
     "whatHappensNext": [
-     "House and Senate votes on a funding bill before the Friday midnight deadline"
+     "The Fed's statement and projections at 2 p.m. ET; November consumer prices on Thursday"
     ]
    }
   },
   {
-   "id": "tiktok-settlement-dc-projects",
+   "id": "shutdown-stopgap-house-vote",
    "region": "us",
    "location": "Washington",
-   "headline": "$300 million from TikTok settlement goes to Trump\u2019s D.C. projects",
+   "headline": "House to vote on stopgap funding through March as Friday shutdown deadline nears",
    "status": "sourced",
    "outlets": [
     {
      "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/trumps-triumphal-arch-d-c-makeover-tiktok-settlement/"
+     "url": "https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/"
     },
+    {
+     "name": "news.bgov.com",
+     "url": "https://news.bgov.com/bloomberg-government-news/house-and-senate-race-to-pass-competing-bills-shutdown-tracker"
+    }
+   ],
+   "officialSources": [
+    "https://appropriations.house.gov/news/press-releases/committee-releases-bipartisan-measure-keep-government-open-enact-two-full-year"
+   ],
+   "summary": "Government funding runs out at 12 a.m. on Saturday, Dec. 12, the end of Friday. House leaders on Tuesday released a stopgap bill that would keep most of the government funded at current levels through March 19, while attaching full-year funding for the legislative branch and for military construction and Veterans Affairs, the House Appropriations Committee said. The House could vote as soon as Wednesday, Bloomberg Government reported. Speaker Mike Johnson, a Louisiana Republican, called it \"the simplest, nonpartisan way\" to avoid a shutdown, CBS News reported. Senate Majority Leader John Thune, a South Dakota Republican, wants a broader package that adds defense money, the defense policy bill, a surveillance law extension and the farm bill, and the Senate has a procedural vote scheduled Wednesday. Senate Democrats, whose votes are needed to reach 60, are pushing an amendment that would bar Pentagon money for the Iran war except for defensive purposes; Sen. Tim Kaine, a Virginia Democrat, said the two sides are \"in shouting distance.\"",
+   "briefing": {
+    "quickFacts": [
+     "Funding expires at the end of Friday, Dec. 11",
+     "House bill: current funding levels through March 19, plus two full-year bills",
+     "Senate Republicans want a bigger package with defense money and the farm bill",
+     "Senate Democrats seek limits on Iran war spending"
+    ],
+    "notYetConfirmed": [
+     "Whether the House bill can get the Democratic votes it would need in the Senate",
+     "Final text of the Senate package"
+    ],
+    "whatHappensNext": [
+     "House and Senate votes before the Friday midnight deadline"
+    ]
+   }
+  },
+  {
+   "id": "third-country-deportations-supreme-court",
+   "region": "us",
+   "location": "Washington",
+   "headline": "Supreme Court weighs deporting migrants to countries where they have no ties",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/supreme-court-third-country-deportations/"
+    },
+    {
+     "name": "SCOTUSblog",
+     "url": "https://www.scotusblog.com/2026/12/justices-to-hear-challenge-to-trump-administrations-deportation-of-immigrants-to-third-party-cou/"
+    }
+   ],
+   "officialSources": [
+    "https://www.supremecourt.gov/docket/docketfiles/html/public/26-426.html"
+   ],
+   "summary": "The Supreme Court hears arguments Wednesday in Department of Homeland Security v. D.V.D., No. 26-426, a challenge to the administration's practice of deporting immigrants to countries not named in their removal orders, known as third-country removals. Under Homeland Security policy, officials can send migrants to a third country without notice if that country gives blanket assurances it will not harm them; where there are no such assurances, the policy calls for at least 24 hours' notice, CBS News and SCOTUSblog reported. A federal judge in Massachusetts ruled the policy violates due process, and an appeals court largely upheld that, but the Supreme Court paused the rulings on Sept. 29 and let the removals continue while it decides. More than 30 countries have agreed to take deportees, CBS News reported, and Democrats on the Senate Foreign Relations Committee say the administration has committed at least $410 million to the deals, including $81 million in direct payments. The Justice Department argues federal courts cannot block the policy for an entire class of noncitizens. A ruling is likely next year.",
+   "briefing": {
+    "quickFacts": [
+     "Case: Department of Homeland Security v. D.V.D., argued Dec. 9",
+     "More than 30 countries have agreed to take deportees, CBS News reported",
+     "At least $410 million committed, Senate Foreign Relations Committee Democrats say",
+     "The justices let the removals continue while the case is decided"
+    ],
+    "notYetConfirmed": [
+     "How the justices will rule; a decision is likely next year"
+    ],
+    "whatHappensNext": [
+     "Argument transcript and audio from the court later Wednesday"
+    ]
+   }
+  },
+  {
+   "id": "havana-syndrome-cia-house-report",
+   "region": "us",
+   "location": "Washington",
+   "headline": "House intelligence report says CIA interfered with \u2018Havana syndrome\u2019 research",
+   "status": "sourced",
+   "outlets": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o"
+     "url": "https://www.bbc.co.uk/news/articles/cm2d92n3ny2lo"
     },
     {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/07/nx-s1-6067974/trump-wants-to-fund-his-arch-with-tiktok-settlement-money-critics-call-it-illegal"
-    }
-   ],
-   "officialSources": [],
-   "summary": "Vice President JD Vance confirmed Monday that the administration used the first $300 million of TikTok's $400 million settlement with the Justice Department, over claims it violated children's online privacy law, for President Trump's projects to remake parts of Washington. \"We did, I think, generously create a kind of mechanism to ensure that American tax dollars didn't have to go into that effort,\" Vance said, the BBC reported. A White House spokesperson said the use \"was thoroughly vetted and found to be legal by the Department of Justice,\" and a department spokesperson said it \"was done in accordance with the laws set by Congress.\" Settlements like this one usually go to the Treasury, where Congress decides how the money is spent, or to people who were harmed; legal ethics experts told the BBC the move is unusual and largely without precedent. The Washington Post and New York Times reported that TikTok agreed to send the money to a National Park Service account. Whether any of it pays for Trump's planned 250-foot arch is disputed: NPR reported the money would help fund the arch, a Justice Department spokesperson told the BBC none of it would be used for the arch, and CBS News quoted the department as saying the funds were not intended to pay for all of it. Sen. Patty Murray, the top Democrat on the Senate Appropriations Committee, said Trump is \"literally stealing from American families.\"",
-   "briefing": {
-    "quickFacts": [
-     "$400 million settlement announced in August; $300 million paid first",
-     "Vance confirmed the use Monday",
-     "White House: vetted and found legal by the Justice Department",
-     "Settlement money usually goes to the Treasury, where Congress controls spending"
-    ],
-    "notYetConfirmed": [
-     "Whether any of the money funds the planned arch; reports and the Justice Department differ",
-     "How many other settlements were routed the same way"
-    ],
-    "whatHappensNext": [
-     "Democrats, who take control of Congress in January, are expected to contest the spending"
-    ]
-   }
-  },
-  {
-   "id": "obamacare-enrollment-fraud-730-million",
-   "region": "us",
-   "location": "Kansas City, Mo.",
-   "headline": "31 charged in alleged $730 million Obamacare enrollment fraud",
-   "status": "sourced",
-   "outlets": [
-    {
-     "name": "Associated Press",
-     "url": "https://apnews.com/article/vance-fraud-aca-obamacare-venezuela-horses-de18c736000bb3b1baf8ed9c96ee4ba0"
-    },
-    {
-     "name": "kmbc.com",
-     "url": "https://www.kmbc.com/article/kansas-city-730-million-health-insurance-fraud-indictment/74634103"
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/09/havana-syndrome-house-committee-report-findings-cia"
     }
    ],
    "officialSources": [
-    "https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme"
+    "https://intelligence.house.gov/2026/12/08/chairman-crawford-house-intelligence-committee-release-unclassified-investigative-report-into-ics-mishandling-of-anomalous-health-incidents/"
    ],
-   "summary": "A Kansas City grand jury indicted 31 South American nationals, 30 from Venezuela and one from Colombia, in what prosecutors call a scheme to defraud the government and insurers through the Affordable Care Act marketplace, the Justice Department said Monday; Vice President Vance and Attorney General Todd Blanche announced the case at the White House. Prosecutors say the defendants used other people's identities to get 333 Missouri health insurance broker licenses, then enrolled at least 536,000 people, most of them fictitious, in about 144,800 federally subsidized policies to collect per-enrollee commissions. The Treasury paid about $730 million in premiums as a result, the indictment alleges, and would have paid about $1.69 billion had the policies run their full terms. The defendants allegedly received at least $9 million in commissions and bought houses, vehicles, a horse farm and thoroughbred racehorses; the government seeks forfeiture of 49 bank accounts, 6 vehicles, 5 properties and 7 racehorses. They face 92 counts, including wire fraud and aggravated identity theft. An indictment is an allegation; all defendants are presumed innocent.",
+   "summary": "The House Intelligence Committee on Tuesday released an unclassified report from its four-year investigation into how intelligence agencies handled \"anomalous health incidents,\" known as Havana syndrome, the unexplained symptoms reported by U.S. diplomats, spies and their families. The report, from the Republican-led committee and approved by the full committee on Nov. 17, says \"the CIA and its select group of NIH collaborators engaged in highly questionable behaviors, which they then attempted to cover up.\" It says officials pressured researchers to downplay findings of brain injuries, gave outsized weight to a National Institutes of Health study that found none, and told University of Miami researchers to stop using the term \"brain injury,\" the BBC and The Guardian reported. One CIA officer testified he was told he had to join a National Institutes of Health study to receive medical treatment. Chairman Rick Crawford, an Arkansas Republican, said the investigation produced two criminal referrals to the Justice Department. The CIA said it had given the committee \"extraordinary access.\" The report does not settle what causes the condition. More than 1,400 U.S. staff have reported incidents, the BBC reported.",
    "briefing": {
     "quickFacts": [
-     "31 defendants, 92 counts, Western District of Missouri",
-     "333 broker licenses obtained with stolen identities, prosecutors say",
-     "At least 536,000 mostly fictitious enrollees; about $730 million in premiums paid",
-     "At least $9 million in commissions allegedly received"
+     "Unclassified report released Dec. 8; a classified version went to lawmakers",
+     "Says the CIA pressured researchers to downplay brain injuries",
+     "Two criminal referrals to the Justice Department",
+     "The CIA says it gave the committee extraordinary access"
     ],
     "notYetConfirmed": [
-     "These are charges, not convictions"
+     "What causes Havana syndrome, and whether a foreign adversary is involved",
+     "Who the criminal referrals name, and whether the Justice Department acts on them"
     ],
     "whatHappensNext": [
-     "Court proceedings in Kansas City; forfeiture claims on the seized assets"
+     "Crawford says the committee will keep pressing for accountability in the new Congress"
     ]
    }
   },
   {
-   "id": "federal-workers-discrimination-hearings",
+   "id": "kratom-7-oh-federal-ban",
    "region": "us",
-   "location": "Washington",
-   "headline": "Federal workers lose guaranteed hearing in discrimination complaints",
-   "status": "sourced",
-   "outlets": [
-    {
-     "name": "govexec.com",
-     "url": "https://www.govexec.com/management/2026/12/eeoc-approves-final-rule-overhauling-federal-employees-path-file-discrimination-complaints/417609/"
-    },
-    {
-     "name": "federalnewsnetwork.com",
-     "url": "https://federalnewsnetwork.com/workforce-rightsgovernance/2026/12/eeoc-approves-major-overhaul-of-how-it-processes-federal-sector-complaints/"
-    },
-    {
-     "name": "afge.org",
-     "url": "https://www.afge.org/publication/afge-says-overhaul-of-federal-eeo-process-fails-workers-and-public/"
-    }
-   ],
-   "officialSources": [
-    "https://www.eeoc.gov/newsroom/eeoc-adopts-final-rule-improve-workplace-discrimination-complaint-process-federal"
-   ],
-   "summary": "The Equal Employment Opportunity Commission voted 2-1 on Monday to adopt a final rule overhauling how federal employees pursue discrimination complaints. Under the rule, workers no longer have a guaranteed right to ask for a hearing before an administrative judge; every accepted complaint ends in a final agency decision, and the commission may refer an appeal to a judge when it finds more proceedings \"necessary or efficient,\" Government Executive, Federal News Network and the commission reported. Class complaints will be handled by federal courts, and mandatory pre-complaint counseling is replaced by a \"request for resolution\" step. Chair Andrea Lucas said employees now wait 2.63 years on average for a decision from an administrative judge. Workers keep the right to appeal to the commission and to sue in federal court. The American Federation of Government Employees, the largest federal workers' union, said the changes let agencies act as \"the alleged discriminator, the jury, and the judge\" and that it is weighing its options, including litigation. The rule takes effect 120 days after it is published in the Federal Register and applies to new matters.",
-   "briefing": {
-    "quickFacts": [
-     "Commission vote: 2 to 1",
-     "No guaranteed hearing before an administrative judge; class complaints go to federal courts",
-     "Chair: average wait of 2.63 years for a judge's decision",
-     "Appeals to the commission and federal lawsuits remain available"
-    ],
-    "notYetConfirmed": [
-     "Whether the union sues to block the rule"
-    ],
-    "whatHappensNext": [
-     "Publication in the Federal Register; the rule takes effect 120 days later"
-    ]
-   }
-  },
-  {
-   "id": "farm-bill-food-aid-cost-shift-delay",
-   "region": "us",
-   "location": "Washington",
-   "headline": "Farm bill deal delays shifting food aid costs to states until 2030",
+   "location": "Nationwide",
+   "headline": "Federal ban on concentrated kratom product 7-OH takes effect nationwide",
    "status": "sourced",
    "outlets": [
     {
      "name": "stateline.org",
-     "url": "https://stateline.org/2026/12/07/repub/farm-bill-deal-would-delay-increased-state-cost-share-for-nutrition-assistance/"
+     "url": "https://stateline.org/2026/12/08/federal-ban-on-potent-7-oh-other-kratom-derivatives-takes-effect-nationwide/"
     },
     {
-     "name": "time.com",
-     "url": "https://time.com/article/2026/12/07/snap-food-assistance-delay-farm-bill/"
-    },
-    {
-     "name": "agri-pulse.com",
-     "url": "https://www.agri-pulse.com/articles/25611-farm-bill-draft-unveiled-with-snap-deal-new-e15-text-and-no-save-our-bacon"
-    },
-    {
-     "name": "farmpolicynews.illinois.edu",
-     "url": "https://farmpolicynews.illinois.edu/2026/12/farm-bill-deal-reached-snap-cost-share-delay-year-round-e15-included-prop-12-fix-excluded/"
-    },
-    {
-     "name": "washingtonexaminer.com",
-     "url": "https://www.washingtonexaminer.com/news/house/4825866/farm-bill-agreement-government-funding-talks/"
+     "name": "wral.com",
+     "url": "https://www.wral.com/news/local/federal-crackdown-on-7-oh-takes-effect-wednesday-december-2026/"
     }
    ],
-   "officialSources": [],
-   "summary": "The Republican chairs and top Democrats of the House and Senate Agriculture committees released a negotiated five-year farm bill Sunday night that would delay, from 2028 to 2030, when states must start paying a share of benefits under the Supplemental Nutrition Assistance Program, or food stamps, Stateline and Agri-Pulse reported. The cost share, created by the 2025 tax and spending law, depends on each state's payment error rate. Sen. Amy Klobuchar of Minnesota, the top Democrat on the Senate committee, said the deal would \"protect state and local budgets by giving states two years to reduce error rates.\" The text would also allow year-round sales of E15, gasoline with up to 15% ethanol. The House Freedom Caucus opposes the delay: \"Accountability should start now,\" it posted Monday. Social safety net advocates have warned that the cost shift, combined with stricter work requirements, could cut off food aid for millions of Americans, Stateline reported. The bill is not law; it needs House and Senate votes, and Senate leaders want to attach it to this week's funding package.",
+   "officialSources": [
+    "https://public-inspection.federalregister.gov/2026-24914.pdf"
+   ],
+   "summary": "Federal restrictions on concentrated 7-hydroxymitragynine, known as 7-OH, take effect Wednesday. The Drug Enforcement Administration issued two temporary scheduling orders: one places 7-OH and a related compound, mitragynine pseudoindoxyl, in Schedule I, the most restrictive federal drug category, when they are above a set threshold, and the other keeps two related compounds in Schedule I, Stateline reported. The rules do not cover traditional kratom leaf, which naturally contains trace amounts of 7-OH. Concentrated 7-OH products have spread to gas stations, smoke shops and online sellers as tablets, gummies and liquid shots. \"Concentrated 7-OH can cause addiction and overdose, even when it comes in a package that looks like candy,\" Health and Human Services Secretary Robert F. Kennedy Jr. said. U.S. poison control centers received 901 reports of 7-OH exposure in the first half of 2026, up from 593 in all of 2025, according to America's Poison Centers. Some addiction doctors support the rules but warn that people who depend on the products may struggle with withdrawal without more treatment, Stateline reported.",
    "briefing": {
     "quickFacts": [
-     "State cost share would start in 2030 instead of 2028",
-     "Year-round sales of gasoline with 15% ethanol",
-     "House Freedom Caucus opposes the delay",
-     "Advocates say the cost shift could cut millions off food aid"
+     "Temporary Schedule I placement of concentrated 7-OH above a set threshold",
+     "Regular kratom leaf is not covered",
+     "901 poison center exposures in the first half of 2026, 593 in all of 2025"
     ],
     "notYetConfirmed": [
-     "Whether the farm bill rides on the government funding package"
+     "How quickly stores stop selling the products, and how enforcement will work"
     ],
     "whatHappensNext": [
-     "Possible votes this week alongside the funding bill"
+     "Temporary scheduling can be followed by a permanent rule"
     ]
    }
   },
   {
-   "id": "qatar-tanker-hit-hormuz",
+   "id": "houthi-strike-riyadh-kingdom-tower",
    "region": "world",
-   "location": "Strait of Hormuz",
-   "headline": "Qatari gas tanker hit in Strait of Hormuz; Iran claims 4 tankers struck mines",
+   "location": "Riyadh",
+   "headline": "Houthi strike damages Riyadh\u2019s Kingdom Tower, injuring 13",
    "status": "reported-only",
    "outlets": [
     {
-     "name": "ukmto.org",
-     "url": "https://www.ukmto.org/recent-incidents"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site"
     },
     {
-     "name": "Associated Press",
-     "url": "https://apnews.com/article/iran-israel-eisenkot-houthis-december-7-2026-beb844aaa3dc06103923d0bf7f5aec91"
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo"
     },
     {
-     "name": "seatrade-maritime.com",
-     "url": "https://www.seatrade-maritime.com/security/qatar-calls-attack-on-lng-carrier-umm-slal-a-dangerous-escalation-"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/08/oil-wti-brent-hormuz-shipping.html"
-    },
-    {
-     "name": "turkiyetoday.com",
-     "url": "https://www.turkiyetoday.com/region/qatar-accuses-iran-of-striking-lng-tanker-in-dangerous-escalation-3234074"
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/middle-east/missile-hits-central-riyadh-after-houthis-threaten-attack-tower-reuters-witness-2026-12-08/"
     }
    ],
    "officialSources": [],
-   "summary": "A liquefied natural gas tanker was struck by an unknown projectile about 9 nautical miles northeast of Khasab, Oman, on Monday while leaving the Strait of Hormuz, and a fire broke out on board, the British military's maritime trade agency said in warning 237-26; the crew were reported safe and no environmental damage was reported. Qatar's gas shipping company Nakilat confirmed its tanker Umm Salal was hit, and Qatar's Foreign Ministry blamed Iran, calling it a \"hostile act\" and a \"dangerous escalation.\" Separately, Iran's Revolutionary Guard navy said three tankers caught fire after hitting naval mines and Iran's regular navy said a fourth did; those claims have not been independently verified, AP reported. Why it matters to the U.S.: U.S. forces are blockading Iran's ports and escorting tankers through the strait, a route for about a fifth of the world's oil. So far markets have shrugged: Brent crude fell for a fourth straight session Tuesday, to about $89.50 a barrel, CNBC reported.",
+   "summary": "A projectile hit Kingdom Tower, a landmark skyscraper in central Riyadh, injuring 13 people, seven Saudi citizens and six foreign residents, Saudi Arabia's Civil Defence said, in an attack officials blamed on Yemen's Iran-backed Houthi rebels. A spokesperson for the Saudi-led coalition said air defenses intercepted and destroyed two ballistic missiles fired toward the capital, and that a tower \"sustained material damage\" that was still being assessed. Prince Alwaleed bin Talal, who is tied to the building's ownership, said he ordered repairs to begin. The Houthis had warned on Tuesday that the tower was a \"legitimate target\" and urged people to leave, Al Jazeera reported. It is the third Houthi attack on a Riyadh tower since Dec. 3, after shrapnel wounded at least four people near the Taawanyah Tower and a drone caused minor damage to the Faisaliah Tower on Sunday. Why it matters to the U.S.: Saudi Arabia is a close American security partner and one of the world's largest oil producers, and the attacks come amid the Iran war.",
    "briefing": {
     "quickFacts": [
-     "Tanker Umm Salal hit by a projectile; fire on board; crew safe",
-     "Qatar blames Iran",
-     "Iran claims 4 tankers struck mines; unverified",
-     "Brent crude near $89.50, down a fourth session"
+     "13 injured at Kingdom Tower, Saudi Civil Defence says",
+     "Two ballistic missiles intercepted, the coalition says",
+     "Third attack on a Riyadh tower since Dec. 3"
     ],
     "notYetConfirmed": [
-     "Who fired the projectile; Iran has not claimed the strike on the Qatari tanker"
+     "The extent of damage to the tower"
     ],
     "whatHappensNext": [
-     "Damage assessment by Nakilat; Qatar says it reserves the right to respond"
+     "Saudi damage assessment; possible coalition strikes in response"
     ]
    },
-   "whyItMattersToUS": "U.S. forces are blockading Iran's ports; the strait carries about a fifth of the world's oil"
+   "whyItMattersToUS": "Saudi Arabia is a close American security partner and a top oil producer; the attacks come amid the Iran war"
   }
  ],
  "audio": {
-  "url": "https://github.com/ljis-dot/ljiindustries-site/releases/download/briefed-2026-12-08/Briefed-2026-12-08-full-twohost.mp3",
-  "durationSeconds": 157.727,
+  "url": "https://github.com/ljis-dot/ljiindustries-site/releases/download/briefed-2026-12-09/Briefed-2026-12-09-full-twohost.mp3",
+  "durationSeconds": 157.388,
   "aiVoices": true,
   "chapters": [
    {
     "storyId": null,
     "title": null,
     "start": 0.0,
-    "end": 4.281
+    "end": 4.269
    },
    {
-    "storyId": "pentagon-shutdown-ukraine-aid-memo",
-    "title": "Pentagon draft order would halt Ukraine aid if the government shuts down",
-    "start": 4.281,
-    "end": 30.5
+    "storyId": "fed-rate-decision-trump-cut-push",
+    "title": "Fed expected to raise rates today despite Trump\u2019s push for a \u2018giant\u2019 cut",
+    "start": 4.269,
+    "end": 30.148
    },
    {
-    "storyId": "tiktok-settlement-dc-projects",
-    "title": "$300 million from TikTok settlement goes to Trump\u2019s D.C. projects",
-    "start": 30.5,
-    "end": 55.94
+    "storyId": "shutdown-stopgap-house-vote",
+    "title": "House to vote on stopgap funding through March as Friday shutdown deadline nears",
+    "start": 30.148,
+    "end": 53.341
    },
    {
-    "storyId": "obamacare-enrollment-fraud-730-million",
-    "title": "31 charged in alleged $730 million Obamacare enrollment fraud",
-    "start": 55.94,
-    "end": 79.759
+    "storyId": "third-country-deportations-supreme-court",
+    "title": "Supreme Court weighs deporting migrants to countries where they have no ties",
+    "start": 53.341,
+    "end": 76.847
    },
    {
-    "storyId": "federal-workers-discrimination-hearings",
-    "title": "Federal workers lose guaranteed hearing in discrimination complaints",
-    "start": 79.759,
-    "end": 104.859
+    "storyId": "havana-syndrome-cia-house-report",
+    "title": "House intelligence report says CIA interfered with \u2018Havana syndrome\u2019 research",
+    "start": 76.847,
+    "end": 102.913
    },
    {
-    "storyId": "farm-bill-food-aid-cost-shift-delay",
-    "title": "Farm bill deal delays shifting food aid costs to states until 2030",
-    "start": 104.859,
-    "end": 125.805
+    "storyId": "kratom-7-oh-federal-ban",
+    "title": "Federal ban on concentrated kratom product 7-OH takes effect nationwide",
+    "start": 102.913,
+    "end": 128.013
    },
    {
-    "storyId": "qatar-tanker-hit-hormuz",
-    "title": "Qatari gas tanker hit in Strait of Hormuz; Iran claims 4 tankers struck mines",
-    "start": 125.805,
-    "end": 149.624
+    "storyId": "houthi-strike-riyadh-kingdom-tower",
+    "title": "Houthi strike damages Riyadh\u2019s Kingdom Tower, injuring 13",
+    "start": 128.013,
+    "end": 149.272
    },
    {
     "storyId": null,
     "title": "Close",
-    "start": 149.624,
-    "end": 157.69
+    "start": 149.272,
+    "end": 157.338
    }
   ]
  },
  "video": {
-  "url": "/briefed/media/2026-12-08/Briefed-2026-12-08-web.mp4",
-  "durationSeconds": 157.69,
+  "url": "/briefed/media/2026-12-09/Briefed-2026-12-09-web.mp4",
+  "durationSeconds": 157.338,
   "aiVoices": true,
   "chapters": [
    {
     "storyId": null,
     "title": "Intro",
     "start": 0.0,
-    "end": 4.281
+    "end": 4.269
    },
    {
-    "storyId": "pentagon-shutdown-ukraine-aid-memo",
-    "title": "Pentagon draft order would halt Ukraine aid if the government shuts down",
-    "start": 4.281,
-    "end": 30.5
+    "storyId": "fed-rate-decision-trump-cut-push",
+    "title": "Fed expected to raise rates today despite Trump\u2019s push for a \u2018giant\u2019 cut",
+    "start": 4.269,
+    "end": 30.148
    },
    {
-    "storyId": "tiktok-settlement-dc-projects",
-    "title": "$300 million from TikTok settlement goes to Trump\u2019s D.C. projects",
-    "start": 30.5,
-    "end": 55.94
+    "storyId": "shutdown-stopgap-house-vote",
+    "title": "House to vote on stopgap funding through March as Friday shutdown deadline nears",
+    "start": 30.148,
+    "end": 53.341
    },
    {
-    "storyId": "obamacare-enrollment-fraud-730-million",
-    "title": "31 charged in alleged $730 million Obamacare enrollment fraud",
-    "start": 55.94,
-    "end": 79.759
+    "storyId": "third-country-deportations-supreme-court",
+    "title": "Supreme Court weighs deporting migrants to countries where they have no ties",
+    "start": 53.341,
+    "end": 76.847
    },
    {
-    "storyId": "federal-workers-discrimination-hearings",
-    "title": "Federal workers lose guaranteed hearing in discrimination complaints",
-    "start": 79.759,
-    "end": 104.859
+    "storyId": "havana-syndrome-cia-house-report",
+    "title": "House intelligence report says CIA interfered with \u2018Havana syndrome\u2019 research",
+    "start": 76.847,
+    "end": 102.913
    },
    {
-    "storyId": "farm-bill-food-aid-cost-shift-delay",
-    "title": "Farm bill deal delays shifting food aid costs to states until 2030",
-    "start": 104.859,
-    "end": 125.805
+    "storyId": "kratom-7-oh-federal-ban",
+    "title": "Federal ban on concentrated kratom product 7-OH takes effect nationwide",
+    "start": 102.913,
+    "end": 128.013
    },
    {
-    "storyId": "qatar-tanker-hit-hormuz",
-    "title": "Qatari gas tanker hit in Strait of Hormuz; Iran claims 4 tankers struck mines",
-    "start": 125.805,
-    "end": 149.624
+    "storyId": "houthi-strike-riyadh-kingdom-tower",
+    "title": "Houthi strike damages Riyadh\u2019s Kingdom Tower, injuring 13",
+    "start": 128.013,
+    "end": 149.272
    },
    {
     "storyId": null,
     "title": "Close",
-    "start": 149.624,
-    "end": 157.69
+    "start": 149.272,
+    "end": 157.338
    }
   ],
-  "poster": "/briefed/media/2026-12-08/Briefed-2026-12-08-poster.jpg"
+  "poster": "/briefed/media/2026-12-09/Briefed-2026-12-09-poster.jpg"
  }
 }

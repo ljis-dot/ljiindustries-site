@@ -1,0 +1,336 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-12-09",
+ "generatedAt": "2026-12-09",
+ "stories": [
+  {
+   "id": "fed-rate-decision-trump-cut-push",
+   "region": "us",
+   "location": "Washington",
+   "headline": "Fed expected to raise rates today despite Trump’s push for a ‘giant’ cut",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/business/economy/federal-reserve-interest-rate-decision-preview-rcna613367"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/business/wall-street-sees-fed-walking-tightrope-rates-after-hikes-2026-12-09/"
+    }
+   ],
+   "officialSources": [
+    "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+   ],
+   "summary": "The Federal Reserve is widely expected to raise its key interest rate by a quarter of a percentage point on Wednesday, from a range of 3.75% to 4% to a range of 4% to 4.25%, even as President Trump demands a \"giant\" cut. Markets put the odds of a quarter-point increase at about 95% as of Tuesday afternoon, NBC News reported, and inflation has run above the Fed's 2% target for almost six years, Reuters reported. It would be the second increase under Chair Kevin Warsh, whom Trump appointed. Natalie Harp, an assistant to the president, emailed members of the Fed's Board of Governors over the weekend to pass on a message from Trump urging lower rates, two people familiar with the email told CNBC; a White House official told CNBC, \"The Fed is totally political,\" and a Fed spokesperson declined to comment. Trump also posted on Sunday that \"U.S. INTEREST RATES ARE FAR TOO HIGH.\" The Fed's statement and new economic projections are due at 2 p.m. ET, with Warsh's news conference at 2:30 p.m.",
+   "briefing": {
+    "quickFacts": [
+     "Expected: a quarter-point increase to a 4% to 4.25% range",
+     "Market odds of about 95%, NBC News reported Tuesday",
+     "Trump aide Natalie Harp emailed Fed governors urging lower rates, CNBC reported",
+     "Decision at 2 p.m. ET; news conference at 2:30 p.m."
+    ],
+    "notYetConfirmed": [
+     "The decision itself, which comes after this edition",
+     "The exact contents of the email to the governors, which CNBC could not determine"
+    ],
+    "whatHappensNext": [
+     "The Fed's statement and projections at 2 p.m. ET; November consumer prices on Thursday"
+    ]
+   }
+  },
+  {
+   "id": "shutdown-stopgap-house-vote",
+   "region": "us",
+   "location": "Washington",
+   "headline": "House to vote on stopgap funding through March as Friday shutdown deadline nears",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/"
+    },
+    {
+     "name": "news.bgov.com",
+     "url": "https://news.bgov.com/bloomberg-government-news/house-and-senate-race-to-pass-competing-bills-shutdown-tracker"
+    }
+   ],
+   "officialSources": [
+    "https://appropriations.house.gov/news/press-releases/committee-releases-bipartisan-measure-keep-government-open-enact-two-full-year"
+   ],
+   "summary": "Government funding runs out at 12 a.m. on Saturday, Dec. 12, the end of Friday. House leaders on Tuesday released a stopgap bill that would keep most of the government funded at current levels through March 19, while attaching full-year funding for the legislative branch and for military construction and Veterans Affairs, the House Appropriations Committee said. The House could vote as soon as Wednesday, Bloomberg Government reported. Speaker Mike Johnson, a Louisiana Republican, called it \"the simplest, nonpartisan way\" to avoid a shutdown, CBS News reported. Senate Majority Leader John Thune, a South Dakota Republican, wants a broader package that adds defense money, the defense policy bill, a surveillance law extension and the farm bill, and the Senate has a procedural vote scheduled Wednesday. Senate Democrats, whose votes are needed to reach 60, are pushing an amendment that would bar Pentagon money for the Iran war except for defensive purposes; Sen. Tim Kaine, a Virginia Democrat, said the two sides are \"in shouting distance.\"",
+   "briefing": {
+    "quickFacts": [
+     "Funding expires at the end of Friday, Dec. 11",
+     "House bill: current funding levels through March 19, plus two full-year bills",
+     "Senate Republicans want a bigger package with defense money and the farm bill",
+     "Senate Democrats seek limits on Iran war spending"
+    ],
+    "notYetConfirmed": [
+     "Whether the House bill can get the Democratic votes it would need in the Senate",
+     "Final text of the Senate package"
+    ],
+    "whatHappensNext": [
+     "House and Senate votes before the Friday midnight deadline"
+    ]
+   }
+  },
+  {
+   "id": "third-country-deportations-supreme-court",
+   "region": "us",
+   "location": "Washington",
+   "headline": "Supreme Court weighs deporting migrants to countries where they have no ties",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/supreme-court-third-country-deportations/"
+    },
+    {
+     "name": "SCOTUSblog",
+     "url": "https://www.scotusblog.com/2026/12/justices-to-hear-challenge-to-trump-administrations-deportation-of-immigrants-to-third-party-cou/"
+    }
+   ],
+   "officialSources": [
+    "https://www.supremecourt.gov/docket/docketfiles/html/public/26-426.html"
+   ],
+   "summary": "The Supreme Court hears arguments Wednesday in Department of Homeland Security v. D.V.D., No. 26-426, a challenge to the administration's practice of deporting immigrants to countries not named in their removal orders, known as third-country removals. Under Homeland Security policy, officials can send migrants to a third country without notice if that country gives blanket assurances it will not harm them; where there are no such assurances, the policy calls for at least 24 hours' notice, CBS News and SCOTUSblog reported. A federal judge in Massachusetts ruled the policy violates due process, and an appeals court largely upheld that, but the Supreme Court paused the rulings on Sept. 29 and let the removals continue while it decides. More than 30 countries have agreed to take deportees, CBS News reported, and Democrats on the Senate Foreign Relations Committee say the administration has committed at least $410 million to the deals, including $81 million in direct payments. The Justice Department argues federal courts cannot block the policy for an entire class of noncitizens. A ruling is likely next year.",
+   "briefing": {
+    "quickFacts": [
+     "Case: Department of Homeland Security v. D.V.D., argued Dec. 9",
+     "More than 30 countries have agreed to take deportees, CBS News reported",
+     "At least $410 million committed, Senate Foreign Relations Committee Democrats say",
+     "The justices let the removals continue while the case is decided"
+    ],
+    "notYetConfirmed": [
+     "How the justices will rule; a decision is likely next year"
+    ],
+    "whatHappensNext": [
+     "Argument transcript and audio from the court later Wednesday"
+    ]
+   }
+  },
+  {
+   "id": "havana-syndrome-cia-house-report",
+   "region": "us",
+   "location": "Washington",
+   "headline": "House intelligence report says CIA interfered with ‘Havana syndrome’ research",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm2d92n3ny2lo"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/09/havana-syndrome-house-committee-report-findings-cia"
+    }
+   ],
+   "officialSources": [
+    "https://intelligence.house.gov/2026/12/08/chairman-crawford-house-intelligence-committee-release-unclassified-investigative-report-into-ics-mishandling-of-anomalous-health-incidents/"
+   ],
+   "summary": "The House Intelligence Committee on Tuesday released an unclassified report from its four-year investigation into how intelligence agencies handled \"anomalous health incidents,\" known as Havana syndrome, the unexplained symptoms reported by U.S. diplomats, spies and their families. The report, from the Republican-led committee and approved by the full committee on Nov. 17, says \"the CIA and its select group of NIH collaborators engaged in highly questionable behaviors, which they then attempted to cover up.\" It says officials pressured researchers to downplay findings of brain injuries, gave outsized weight to a National Institutes of Health study that found none, and told University of Miami researchers to stop using the term \"brain injury,\" the BBC and The Guardian reported. One CIA officer testified he was told he had to join a National Institutes of Health study to receive medical treatment. Chairman Rick Crawford, an Arkansas Republican, said the investigation produced two criminal referrals to the Justice Department. The CIA said it had given the committee \"extraordinary access.\" The report does not settle what causes the condition. More than 1,400 U.S. staff have reported incidents, the BBC reported.",
+   "briefing": {
+    "quickFacts": [
+     "Unclassified report released Dec. 8; a classified version went to lawmakers",
+     "Says the CIA pressured researchers to downplay brain injuries",
+     "Two criminal referrals to the Justice Department",
+     "The CIA says it gave the committee extraordinary access"
+    ],
+    "notYetConfirmed": [
+     "What causes Havana syndrome, and whether a foreign adversary is involved",
+     "Who the criminal referrals name, and whether the Justice Department acts on them"
+    ],
+    "whatHappensNext": [
+     "Crawford says the committee will keep pressing for accountability in the new Congress"
+    ]
+   }
+  },
+  {
+   "id": "kratom-7-oh-federal-ban",
+   "region": "us",
+   "location": "Nationwide",
+   "headline": "Federal ban on concentrated kratom product 7-OH takes effect nationwide",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "stateline.org",
+     "url": "https://stateline.org/2026/12/08/federal-ban-on-potent-7-oh-other-kratom-derivatives-takes-effect-nationwide/"
+    },
+    {
+     "name": "wral.com",
+     "url": "https://www.wral.com/news/local/federal-crackdown-on-7-oh-takes-effect-wednesday-december-2026/"
+    }
+   ],
+   "officialSources": [
+    "https://public-inspection.federalregister.gov/2026-24914.pdf"
+   ],
+   "summary": "Federal restrictions on concentrated 7-hydroxymitragynine, known as 7-OH, take effect Wednesday. The Drug Enforcement Administration issued two temporary scheduling orders: one places 7-OH and a related compound, mitragynine pseudoindoxyl, in Schedule I, the most restrictive federal drug category, when they are above a set threshold, and the other keeps two related compounds in Schedule I, Stateline reported. The rules do not cover traditional kratom leaf, which naturally contains trace amounts of 7-OH. Concentrated 7-OH products have spread to gas stations, smoke shops and online sellers as tablets, gummies and liquid shots. \"Concentrated 7-OH can cause addiction and overdose, even when it comes in a package that looks like candy,\" Health and Human Services Secretary Robert F. Kennedy Jr. said. U.S. poison control centers received 901 reports of 7-OH exposure in the first half of 2026, up from 593 in all of 2025, according to America's Poison Centers. Some addiction doctors support the rules but warn that people who depend on the products may struggle with withdrawal without more treatment, Stateline reported.",
+   "briefing": {
+    "quickFacts": [
+     "Temporary Schedule I placement of concentrated 7-OH above a set threshold",
+     "Regular kratom leaf is not covered",
+     "901 poison center exposures in the first half of 2026, 593 in all of 2025"
+    ],
+    "notYetConfirmed": [
+     "How quickly stores stop selling the products, and how enforcement will work"
+    ],
+    "whatHappensNext": [
+     "Temporary scheduling can be followed by a permanent rule"
+    ]
+   }
+  },
+  {
+   "id": "houthi-strike-riyadh-kingdom-tower",
+   "region": "world",
+   "location": "Riyadh",
+   "headline": "Houthi strike damages Riyadh’s Kingdom Tower, injuring 13",
+   "status": "reported-only",
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/middle-east/missile-hits-central-riyadh-after-houthis-threaten-attack-tower-reuters-witness-2026-12-08/"
+    }
+   ],
+   "officialSources": [],
+   "summary": "A projectile hit Kingdom Tower, a landmark skyscraper in central Riyadh, injuring 13 people, seven Saudi citizens and six foreign residents, Saudi Arabia's Civil Defence said, in an attack officials blamed on Yemen's Iran-backed Houthi rebels. A spokesperson for the Saudi-led coalition said air defenses intercepted and destroyed two ballistic missiles fired toward the capital, and that a tower \"sustained material damage\" that was still being assessed. Prince Alwaleed bin Talal, who is tied to the building's ownership, said he ordered repairs to begin. The Houthis had warned on Tuesday that the tower was a \"legitimate target\" and urged people to leave, Al Jazeera reported. It is the third Houthi attack on a Riyadh tower since Dec. 3, after shrapnel wounded at least four people near the Taawanyah Tower and a drone caused minor damage to the Faisaliah Tower on Sunday. Why it matters to the U.S.: Saudi Arabia is a close American security partner and one of the world's largest oil producers, and the attacks come amid the Iran war.",
+   "briefing": {
+    "quickFacts": [
+     "13 injured at Kingdom Tower, Saudi Civil Defence says",
+     "Two ballistic missiles intercepted, the coalition says",
+     "Third attack on a Riyadh tower since Dec. 3"
+    ],
+    "notYetConfirmed": [
+     "The extent of damage to the tower"
+    ],
+    "whatHappensNext": [
+     "Saudi damage assessment; possible coalition strikes in response"
+    ]
+   },
+   "whyItMattersToUS": "Saudi Arabia is a close American security partner and a top oil producer; the attacks come amid the Iran war"
+  }
+ ],
+ "audio": {
+  "url": "https://github.com/ljis-dot/ljiindustries-site/releases/download/briefed-2026-12-09/Briefed-2026-12-09-full-twohost.mp3",
+  "durationSeconds": 157.388,
+  "aiVoices": true,
+  "chapters": [
+   {
+    "storyId": null,
+    "title": null,
+    "start": 0.0,
+    "end": 4.269
+   },
+   {
+    "storyId": "fed-rate-decision-trump-cut-push",
+    "title": "Fed expected to raise rates today despite Trump’s push for a ‘giant’ cut",
+    "start": 4.269,
+    "end": 30.148
+   },
+   {
+    "storyId": "shutdown-stopgap-house-vote",
+    "title": "House to vote on stopgap funding through March as Friday shutdown deadline nears",
+    "start": 30.148,
+    "end": 53.341
+   },
+   {
+    "storyId": "third-country-deportations-supreme-court",
+    "title": "Supreme Court weighs deporting migrants to countries where they have no ties",
+    "start": 53.341,
+    "end": 76.847
+   },
+   {
+    "storyId": "havana-syndrome-cia-house-report",
+    "title": "House intelligence report says CIA interfered with ‘Havana syndrome’ research",
+    "start": 76.847,
+    "end": 102.913
+   },
+   {
+    "storyId": "kratom-7-oh-federal-ban",
+    "title": "Federal ban on concentrated kratom product 7-OH takes effect nationwide",
+    "start": 102.913,
+    "end": 128.013
+   },
+   {
+    "storyId": "houthi-strike-riyadh-kingdom-tower",
+    "title": "Houthi strike damages Riyadh’s Kingdom Tower, injuring 13",
+    "start": 128.013,
+    "end": 149.272
+   },
+   {
+    "storyId": null,
+    "title": "Close",
+    "start": 149.272,
+    "end": 157.338
+   }
+  ]
+ },
+ "video": {
+  "url": "/briefed/media/2026-12-09/Briefed-2026-12-09-web.mp4",
+  "durationSeconds": 157.338,
+  "aiVoices": true,
+  "chapters": [
+   {
+    "storyId": null,
+    "title": "Intro",
+    "start": 0.0,
+    "end": 4.269
+   },
+   {
+    "storyId": "fed-rate-decision-trump-cut-push",
+    "title": "Fed expected to raise rates today despite Trump’s push for a ‘giant’ cut",
+    "start": 4.269,
+    "end": 30.148
+   },
+   {
+    "storyId": "shutdown-stopgap-house-vote",
+    "title": "House to vote on stopgap funding through March as Friday shutdown deadline nears",
+    "start": 30.148,
+    "end": 53.341
+   },
+   {
+    "storyId": "third-country-deportations-supreme-court",
+    "title": "Supreme Court weighs deporting migrants to countries where they have no ties",
+    "start": 53.341,
+    "end": 76.847
+   },
+   {
+    "storyId": "havana-syndrome-cia-house-report",
+    "title": "House intelligence report says CIA interfered with ‘Havana syndrome’ research",
+    "start": 76.847,
+    "end": 102.913
+   },
+   {
+    "storyId": "kratom-7-oh-federal-ban",
+    "title": "Federal ban on concentrated kratom product 7-OH takes effect nationwide",
+    "start": 102.913,
+    "end": 128.013
+   },
+   {
+    "storyId": "houthi-strike-riyadh-kingdom-tower",
+    "title": "Houthi strike damages Riyadh’s Kingdom Tower, injuring 13",
+    "start": 128.013,
+    "end": 149.272
+   },
+   {
+    "storyId": null,
+    "title": "Close",
+    "start": 149.272,
+    "end": 157.338
+   }
+  ],
+  "poster": "/briefed/media/2026-12-09/Briefed-2026-12-09-poster.jpg"
+ }
+}
