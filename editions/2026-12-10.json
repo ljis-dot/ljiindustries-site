@@ -1,0 +1,355 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-12-10",
+ "generatedAt": "2026-12-10",
+ "stories": [
+  {
+   "id": "unemployment-cyberattacks-17-states",
+   "region": "us",
+   "location": "Nationwide",
+   "headline": "Cyberattacks hit unemployment systems in at least 17 states; 7 take portals offline",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "adn.com",
+     "url": "https://www.adn.com/nation-world/2026/12/09/unemployment-sites-in-more-than-a-dozen-states-hit-by-major-cyberattacks/"
+    },
+    {
+     "name": "CNN",
+     "url": "https://www.cnn.com/2026/12/09/us/ai-attacks-us-unemployment-intl-hnk"
+    },
+    {
+     "name": "USA Today",
+     "url": "https://www.usatoday.com/story/money/2026/12/09/unemployment-portals-offline-in-at-least-8-states-feds-launch-criminal-probe/93169248007/"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/baltimore/news/maryland-unemployment-portal-taken-offline-in-response-to-cybersecurity-incident/"
+    }
+   ],
+   "officialSources": [],
+   "summary": "Cyberattacks have hit unemployment insurance systems in at least 17 states since Friday, Dec. 4, and at least seven states have taken their systems offline, according to a government official who spoke to the Associated Press and a slide from a Labor Department call with states seen by The Washington Post. States reported spikes in claims filed in the names of dead people and an unusual number of changes to claimants' email and banking information. The Labor Department told The Washington Post and USA Today it has opened a criminal investigation and referred questions to its inspector general. Maryland's labor department called its outage, which began Tuesday evening, a \"cybersecurity incident.\" At one point Wednesday evening, the AP found unemployment sites offline in at least nine states: Kansas, Maryland, Missouri, New Jersey, Pennsylvania, South Carolina, South Dakota, Texas and Wisconsin; the AP said it is not clear that all of the outages are related. The official who spoke to the AP described the incidents as artificial intelligence attacks; The Washington Post reported it was unclear whether they are linked to a wider wave of AI-enabled hacks. The Post noted that Thursday's weekly jobless claims report could be affected.",
+   "briefing": {
+    "quickFacts": [
+     "At least 17 states' unemployment systems hit since Friday, Dec. 4",
+     "At least 7 states took systems offline; sites were down in 9 states at one point Wednesday evening (AP)",
+     "Red flags: claims in dead people's names, changed email and bank details",
+     "The Labor Department has opened a criminal investigation"
+    ],
+    "notYetConfirmed": [
+     "Who is behind the attacks, and whether all of the outages are linked",
+     "The role of artificial intelligence, which comes from one unnamed official quoted by the AP",
+     "How many claims or payments were affected"
+    ],
+    "whatHappensNext": [
+     "States work to restore portals; the weekly jobless claims report at 8:30 a.m. ET Thursday could be affected"
+    ]
+   }
+  },
+  {
+   "id": "shutdown-deadline-senate-house-bill",
+   "region": "us",
+   "location": "Washington",
+   "headline": "Senate turns to the House stopgap as funding runs out Friday night",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "Roll Call",
+     "url": "https://www.rollcall.com/2026/12/10/shutdown-risk-ebbs-as-senate-turns-to-house-passed-funding-bill"
+    },
+    {
+     "name": "govexec.com",
+     "url": "https://www.govexec.com/management/2026/12/house-passes-stopgap-spending-bill-avert-government-shutdown/417676/"
+    },
+    {
+     "name": "denvergazette.com",
+     "url": "https://www.denvergazette.com/2026/12/09/house-passes-funding-plan-as-senate-megabill-stalls-ahead-of-shutdown/"
+    }
+   ],
+   "officialSources": [],
+   "summary": "The House voted 344-74 on Wednesday for a stopgap bill that funds most of the government at current levels through March 19, plus full-year funding for military construction, Veterans Affairs and the legislative branch. It includes no limits on the Iran war. The Senate's broader package, which would have added the defense policy bill, the farm bill and a surveillance-law renewal, failed 45-50 after Democrats demanded a cutoff of funding for offensive strikes on Iran and the naval blockade; talks with the White House \"sputtered,\" Roll Call reported. Several Republicans also voted against the package. Majority Leader John Thune, a South Dakota Republican, then filed cloture on the House-passed bill, setting up a vote on Friday, hours before funding lapses at the end of Dec. 11. Without unanimous consent, a final vote could slip into the weekend, Roll Call reported.",
+   "briefing": {
+    "quickFacts": [
+     "House vote: 344-74 for funding through March 19",
+     "Senate package failed 45-50",
+     "Senate vote on the House bill set for Friday",
+     "Funding lapses at the end of Friday, Dec. 11"
+    ],
+    "notYetConfirmed": [
+     "Whether the Senate reaches 60 votes on the House bill, and whether a vote slips into the weekend"
+    ],
+    "whatHappensNext": [
+     "Senate cloture vote Friday; President Trump's signature if it passes"
+    ]
+   }
+  },
+  {
+   "id": "fed-raises-rate-4-percent",
+   "region": "us",
+   "location": "Washington",
+   "headline": "Fed raises its key rate to 4%–4.25% despite Trump’s push for a cut",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "newser.com",
+     "url": "https://www.newser.com/article/0fc218e17a32a2ec3a4d9d17aee0137b/federal-reserve-lifts-key-interest-rate-signals-more-hikes-to-come-despite-trumps-pressure.html"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-2026-12-09/"
+    }
+   ],
+   "officialSources": [
+    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+   ],
+   "summary": "The Federal Reserve's rate-setting committee voted 12-0 on Wednesday to raise its benchmark rate by a quarter of a percentage point, to a range of 4% to 4.25%, saying \"inflation remains elevated.\" President Trump had pushed for a large cut. Chair Kevin Warsh told reporters, \"Inflation is too high.\" Policymakers' projections show at least another half point of increases in 2027, Reuters reported; the AP reported the median projection puts the rate at 4.6% by the end of 2027, implying two more increases. Futures put the odds of another increase in January at about 70%, Reuters reported. This follows Briefed's Dec. 9 lead, which reported the increase as expected.",
+   "briefing": {
+    "quickFacts": [
+     "Quarter-point increase to 4% to 4.25%",
+     "Vote: 12-0",
+     "Projections point to more increases in 2027",
+     "Futures: about 70% odds of a January increase (Reuters)"
+    ],
+    "notYetConfirmed": [
+     "How November consumer prices, due at 8:30 a.m. ET, change the outlook"
+    ],
+    "whatHappensNext": [
+     "November consumer price index at 8:30 a.m. ET Thursday; the next Fed meeting in January"
+    ]
+   }
+  },
+  {
+   "id": "nvidia-material-fines-taiwan",
+   "region": "us",
+   "location": "Santa Clara, Calif.",
+   "headline": "Nvidia warns of possible ‘material’ fines over Taiwan chip deliveries",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "japantimes.co.jp",
+     "url": "https://www.japantimes.co.jp/business/2026/12/10/tech/nvidia-material-fines-taiwan-chip/"
+    },
+    {
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/politics/2026/12/09/nvidia-sec-filing-deadline-10q-delay/604ff5fc-f407-11f1-86fa-1c77a3d526b5_story.html"
+    }
+   ],
+   "officialSources": [
+    "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+   ],
+   "summary": "In its delayed quarterly filing with the Securities and Exchange Commission, filed Dec. 9, Nvidia says it is reviewing \"certain Taiwan deliveries of controlled products involving one customer\" and that \"potential fines and penalties related to this export control compliance matter are reasonably possible and could be material.\" The company says it cannot estimate the possible loss. The filing warns Nvidia \"may be required to restate\" its financial statements if material weaknesses are not fixed, and lists investigations by the Securities and Exchange Commission, the Justice and Commerce departments and multiple states. Chief Executive Jensen Huang's salary has been cut to $1, the AP reported, citing a separate filing. Huang appears before the House Intelligence Committee on Thursday, the AP reported.",
+   "briefing": {
+    "quickFacts": [
+     "Fines tied to \"certain Taiwan deliveries\" involving one customer are \"reasonably possible and could be material\"",
+     "Nvidia cannot estimate the possible loss",
+     "It may have to restate financial statements",
+     "Huang's salary cut to $1; he appears before House intelligence lawmakers Thursday"
+    ],
+    "notYetConfirmed": [
+     "The customer's identity and the size of any fine"
+    ],
+    "whatHappensNext": [
+     "Huang's appearance before the House Intelligence Committee Thursday; the federal and state investigations continue"
+    ]
+   }
+  },
+  {
+   "id": "putin-year-end-claims",
+   "region": "world",
+   "location": "Moscow",
+   "headline": "Putin claims big gains in Ukraine and rejects a temporary ceasefire",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "inquirer.com",
+     "url": "https://www.inquirer.com/wires/ap/putin-holds-his-annual-year-end-news-conference-an-event-that-he-uses-cement-his-power-20261210.html"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/business/aerospace-defense/putin-takes-questions-ukraine-war-annual-press-conference-phone-in-2026-12-10/"
+    },
+    {
+     "name": "english.alarabiya.net",
+     "url": "https://english.alarabiya.net/News/world/2026/12/10/putin-gives-no-timeline-for-end-of-ukraine-war-in-marathon-news-conference"
+    },
+    {
+     "name": "themoscowtimes.com",
+     "url": "https://www.themoscowtimes.com/2026/12/10/putin-holds-year-end-press-conference-and-call-in-show-follow-live-a812494"
+    },
+    {
+     "name": "newsweek.com",
+     "url": "https://www.newsweek.com/putin-faces-marathon-annual-press-conference-as-ukraine-war-grips-russia-12811380"
+    },
+    {
+     "name": "kyivpost.com",
+     "url": "https://www.kyivpost.com/post/92565"
+    }
+   ],
+   "officialSources": [],
+   "summary": "At his year-end news conference and call-in show in Moscow on Thursday, Russian President Vladimir Putin claimed Russian forces took about 8,100 square kilometers of Ukraine in 2026, up from 6,700 in 2025 and 4,600 in 2024, citing his military chief. Those figures are his claim and cannot be independently verified; Newsweek reported that the Institute for the Study of War, a U.S. think tank, says the Russian military's recent claims are exaggerated. Putin said the full capture of Ukraine's Donetsk region is \"inevitable\" and that Russia will \"decide what to do after that,\" giving no timeline for ending the war, AFP and Reuters reported. He said Russia wants a comprehensive deal and won't accept a temporary break in the fighting, the AP reported. He also vowed to strengthen Russia's military in its Kaliningrad exclave, which borders Poland and Lithuania, and boasted about Russia's nuclear arsenal. Overnight, regional officials said Russian attacks killed two people and injured at least 38 in Sloviansk and Chernihiv, including seven children, and Ukraine's Air Force said Russia launched 105 drones, 81 of which were shot down or jammed, the Kyiv Post reported. Why it matters to the U.S.: President Trump has threatened to cut off aid to Ukraine if Congress fails to avert a government shutdown by Friday, the AP reported, and U.S.-led peace talks appear stalled, AFP reported.",
+   "briefing": {
+    "quickFacts": [
+     "Putin claims about 8,100 square kilometers taken in 2026 (unverified)",
+     "Says taking all of Donetsk is \"inevitable\"; no timeline for ending the war",
+     "Rejects a temporary ceasefire; vows a buildup in Kaliningrad",
+     "Russian attacks killed 2 in Sloviansk and Chernihiv, officials say"
+    ],
+    "notYetConfirmed": [
+     "Putin's territorial figures, which have not been independently verified"
+    ],
+    "whatHappensNext": [
+     "Whether U.S.-led talks resume; the Ukraine aid question in the U.S. funding fight"
+    ]
+   },
+   "whyItMattersToUS": "President Trump has threatened to cut off Ukraine aid if Congress fails to avert a shutdown by Friday, and U.S.-led peace talks appear stalled"
+  },
+  {
+   "id": "visa-order-44274-refusals",
+   "region": "us",
+   "location": "New York",
+   "headline": "Judge orders the State Department to rework 44,274 visa refusals",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "storage.courtlistener.com",
+     "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.657161/gov.uscourts.nysd.657161.150.0.pdf"
+    },
+    {
+     "name": "newsweek.com",
+     "url": "https://www.newsweek.com/judge-orders-review-of-visas-for-75-countries-after-trump-ban-struck-down-12810154"
+    },
+    {
+     "name": "nilc.org",
+     "url": "https://www.nilc.org/press/court-orders-trump-administration-to-process-visas-75-country-visa-ban/"
+    }
+   ],
+   "officialSources": [],
+   "summary": "A federal judge in New York has ordered the State Department to take \"all reasonable steps\" to re-adjudicate visa applications that were refused solely under the administration's pause on visas for 75 countries, a policy the court had already struck down. In Catholic Legal Immigration Network v. Rubio, Judge Jeanette Vargas of the Southern District of New York found that only 6,106 of the 44,274 affected applications had been reprocessed as of Dec. 3, and wrote that the department \"cannot continue to... flout this Court's judgment by doing only the bare minimum.\" The order, dated Dec. 9, sets a deadline of March 19, 2027, and requires progress reports. It does not require the department to approve any application. Coverage so far is limited to Newsweek, the court order and advocates' releases; Briefed found no AP or Reuters story.",
+   "briefing": {
+    "quickFacts": [
+     "44,274 applications refused under the struck-down 75-country pause",
+     "Only 6,106 reprocessed by Dec. 3, the judge found",
+     "Deadline: March 19, 2027, with progress reports",
+     "A new review, not a guaranteed approval"
+    ],
+    "notYetConfirmed": [
+     "Whether the administration will appeal the order"
+    ],
+    "whatHappensNext": [
+     "The State Department's first progress report to the court"
+    ]
+   }
+  }
+ ],
+ "audio": {
+  "url": "https://github.com/ljis-dot/ljiindustries-site/releases/download/briefed-2026-12-10/Briefed-2026-12-10-full-twohost.mp3",
+  "durationSeconds": 158.145,
+  "aiVoices": true,
+  "chapters": [
+   {
+    "storyId": null,
+    "title": null,
+    "start": 0.0,
+    "end": 4.29
+   },
+   {
+    "storyId": "unemployment-cyberattacks-17-states",
+    "title": "Cyberattacks hit unemployment systems in at least 17 states; 7 take portals offline",
+    "start": 4.29,
+    "end": 29.229
+   },
+   {
+    "storyId": "shutdown-deadline-senate-house-bill",
+    "title": "Senate turns to the House stopgap as funding runs out Friday night",
+    "start": 29.229,
+    "end": 55.948
+   },
+   {
+    "storyId": "fed-raises-rate-4-percent",
+    "title": "Fed raises its key rate to 4%–4.25% despite Trump’s push for a cut",
+    "start": 55.948,
+    "end": 74.021
+   },
+   {
+    "storyId": "nvidia-material-fines-taiwan",
+    "title": "Nvidia warns of possible ‘material’ fines over Taiwan chip deliveries",
+    "start": 74.021,
+    "end": 97.214
+   },
+   {
+    "storyId": "putin-year-end-claims",
+    "title": "Putin claims big gains in Ukraine and rejects a temporary ceasefire",
+    "start": 97.214,
+    "end": 125.54
+   },
+   {
+    "storyId": "visa-order-44274-refusals",
+    "title": "Judge orders the State Department to rework 44,274 visa refusals",
+    "start": 125.54,
+    "end": 149.699
+   },
+   {
+    "storyId": null,
+    "title": "Close",
+    "start": 149.699,
+    "end": 158.104
+   }
+  ]
+ },
+ "video": {
+  "url": "/briefed/media/2026-12-10/Briefed-2026-12-10-web.mp4",
+  "durationSeconds": 158.104,
+  "aiVoices": true,
+  "chapters": [
+   {
+    "storyId": null,
+    "title": "Intro",
+    "start": 0.0,
+    "end": 4.29
+   },
+   {
+    "storyId": "unemployment-cyberattacks-17-states",
+    "title": "Cyberattacks hit unemployment systems in at least 17 states; 7 take portals offline",
+    "start": 4.29,
+    "end": 29.229
+   },
+   {
+    "storyId": "shutdown-deadline-senate-house-bill",
+    "title": "Senate turns to the House stopgap as funding runs out Friday night",
+    "start": 29.229,
+    "end": 55.948
+   },
+   {
+    "storyId": "fed-raises-rate-4-percent",
+    "title": "Fed raises its key rate to 4%–4.25% despite Trump’s push for a cut",
+    "start": 55.948,
+    "end": 74.021
+   },
+   {
+    "storyId": "nvidia-material-fines-taiwan",
+    "title": "Nvidia warns of possible ‘material’ fines over Taiwan chip deliveries",
+    "start": 74.021,
+    "end": 97.214
+   },
+   {
+    "storyId": "putin-year-end-claims",
+    "title": "Putin claims big gains in Ukraine and rejects a temporary ceasefire",
+    "start": 97.214,
+    "end": 125.54
+   },
+   {
+    "storyId": "visa-order-44274-refusals",
+    "title": "Judge orders the State Department to rework 44,274 visa refusals",
+    "start": 125.54,
+    "end": 149.699
+   },
+   {
+    "storyId": null,
+    "title": "Close",
+    "start": 149.699,
+    "end": 158.104
+   }
+  ],
+  "poster": "/briefed/media/2026-12-10/Briefed-2026-12-10-poster.jpg"
+ }
+}
