@@ -6,7 +6,7 @@
     <language>en-us</language>
     <copyright>Briefed News</copyright>
     <description>The day's top US news in about two minutes, facts only, every story checked against at least two outlets. Full edition and sources at ljiindustries.com/briefed.</description>
-    <lastBuildDate>Thu, 10 Dec 2026 07:00:00 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 07:00:00 -0500</lastBuildDate>
     <atom:link href="https://ljiindustries.com/briefed/podcast.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://ljiindustries.com/briefed/podcast-cover.jpg</url>
@@ -25,6 +25,18 @@
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Briefed · Fri, Dec 11: Dow drops 1,586 points as AI and interest rate worries hit stocks</title>
+      <description>The Dow fell 1,586 points Thursday, its biggest one-day drop since early November. Also: the Senate votes before a midnight shutdown deadline; Gadi Eisenkot becomes Israel's prime minister; the administration asks the Supreme Court to end Venezuelans' protections; a rule would bar some immigrant children from Head Start; a watchdog faults the border mission. Full edition and sources: ljiindustries.com/briefed/2026-12-11/</description>
+      <link>https://ljiindustries.com/briefed/2026-12-11/</link>
+      <guid isPermaLink="false">briefed-2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 07:00:00 -0500</pubDate>
+      <enclosure url="https://ljiindustries.com/briefed/2026-12-11/Briefed-2026-12-11.mp3" length="3104435" type="audio/mpeg"/>
+      <itunes:title>Briefed · Fri, Dec 11: Dow drops 1,586 points as AI and interest rate worries hit stocks</itunes:title>
+      <itunes:author>Briefed News</itunes:author>
+      <itunes:duration>2:35</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Briefed · Thu, Dec 10: Cyberattacks hit unemployment systems in at least 17 states; 7 take portals offline</title>
       <description>Cyberattacks have hit unemployment systems in at least 17 states, and the Labor Department has opened a criminal investigation. Also: the Senate turns to the House stopgap before Friday's shutdown deadline; the Fed raised its key rate to 4% to 4.25%; Nvidia warns of possible material fines; Putin claims big gains in Ukraine; a judge orders 44,274 visa refusals reworked. Full edition and sources: ljiindustries.com/briefed/2026-12-10/</description>

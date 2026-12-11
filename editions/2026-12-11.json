@@ -1,0 +1,349 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-12-11",
+ "generatedAt": "2026-12-11",
+ "stories": [
+  {
+   "id": "dow-drops-1586-points",
+   "region": "us",
+   "location": "New York",
+   "headline": "Dow drops 1,586 points as AI and interest rate worries hit stocks",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/"
+    },
+    {
+     "name": "Associated Press",
+     "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-e236400c210bfe20ab0fd642a35c89a8"
+    },
+    {
+     "name": "foxbusiness.com",
+     "url": "https://www.foxbusiness.com/markets/stocks-12-10-2026"
+    },
+    {
+     "name": "finance.yahoo.com",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
+    }
+   ],
+   "officialSources": [],
+   "summary": "The Dow Jones Industrial Average fell 1,586.58 points, or 3.13%, on Thursday to close at 49,148.59, its biggest one-day drop since Nov. 5, according to Reuters. The S&P 500 fell 211.50 points, or 2.91%, to 7,046.57, and the Nasdaq composite fell 3.03% to 23,334.34. The AP reported that nearly 95% of stocks in the S&P 500 fell and that the index is 9.9% below its all-time high. Reuters tied the drop to a selloff in artificial intelligence stocks after Nvidia-backed Nscale paused work on a West Virginia data center to seek financing, and to an Nvidia filing warning that partners struggle to get financing, land and power. Nvidia fell 5.46% and Caterpillar 7.8% (Reuters, Fox Business). November consumer prices were up 3.7% from a year earlier, roughly in line with forecasts, which kept worries about more interest rate increases alive after the Federal Reserve's Dec. 9 increase (AP, Reuters). Early Friday, Dow futures were down about 0.6%, S&P 500 futures 0.8% and Nasdaq-100 futures 1% (Yahoo Finance, around 5 a.m. ET).",
+   "briefing": {
+    "quickFacts": [
+     "Dow: down 1,586.58 points (3.13%) to 49,148.59, the biggest one-day drop since Nov. 5",
+     "S&P 500: down 2.91% to 7,046.57; Nasdaq: down 3.03% to 23,334.34",
+     "Nvidia fell 5.46%; Caterpillar fell 7.8%",
+     "Bank stocks closed 19.99% below their record (Reuters)"
+    ],
+    "notYetConfirmed": [
+     "How Friday's session will end; futures pointed lower before the open",
+     "Whether Nscale will resume work on the West Virginia data center"
+    ],
+    "whatHappensNext": [
+     "Markets open at 9:30 a.m. ET Friday; no major economic data is scheduled"
+    ]
+   }
+  },
+  {
+   "id": "senate-vote-shutdown-midnight",
+   "region": "us",
+   "location": "Washington",
+   "headline": "Senate votes today to avoid a government shutdown at midnight",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote"
+    },
+    {
+     "name": "yahoo.com",
+     "url": "https://www.yahoo.com/news/politics/articles/us-senate-race-avoid-christmas-070744298.html"
+    },
+    {
+     "name": "newstribune.com",
+     "url": "https://www.newstribune.com/news/2026/dec/11/shutdown-risk-ebbs-as-senate-turns-to-house/"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/Politics/wireStory/house-tees-farm-bill-vote-rare-buy-parties-138838926"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/house-war-powers-iran-resolution-vote/"
+    }
+   ],
+   "officialSources": [],
+   "summary": "Government funding runs out at midnight Friday, and the Senate is expected to vote on the House-passed stopgap, which passed 344-74 and funds most agencies through March 19, with full-year money for Veterans Affairs, military construction and Congress, NPR reported. The first vote is procedural and needs 60 votes; without unanimous consent, up to 30 more hours of debate could push final passage past midnight, AFP reported. Without a deal, a shutdown would start Saturday, the third of 2026 (NPR). Senate Democratic leader Chuck Schumer called the House bill \"a viable solution to avert a shutdown,\" and President Trump said, \"The House version is very simple\" (AFP). Senate Majority Leader John Thune said, \"We play the hand we're dealt.\" Also Friday, the House votes on a five-year farm bill that delays for two years a requirement that states pay part of food stamp costs; the rule for the bill passed 404-17. The Congressional Budget Office says the cost shift would cut or end aid for about 300,000 people in an average month (AP). Separately, the House on Thursday passed a non-binding Iran war powers resolution 213-208 (CBS).",
+   "briefing": {
+    "quickFacts": [
+     "Deadline: midnight Friday; a lapse would start a shutdown Saturday",
+     "House stopgap passed 344-74; funds most agencies through March 19",
+     "First Senate vote needs 60 votes",
+     "President Trump and Sen. Schumer both back the House bill",
+     "Farm bill: two-year delay in states' share of food stamp costs; rule passed 404-17"
+    ],
+    "notYetConfirmed": [
+     "Whether the Senate finishes before midnight, and the final vote count",
+     "The outcome of the House farm bill vote"
+    ],
+    "whatHappensNext": [
+     "Senate procedural vote Friday; final passage could come late Friday or, without unanimous consent, after midnight"
+    ]
+   }
+  },
+  {
+   "id": "eisenkot-sworn-in-israel",
+   "region": "world",
+   "location": "Jerusalem",
+   "headline": "Eisenkot sworn in as Israel’s prime minister, ousting Netanyahu",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "asia.nikkei.com",
+     "url": "https://asia.nikkei.com/politics/eisenkot-wins-vote-for-israel-s-prime-minister-unseating-netanyahu"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.com/news/live/c63rg2x951qwt"
+    },
+    {
+     "name": "ft.com",
+     "url": "https://www.ft.com/content/4c46e87e-b154-4bf3-a4cf-644e8532f421"
+    }
+   ],
+   "officialSources": [],
+   "summary": "Israel's Knesset approved Gadi Eisenkot's minority government 58-50, with 11 abstentions and one member absent, ending Benjamin Netanyahu's government (BBC, Financial Times). Eisenkot won with eight votes from the Arab-led Ra'am party, which is outside the coalition, plus a Wednesday deal with the ultra-Orthodox United Torah Judaism party, the AP reported. He and his cabinet were sworn in immediately. He pledged a commission of inquiry into the Oct. 7 failures within weeks, cooperation with the U.S. Gaza ceasefire plan and a crackdown on settler violence. Netanyahu, who led Israel for 19 of the past 30 years, vowed to topple the new government \"much faster than you think.\" The government holds fewer than 61 seats, and its collapse would bring new elections (AP). Eisenkot dropped his pledge to end most ultra-Orthodox military exemptions. Why it matters to the U.S.: President Trump said he has spoken with Eisenkot several times and said, \"I think he'll be excellent\"; Eisenkot says he will work \"hand in hand\" with Trump. The change affects the Iran war, Gaza and Lebanon, where U.S. forces and aid are involved.",
+   "briefing": {
+    "quickFacts": [
+     "Knesset vote: 58-50, with 11 abstentions",
+     "Support from eight Ra'am votes and a deal with United Torah Judaism",
+     "Netanyahu led Israel for 19 of the past 30 years",
+     "The new government has fewer than 61 of 120 seats"
+    ],
+    "notYetConfirmed": [
+     "How long the minority government can survive",
+     "When the Oct. 7 inquiry commission will be formed"
+    ],
+    "whatHappensNext": [
+     "Eisenkot's cabinet takes office; Netanyahu says he will try to bring the government down"
+    ]
+   },
+   "whyItMattersToUS": "President Trump says he thinks Eisenkot will be excellent, and the change affects the Iran war, Gaza and Lebanon, where U.S. forces and aid are involved"
+  },
+  {
+   "id": "venezuela-tps-supreme-court",
+   "region": "us",
+   "location": "Washington",
+   "headline": "Trump administration asks Supreme Court to keep ending protections for 600,000 Venezuelans",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "SCOTUSblog",
+     "url": "https://www.scotusblog.com/2026/12/trump-administration-asks-justices-to-overturn-or-pause-lower-court-ruling-allowing-protections-/"
+    },
+    {
+     "name": "CNN",
+     "url": "https://www.cnn.com/2026/12/10/politics/trump-urges-supreme-court-to-halt-tps-for-venezuelans"
+    }
+   ],
+   "officialSources": [
+    "https://www.supremecourt.gov/DocketPDF/26/26A841/437300/20261210160820059_Mullin_v_NTPSA_Stay_App.pdf"
+   ],
+   "summary": "In an application filed Dec. 10, Solicitor General D. John Sauer asked the Supreme Court to pause, or summarily reverse, a Ninth Circuit ruling from Dec. 8 that upheld U.S. District Judge Edward Chen's decision setting aside the end of Temporary Protected Status for Venezuelans. Chen's order takes effect Dec. 15 unless the court acts (filing; SCOTUSblog; CNN). The filing says the Department of Homeland Security would otherwise \"have to revive TPS for hundreds of thousands of Venezuelans after a nineteen-month hiatus.\" CNN and the Ninth Circuit put the number of people affected at about 600,000. Justice Elena Kagan receives the request first (SCOTUSblog). In June, the court ruled 6-3 that courts generally cannot review terminations of the protections; the Ninth Circuit said that ruling doesn't bar claims that the secretary lacked the power to act.",
+   "briefing": {
+    "quickFacts": [
+     "About 600,000 Venezuelans are affected (CNN, Ninth Circuit)",
+     "The lower court's order takes effect Dec. 15 unless the justices act",
+     "Application No. 26A841, filed Dec. 10",
+     "The court ruled 6-3 in June that judges generally can't review terminations"
+    ],
+    "notYetConfirmed": [
+     "Whether the court will act before Dec. 15, and how"
+    ],
+    "whatHappensNext": [
+     "Justice Kagan can act on the request herself or refer it to the full court"
+    ]
+   }
+  },
+  {
+   "id": "head-start-immigration-rule",
+   "region": "us",
+   "location": "Nationwide",
+   "headline": "Proposed rule would bar some immigrant children from Head Start preschools",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "bostonglobe.com",
+     "url": "https://www.bostonglobe.com/2026/12/10/business/trump-administration-proposes-rule-barring-some-immigrant-children-head-start-preschools/"
+    }
+   ],
+   "officialSources": [
+    "https://www.federalregister.gov/documents/2026/12/11/2026-25211/ensuring-program-integrity-for-head-start-programs",
+    "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25211.pdf"
+   ],
+   "summary": "The Department of Health and Human Services proposed a rule, published in the Federal Register on Dec. 11, that would require citizenship and immigration status checks so that only U.S. citizens, U.S. nationals and \"qualified aliens\" receive Head Start services. Households would also have to document at least one parent or guardian with qualifying status. The department estimates that about 5,000 Head Start Preschool slots and about 2,000 Early Head Start slots would be \"transferred,\" worth about $124.7 million a year. Some citizen children would be affected: according to the rule, half of the transfer comes from households that can't document a qualifying parent. The AP reported that children seeking asylum and those with Temporary Protected Status would also be barred. Comments are due Jan. 11, 2027. Separately, the department finalized a rewrite of Head Start standards that drops a proposed English-only instruction requirement but removes small class-size requirements (AP).",
+   "briefing": {
+    "quickFacts": [
+     "About 7,000 slots would shift: roughly 5,000 preschool and 2,000 Early Head Start",
+     "About $124.7 million a year",
+     "At least one parent or guardian must have qualifying status",
+     "Comments due Jan. 11, 2027"
+    ],
+    "notYetConfirmed": [
+     "The final version of the rule and when it would take effect",
+     "Whether the rule will face legal challenges"
+    ],
+    "whatHappensNext": [
+     "Public comment period runs through Jan. 11, 2027"
+    ]
+   }
+  },
+  {
+   "id": "pentagon-border-mission-watchdog",
+   "region": "us",
+   "location": "Arizona, Texas",
+   "headline": "Watchdog: Pentagon can’t tell if its $2.57 billion border mission works",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "Stars and Stripes",
+     "url": "https://www.stripes.com/theaters/us/2026-12-10/watchdog-border-mission-measuring-progress-23723577.html"
+    },
+    {
+     "name": "yahoo.com",
+     "url": "https://www.yahoo.com/news/politics/articles/pentagon-no-way-measure-whether-214109633.html"
+    }
+   ],
+   "officialSources": [
+    "https://www.gao.gov/products/gao-27-109472"
+   ],
+   "summary": "A Government Accountability Office report released Dec. 10, the public version of a classified Oct. 23 report, found the Pentagon had deployed more than 7,800 personnel to the U.S.-Mexico border by February 2026, about a 220% increase since early 2025, and created \"National Defense Areas\" where troops can detain trespassers. But the department has not defined how to measure progress toward its objectives or set future personnel and equipment needs. Crossings have fallen, but the report says the department \"has not determined how its new and expanded activities have contributed to that decline\" and \"cannot know if the activities are worth the $2.57 billion\" spent from October 2024 through May 2026. The department agreed with all six recommendations. Few outlets covered the report; Stars and Stripes was among them.",
+   "briefing": {
+    "quickFacts": [
+     "$2.57 billion spent, October 2024 through May 2026",
+     "More than 7,800 personnel deployed by February 2026, about 220% more than early 2025",
+     "No measures of progress defined",
+     "The Pentagon agreed with all six recommendations"
+    ],
+    "notYetConfirmed": [
+     "How much of the drop in crossings the mission caused"
+    ],
+    "whatHappensNext": [
+     "The Pentagon is to act on the six recommendations"
+    ]
+   }
+  }
+ ],
+ "audio": {
+  "url": "https://github.com/ljis-dot/ljiindustries-site/releases/download/briefed-2026-12-11/Briefed-2026-12-11-full-twohost.mp3",
+  "durationSeconds": 155.193,
+  "aiVoices": true,
+  "chapters": [
+   {
+    "storyId": null,
+    "title": null,
+    "start": 0.0,
+    "end": 4.295
+   },
+   {
+    "storyId": "dow-drops-1586-points",
+    "title": "Dow drops 1,586 points as AI and interest rate worries hit stocks",
+    "start": 4.295,
+    "end": 28.894
+   },
+   {
+    "storyId": "senate-vote-shutdown-midnight",
+    "title": "Senate votes today to avoid a government shutdown at midnight",
+    "start": 28.894,
+    "end": 53.367
+   },
+   {
+    "storyId": "eisenkot-sworn-in-israel",
+    "title": "Eisenkot sworn in as Israel’s prime minister, ousting Netanyahu",
+    "start": 53.367,
+    "end": 80.4
+   },
+   {
+    "storyId": "venezuela-tps-supreme-court",
+    "title": "Trump administration asks Supreme Court to keep ending protections for 600,000 Venezuelans",
+    "start": 80.4,
+    "end": 100.379
+   },
+   {
+    "storyId": "head-start-immigration-rule",
+    "title": "Proposed rule would bar some immigrant children from Head Start preschools",
+    "start": 100.379,
+    "end": 122.605
+   },
+   {
+    "storyId": "pentagon-border-mission-watchdog",
+    "title": "Watchdog: Pentagon can’t tell if its $2.57 billion border mission works",
+    "start": 122.605,
+    "end": 147.078
+   },
+   {
+    "storyId": null,
+    "title": "Close",
+    "start": 147.078,
+    "end": 155.144
+   }
+  ]
+ },
+ "video": {
+  "url": "/briefed/media/2026-12-11/Briefed-2026-12-11-web.mp4",
+  "durationSeconds": 155.144,
+  "aiVoices": true,
+  "chapters": [
+   {
+    "storyId": null,
+    "title": "Intro",
+    "start": 0.0,
+    "end": 4.295
+   },
+   {
+    "storyId": "dow-drops-1586-points",
+    "title": "Dow drops 1,586 points as AI and interest rate worries hit stocks",
+    "start": 4.295,
+    "end": 28.894
+   },
+   {
+    "storyId": "senate-vote-shutdown-midnight",
+    "title": "Senate votes today to avoid a government shutdown at midnight",
+    "start": 28.894,
+    "end": 53.367
+   },
+   {
+    "storyId": "eisenkot-sworn-in-israel",
+    "title": "Eisenkot sworn in as Israel’s prime minister, ousting Netanyahu",
+    "start": 53.367,
+    "end": 80.4
+   },
+   {
+    "storyId": "venezuela-tps-supreme-court",
+    "title": "Trump administration asks Supreme Court to keep ending protections for 600,000 Venezuelans",
+    "start": 80.4,
+    "end": 100.379
+   },
+   {
+    "storyId": "head-start-immigration-rule",
+    "title": "Proposed rule would bar some immigrant children from Head Start preschools",
+    "start": 100.379,
+    "end": 122.605
+   },
+   {
+    "storyId": "pentagon-border-mission-watchdog",
+    "title": "Watchdog: Pentagon can’t tell if its $2.57 billion border mission works",
+    "start": 122.605,
+    "end": 147.078
+   },
+   {
+    "storyId": null,
+    "title": "Close",
+    "start": 147.078,
+    "end": 155.144
+   }
+  ],
+  "poster": "/briefed/media/2026-12-11/Briefed-2026-12-11-poster.jpg"
+ }
+}
