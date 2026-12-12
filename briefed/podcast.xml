@@ -6,7 +6,7 @@
     <language>en-us</language>
     <copyright>Briefed News</copyright>
     <description>The day's top US news in about two minutes, facts only, every story checked against at least two outlets. Full edition and sources at ljiindustries.com/briefed.</description>
-    <lastBuildDate>Fri, 11 Dec 2026 07:00:00 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 07:00:00 -0500</lastBuildDate>
     <atom:link href="https://ljiindustries.com/briefed/podcast.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://ljiindustries.com/briefed/podcast-cover.jpg</url>
@@ -25,6 +25,18 @@
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Briefed · Sat, Dec 12: Senate votes 82-14 to avoid a shutdown, funding the government to March 19</title>
+      <description>The Senate voted 82-14 late Friday to keep the government open through March 19. Also: Trump says Putin agreed to two holiday ceasefires in Ukraine; a deadly explosives factory blast near Belgrade; the Supreme Court takes up Trump’s acting U.S. attorneys; an appeals court blocks the Pentagon’s punishment of Sen. Mark Kelly; 31 states delay Medicaid work-requirement penalties. Full edition and sources: ljiindustries.com/briefed/2026-12-12/</description>
+      <link>https://ljiindustries.com/briefed/2026-12-12/</link>
+      <guid isPermaLink="false">briefed-2026-12-12</guid>
+      <pubDate>Sat, 12 Dec 2026 07:00:00 -0500</pubDate>
+      <enclosure url="https://ljiindustries.com/briefed/2026-12-12/Briefed-2026-12-12.mp3" length="3341627" type="audio/mpeg"/>
+      <itunes:title>Briefed · Sat, Dec 12: Senate votes 82-14 to avoid a shutdown, funding the government to March 19</itunes:title>
+      <itunes:author>Briefed News</itunes:author>
+      <itunes:duration>2:47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Briefed · Fri, Dec 11: Dow drops 1,586 points as AI and interest rate worries hit stocks</title>
       <description>The Dow fell 1,586 points Thursday, its biggest one-day drop since early November. Also: the Senate votes before a midnight shutdown deadline; Gadi Eisenkot becomes Israel's prime minister; the administration asks the Supreme Court to end Venezuelans' protections; a rule would bar some immigrant children from Head Start; a watchdog faults the border mission. Full edition and sources: ljiindustries.com/briefed/2026-12-11/</description>

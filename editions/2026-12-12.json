@@ -1,0 +1,264 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-12-12",
+ "generatedAt": "2026-12-12",
+ "stories": [
+  {
+   "id": "senate-passes-funding-bill",
+   "region": "us",
+   "location": "Washington",
+   "headline": "Senate votes 82-14 to avoid a shutdown, funding the government to March 19",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/government-shutdown-senate-house/"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump"
+    }
+   ],
+   "officialSources": [
+    "https://www.dailypress.senate.gov/friday-december-11-2026/"
+   ],
+   "summary": "Eighty-two to fourteen: the Senate kept the government open with hours to spare, funding it through March nineteenth. Final passage was held up for hours by Republican Senator Rick Scott, who wanted a vote on permanent daylight saving time, until President Trump urged the Senate to stay focused on keeping the government open. The bill now goes to Trump, and the next funding fight comes in March, with Democrats in control of both chambers."
+  },
+  {
+   "id": "ukraine-holiday-ceasefires",
+   "region": "world",
+   "location": "Kyiv, Zaporizhzhia",
+   "headline": "Trump says Putin agreed to two holiday ceasefires as Russian strikes kill 25 in Zaporizhzhia",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "pbs.org",
+     "url": "https://www.pbs.org/newshour/world/putin-says-trump-informed-him-of-the-decision-to-free-russian-journalist-arrested-in-the-u-s-earlier-this-month"
+    },
+    {
+     "name": "CNN",
+     "url": "https://www.cnn.com/2026/12/11/politics/trump-putin-holiday-ceasefire"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine"
+    },
+    {
+     "name": "kyivindependent.com",
+     "url": "https://kyivindependent.com/ukraine-war-latest-general-officers-killed-in-kyiv-car-bombing-attack-source-says-graphic-content/"
+    }
+   ],
+   "officialSources": [],
+   "summary": "President Trump says Russian leader Vladimir Putin agreed to two holiday ceasefires in Ukraine, December thirty-first to January second and January sixth to eighth. Ukrainian President Volodymyr Zelenskyy says Ukraine supports the plan. But Friday was deadly. Russian strikes on two buses in Zaporizhzhia killed twenty-five people, and a car bomb in Kyiv killed Brigadier General Serhii Sirchenko and three others.",
+   "whyItMattersToUS": "President Trump announced the ceasefire plan after speaking with Putin and Zelenskyy, directly shaping U.S. diplomacy and war policy in Ukraine."
+  },
+  {
+   "id": "serbia-explosives-factory-blast",
+   "region": "world",
+   "location": "Baric",
+   "headline": "About 700 injured and deaths confirmed in Serbian explosives factory blast",
+   "status": "reported-only",
+   "outlets": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations"
+    }
+   ],
+   "officialSources": [],
+   "summary": "A huge explosion at an explosives factory in Baric, near Belgrade, Serbia, early Saturday caused deaths and injured about seven hundred people, including sixty children. Officials have not released a death toll. Almost every house in the town of about six thousand was damaged, the town was evacuated, and drinking water is contaminated. The cause is unclear, and the defense minister says sabotage is not ruled out.",
+   "whyItMattersToUS": "European defense and munitions supply-chain incident near Belgrade; monitoring for broader industrial and regional fallout."
+  },
+  {
+   "id": "acting-prosecutors-supreme-court",
+   "region": "us",
+   "location": "Washington",
+   "headline": "Supreme Court to decide whether Trump’s acting prosecutors can skip Senate confirmation",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/supreme-court-trump-acting-us-attorney-appointments/"
+    },
+    {
+     "name": "USA Today",
+     "url": "https://www.usatoday.com/story/news/politics/2026/12/11/supreme-court-trump-us-attorneys-prosecutors/92869792007/"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html"
+    }
+   ],
+   "officialSources": [],
+   "summary": "The Supreme Court agreed Friday to decide whether President Trump can keep allies in charge of U.S. attorney's offices without Senate confirmation. The cases involve John Sarcone in Albany, New York, and Sigal Chattah in Las Vegas. Appeals courts ruled both arrangements unlawful, and the same approach has been used in New Jersey, Los Angeles and New Mexico. A decision is expected by the end of June."
+  },
+  {
+   "id": "mark-kelly-pentagon-ruling",
+   "region": "us",
+   "location": "Washington",
+   "headline": "Appeals court: the Pentagon can’t punish Sen. Mark Kelly over his video to troops",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "huffpost.com",
+     "url": "https://www.huffpost.com/entry/appeals-court-rules-pentagon-cant-punish-mark-kelly-for-urging-troops-refuse-illegal-orders_n_6b1c8604e4b0043a1fe839ae"
+    },
+    {
+     "name": "Newsmax",
+     "url": "https://www.newsmax.com/newsfront/pentagon-senator-mark-kelly/2026/12/11/id/1279250"
+    }
+   ],
+   "officialSources": [],
+   "summary": "A federal appeals court in Washington ruled two to one that the Pentagon can't punish Senator Mark Kelly over a video urging troops to refuse illegal orders. The court kept in place an order blocking Defense Secretary Pete Hegseth's censure of Kelly, a retired Navy captain. Judge Florence Pan called the government's position legally and factually unsupportable. Judge Karen Henderson dissented, writing that the case is about power, not rights. Hegseth says he will appeal."
+  },
+  {
+   "id": "medicaid-work-requirement-delay",
+   "region": "us",
+   "location": "Nationwide",
+   "headline": "31 states delay Medicaid work-requirement penalties to mid-2027",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "kff.org",
+     "url": "https://www.kff.org/quick-insights/31-states-have-elected-to-delay-enforcing-medicaid-work-requirements-until-june-30-2027/"
+    },
+    {
+     "name": "Newsmax",
+     "url": "https://www.newsmax.com/newsfront/medicaid-one-big-beautiful-bill-health-insurance/2026/12/11/id/1279304"
+    },
+    {
+     "name": "The Hill",
+     "url": "https://thehill.com/policy/healthcare/6275865-states-delay-medicaid-work-requirements/"
+    }
+   ],
+   "officialSources": [],
+   "summary": "Thirty-one states, counting D.C., are delaying Medicaid work-requirement penalties until June thirtieth, twenty twenty-seven. The federal rule still starts January first: affected adults generally need eighty hours a month of work, school or other qualifying activity. In states using the grace period, no one can be denied or dropped solely for missing it. Twelve states did not opt in and are enforcing the rule or will begin January first."
+  }
+ ],
+ "audio": {
+  "url": "https://github.com/ljis-dot/ljiindustries-site/releases/download/briefed-2026-12-12/Briefed-2026-12-12-full-twohost.mp3",
+  "durationSeconds": 167.053,
+  "aiVoices": true,
+  "chapters": [
+   {
+    "storyId": null,
+    "title": null,
+    "start": 0.0,
+    "end": 4.286
+   },
+   {
+    "storyId": "senate-passes-funding-bill",
+    "title": "Senate votes 82-14 to avoid a shutdown, funding the government to March 19",
+    "start": 4.286,
+    "end": 28.886
+   },
+   {
+    "storyId": "ukraine-holiday-ceasefires",
+    "title": "Trump says Putin agreed to two holiday ceasefires as Russian strikes kill 25 in Zaporizhzhia",
+    "start": 28.886,
+    "end": 54.652
+   },
+   {
+    "storyId": "serbia-explosives-factory-blast",
+    "title": "About 700 injured and deaths confirmed in Serbian explosives factory blast",
+    "start": 54.652,
+    "end": 79.451
+   },
+   {
+    "storyId": "acting-prosecutors-supreme-court",
+    "title": "Supreme Court to decide whether Trump’s acting prosecutors can skip Senate confirmation",
+    "start": 79.451,
+    "end": 103.611
+   },
+   {
+    "storyId": "mark-kelly-pentagon-ruling",
+    "title": "Appeals court: the Pentagon can’t punish Sen. Mark Kelly over his video to troops",
+    "start": 103.611,
+    "end": 132.237
+   },
+   {
+    "storyId": "medicaid-work-requirement-delay",
+    "title": "31 states delay Medicaid work-requirement penalties to mid-2027",
+    "start": 132.237,
+    "end": 158.956
+   },
+   {
+    "storyId": null,
+    "title": "Close",
+    "start": 158.956,
+    "end": 167.022
+   }
+  ]
+ },
+ "video": {
+  "url": "/briefed/media/2026-12-12/Briefed-2026-12-12-web.mp4",
+  "durationSeconds": 167.021,
+  "aiVoices": true,
+  "chapters": [
+   {
+    "storyId": null,
+    "title": "Intro",
+    "start": 0.0,
+    "end": 4.286
+   },
+   {
+    "storyId": "senate-passes-funding-bill",
+    "title": "Senate votes 82-14 to avoid a shutdown, funding the government to March 19",
+    "start": 4.286,
+    "end": 28.886
+   },
+   {
+    "storyId": "ukraine-holiday-ceasefires",
+    "title": "Trump says Putin agreed to two holiday ceasefires as Russian strikes kill 25 in Zaporizhzhia",
+    "start": 28.886,
+    "end": 54.652
+   },
+   {
+    "storyId": "serbia-explosives-factory-blast",
+    "title": "About 700 injured and deaths confirmed in Serbian explosives factory blast",
+    "start": 54.652,
+    "end": 79.451
+   },
+   {
+    "storyId": "acting-prosecutors-supreme-court",
+    "title": "Supreme Court to decide whether Trump’s acting prosecutors can skip Senate confirmation",
+    "start": 79.451,
+    "end": 103.611
+   },
+   {
+    "storyId": "mark-kelly-pentagon-ruling",
+    "title": "Appeals court: the Pentagon can’t punish Sen. Mark Kelly over his video to troops",
+    "start": 103.611,
+    "end": 132.237
+   },
+   {
+    "storyId": "medicaid-work-requirement-delay",
+    "title": "31 states delay Medicaid work-requirement penalties to mid-2027",
+    "start": 132.237,
+    "end": 158.956
+   },
+   {
+    "storyId": null,
+    "title": "Close",
+    "start": 158.956,
+    "end": 167.021
+   }
+  ],
+  "poster": "/briefed/media/2026-12-12/Briefed-2026-12-12-poster.jpg"
+ }
+}

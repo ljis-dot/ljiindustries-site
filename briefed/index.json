@@ -2,6 +2,13 @@
  "schemaVersion": 1,
  "editions": [
   {
+   "date": "2026-12-12",
+   "lead": "Senate votes 82-14 to avoid a shutdown, funding the government to March 19",
+   "url": "/briefed/2026-12-12/",
+   "json": "/briefed/2026-12-12.json",
+   "hasAudio": true
+  },
+  {
    "date": "2026-12-11",
    "lead": "Dow drops 1,586 points as AI and interest rate worries hit stocks",
    "url": "/briefed/2026-12-11/",
