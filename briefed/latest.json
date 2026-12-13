@@ -1,264 +1,322 @@
 {
  "schemaVersion": 1,
- "date": "2026-12-12",
- "generatedAt": "2026-12-12",
+ "date": "2026-12-13",
+ "generatedAt": "2026-12-13",
  "stories": [
   {
-   "id": "senate-passes-funding-bill",
+   "id": "louisiana-house-runoffs",
    "region": "us",
-   "location": "Washington",
-   "headline": "Senate votes 82-14 to avoid a shutdown, funding the government to March 19",
+   "location": "Louisiana",
+   "headline": "260 to 175: Republicans win Louisiana\u2019s last two House runoffs",
    "status": "sourced",
    "outlets": [
     {
+     "name": "Roll Call",
+     "url": "https://rollcall.com/2026/12/12/louisiana-republicans-runoff-elections-miguez-firment"
+    },
+    {
      "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/government-shutdown-senate-house/"
+     "url": "https://www.cbsnews.com/news/louisiana-house-runoffs-republicans-win-midterm-seats/"
     },
     {
      "name": "The Guardian",
-     "url": "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown"
+     "url": "https://www.theguardian.com/us-news/2026/dec/13/louisiana-house-midterm-runoff-elections"
     },
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump"
-    }
-   ],
-   "officialSources": [
-    "https://www.dailypress.senate.gov/friday-december-11-2026/"
-   ],
-   "summary": "Eighty-two to fourteen: the Senate kept the government open with hours to spare, funding it through March nineteenth. Final passage was held up for hours by Republican Senator Rick Scott, who wanted a vote on permanent daylight saving time, until President Trump urged the Senate to stay focused on keeping the government open. The bill now goes to Trump, and the next funding fight comes in March, with Democrats in control of both chambers."
-  },
-  {
-   "id": "ukraine-holiday-ceasefires",
-   "region": "world",
-   "location": "Kyiv, Zaporizhzhia",
-   "headline": "Trump says Putin agreed to two holiday ceasefires as Russian strikes kill 25 in Zaporizhzhia",
-   "status": "sourced",
-   "outlets": [
-    {
-     "name": "pbs.org",
-     "url": "https://www.pbs.org/newshour/world/putin-says-trump-informed-him-of-the-decision-to-free-russian-journalist-arrested-in-the-u-s-earlier-this-month"
+     "name": "lailluminator.com",
+     "url": "https://lailluminator.com/2026/12/12/firment-miguez/"
     },
     {
      "name": "CNN",
-     "url": "https://www.cnn.com/2026/12/11/politics/trump-putin-holiday-ceasefire"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire"
-    },
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine"
-    },
-    {
-     "name": "kyivindependent.com",
-     "url": "https://kyivindependent.com/ukraine-war-latest-general-officers-killed-in-kyiv-car-bombing-attack-source-says-graphic-content/"
+     "url": "https://www.cnn.com/2026/12/12/politics/louisiana-house-runoffs"
     }
    ],
    "officialSources": [],
-   "summary": "President Trump says Russian leader Vladimir Putin agreed to two holiday ceasefires in Ukraine, December thirty-first to January second and January sixth to eighth. Ukrainian President Volodymyr Zelenskyy says Ukraine supports the plan. But Friday was deadly. Russian strikes on two buses in Zaporizhzhia killed twenty-five people, and a car bomb in Kyiv killed Brigadier General Serhii Sirchenko and three others.",
-   "whyItMattersToUS": "President Trump announced the ceasefire plan after speaking with Putin and Zelenskyy, directly shaping U.S. diplomacy and war policy in Ukraine."
+   "summary": "Republicans won both of Louisiana's U.S. House runoffs on Saturday, the last unresolved races of the 2026 midterms. In the 5th District, state Rep. Gabe Firment led Democratic state Rep. Pat Moore 58% to 42%, and in the redrawn 6th District, state Sen. Blake Miguez led Democrat Chauna Banks, a former Baton Rouge Metropolitan Council member, 56% to 44%, with more than 95% of votes in, according to The Associated Press, as reported by Roll Call. The results leave Democrats with 260 seats and Republicans with 175 in the new Congress, the biggest House majority for either party since the 1990 elections, Roll Call reported. Miguez's win flips the seat held by Democratic Rep. Cleo Fields, whose majority-Black district was redrawn after the Supreme Court ruled in April that Louisiana's map was an unconstitutional racial gerrymander; Roll Call called it House Republicans' fourth pickup of the cycle. Firment succeeds Republican Julia Letlow, who was elected to the Senate last month. President Trump endorsed both Republicans and congratulated them on Truth Social: \"So proud of them \u2014 They will be fantastic new Members of Congress!\" (CBS News). Trump would have carried both districts by more than 30 points in 2024 (Roll Call, CNN).",
+   "briefing": {
+    "quickFacts": [
+     "5th District: Firment 58%, Moore 42% (AP, unofficial)",
+     "6th District: Miguez 56%, Banks 44% (AP, unofficial)",
+     "New House: 260 Democrats, 175 Republicans",
+     "Democrats flipped 49 House seats in the midterms; Republicans flipped four (CBS News)"
+    ],
+    "notYetConfirmed": [
+     "Results are unofficial until certified"
+    ],
+    "whatHappensNext": [
+     "The new Congress is sworn in Jan. 3, 2027"
+    ]
+   }
   },
   {
-   "id": "serbia-explosives-factory-blast",
-   "region": "world",
-   "location": "Baric",
-   "headline": "About 700 injured and deaths confirmed in Serbian explosives factory blast",
+   "id": "social-security-cyber-cutoff",
+   "region": "us",
+   "location": "Nationwide",
+   "headline": "Social Security cuts off state unemployment systems as cyberattacks spread",
    "status": "reported-only",
    "outlets": [
     {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds"
+     "name": "CNN",
+     "url": "https://www.cnn.com/2026/12/12/politics/cyberattacks-social-security-administration-cuts-off-states"
     },
     {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/"
+     "name": "pbs.org",
+     "url": "https://www.pbs.org/newshour/nation/maryland-is-1st-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies"
     },
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations"
+     "name": "statescoop.com",
+     "url": "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/"
     }
    ],
-   "officialSources": [],
-   "summary": "A huge explosion at an explosives factory in Baric, near Belgrade, Serbia, early Saturday caused deaths and injured about seven hundred people, including sixty children. Officials have not released a death toll. Almost every house in the town of about six thousand was damaged, the town was evacuated, and drinking water is contaminated. The cause is unclear, and the defense minister says sabotage is not ruled out.",
-   "whyItMattersToUS": "European defense and munitions supply-chain incident near Belgrade; monitoring for broader industrial and regional fallout."
+   "officialSources": [
+    "https://labor.maryland.gov/unemployment-insurance/beacon-cybersecurity-faqs.shtml",
+    "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+    "https://www.oig.dhs.gov/sites/default/files/assets/2026-12/OIG-27-05-Dec26.pdf"
+   ],
+   "summary": "The Social Security Administration has temporarily suspended its computer connections with state unemployment insurance systems to keep a wave of cyberattacks on state systems from reaching its data, The Associated Press reported Saturday. \"To safeguard Americans' data and agency systems, SSA took preventative action, temporarily suspending connections with state unemployment insurance systems to ensure that no cyber incident can penetrate beyond its origination,\" an agency spokesperson told the AP, adding that it is looking for ways to restore access for state systems that were not hit or are \"confirmed secure.\" Michele Evermore of the National Employment Law Project told the AP the move is most likely to slow verification of new claims and less likely to affect continuing payments. Unemployment systems remained offline in at least four states (Kansas, Maryland, Missouri and Texas) as of Saturday afternoon, while New Jersey and Wisconsin have returned to service (AP). Maryland Gov. Wes Moore declared a state of emergency Friday, the first governor to do so, and mobilized Maryland National Guard cybersecurity specialists (AP via PBS). Also Friday, President Trump signed a national security memorandum ordering a cybersecurity review of federal civilian agencies and directing that states receiving certain federal grants follow basic security protocols (White House, AP). The Labor Department is leading a federal criminal investigation (AP). Separately, a Dec. 9 report from the Homeland Security inspector general (OIG-27-05) found that the Cybersecurity and Infrastructure Security Agency did not fully test cybersecurity tools before deploying them across federal agencies.",
+   "briefing": {
+    "quickFacts": [
+     "State systems have been hit since Dec. 4 (AP)",
+     "Still offline Saturday afternoon: Kansas, Maryland, Missouri, Texas",
+     "About 192,000 new unemployment claims a week lately and nearly 1.7 million continuing claims (AP)"
+    ],
+    "notYetConfirmed": [
+     "The Social Security cutoff is reported by the AP; how long it lasts and how each state's benefits are affected",
+     "Who is behind the attacks"
+    ],
+    "whatHappensNext": [
+     "Social Security says it is working to restore access for state systems that were not hit or are confirmed secure"
+    ]
+   }
   },
   {
-   "id": "acting-prosecutors-supreme-court",
+   "id": "mixed-status-housing-rule-blocked",
    "region": "us",
-   "location": "Washington",
-   "headline": "Supreme Court to decide whether Trump\u2019s acting prosecutors can skip Senate confirmation",
+   "location": "Boston",
+   "headline": "Nearly 80,000 people: judge blocks Trump rule ending mixed-status housing aid",
    "status": "sourced",
    "outlets": [
     {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/supreme-court-trump-acting-us-attorney-appointments/"
+     "name": "inquirer.com",
+     "url": "https://www.inquirer.com/wires/ap/federal-judge-halts-hud-rule-that-would-have-stripped-assistance-mixed-status-families-20261211.html"
     },
     {
-     "name": "USA Today",
-     "url": "https://www.usatoday.com/story/news/politics/2026/12/11/supreme-court-trump-us-attorneys-prosecutors/92869792007/"
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/us-judge-blocks-trump-rule-ending-housing-aid-mixed-immigration-status-families-2026-12-12/"
     },
     {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html"
+     "name": "news.bloomberglaw.com",
+     "url": "https://news.bloomberglaw.com/us-law-week/judge-halts-hud-rule-cutting-aid-to-mixed-status-families"
+    },
+    {
+     "name": "nchm.org",
+     "url": "https://www.nchm.org/court-postpones-huds-mixed-status-families-rule-nationwide/"
     }
    ],
    "officialSources": [],
-   "summary": "The Supreme Court agreed Friday to decide whether President Trump can keep allies in charge of U.S. attorney's offices without Senate confirmation. The cases involve John Sarcone in Albany, New York, and Sigal Chattah in Las Vegas. Appeals courts ruled both arrangements unlawful, and the same approach has been used in New Jersey, Los Angeles and New Mexico. A decision is expected by the end of June."
+   "summary": "A federal judge in Boston on Friday postponed, nationwide, a Department of Housing and Urban Development rule that would end housing assistance for families with mixed immigration status, days before it was to take effect Monday, Dec. 14. U.S. District Judge Brian Murphy wrote that the rule \"threatens imminent, irreparable harm,\" and that the plaintiffs \"have persuasively argued, and HUD appears to concede, that the rule will result in homelessness, displacement, and family separation\" (AP). HUD estimated the rule would affect nearly 80,000 people in mixed-status households (Reuters); plaintiffs say HUD data shows as many as 80,000 people, including 35,000 children, could be affected (AP). For more than three decades, federal law has allowed prorated aid for such families (AP). HUD Secretary Scott Turner said: \"The plaintiffs' lawsuits weaponize federal housing law for the benefit of illegal immigrants. America is not a piggybank for ineligible foreign nationals.\" The order is not a final ruling; the Massachusetts case is one of four challenging the rule (AP, National Center for Housing Management).",
+   "briefing": {
+    "quickFacts": [
+     "Rule published Nov. 12, 2026; was to take effect Dec. 14 (National Center for Housing Management)",
+     "Covers public housing, Section 8 vouchers and project-based rental aid",
+     "HUD said the rule would shift up to $218 million in benefits to Americans on waiting lists (AP)"
+    ],
+    "notYetConfirmed": [
+     "Whether HUD will appeal; the sources read did not confirm an appeal"
+    ],
+    "whatHappensNext": [
+     "The lawsuit continues; HUD lawyers said the earliest evictions under the rule would have been March 14, 2027 (AP)"
+    ]
+   }
   },
   {
-   "id": "mark-kelly-pentagon-ruling",
-   "region": "us",
-   "location": "Washington",
-   "headline": "Appeals court: the Pentagon can\u2019t punish Sen. Mark Kelly over his video to troops",
-   "status": "sourced",
-   "outlets": [
-    {
-     "name": "huffpost.com",
-     "url": "https://www.huffpost.com/entry/appeals-court-rules-pentagon-cant-punish-mark-kelly-for-urging-troops-refuse-illegal-orders_n_6b1c8604e4b0043a1fe839ae"
-    },
-    {
-     "name": "Newsmax",
-     "url": "https://www.newsmax.com/newsfront/pentagon-senator-mark-kelly/2026/12/11/id/1279250"
-    }
-   ],
-   "officialSources": [],
-   "summary": "A federal appeals court in Washington ruled two to one that the Pentagon can't punish Senator Mark Kelly over a video urging troops to refuse illegal orders. The court kept in place an order blocking Defense Secretary Pete Hegseth's censure of Kelly, a retired Navy captain. Judge Florence Pan called the government's position legally and factually unsupportable. Judge Karen Henderson dissented, writing that the case is about power, not rights. Hegseth says he will appeal."
-  },
-  {
-   "id": "medicaid-work-requirement-delay",
+   "id": "cfpb-mortgage-servicing-rule",
    "region": "us",
    "location": "Nationwide",
-   "headline": "31 states delay Medicaid work-requirement penalties to mid-2027",
+   "headline": "$2.3 billion a year: new rule speeds mortgage help for struggling homeowners",
    "status": "sourced",
    "outlets": [
     {
-     "name": "kff.org",
-     "url": "https://www.kff.org/quick-insights/31-states-have-elected-to-delay-enforcing-medicaid-work-requirements-until-june-30-2027/"
+     "name": "bankingjournal.aba.com",
+     "url": "https://bankingjournal.aba.com/2026/12/cfpb-finalizes-mortgage-servicing-rule/"
     },
     {
-     "name": "Newsmax",
-     "url": "https://www.newsmax.com/newsfront/medicaid-one-big-beautiful-bill-health-insurance/2026/12/11/id/1279304"
+     "name": "finsights.cooley.com",
+     "url": "https://finsights.cooley.com/cfpb-finalizes-amendments-to-loss-mitigation-provisions-in-regulation-x/"
     },
     {
-     "name": "The Hill",
-     "url": "https://thehill.com/policy/healthcare/6275865-states-delay-medicaid-work-requirements/"
+     "name": "consumerfinancemonitor.com",
+     "url": "https://www.consumerfinancemonitor.com/2026/12/11/cfpb-finalizes-residential-mortgage-servicing-rule-to-streamline-loss-mitigation-process/"
     }
    ],
-   "officialSources": [],
-   "summary": "Thirty-one states, counting D.C., are delaying Medicaid work-requirement penalties until June thirtieth, twenty twenty-seven. The federal rule still starts January first: affected adults generally need eighty hours a month of work, school or other qualifying activity. In states using the grace period, no one can be denied or dropped solely for missing it. Twelve states did not opt in and are enforcing the rule or will begin January first."
+   "officialSources": [
+    "https://www.consumerfinance.gov/about-us/newsroom/cfpb-announces-finalization-of-rule-to-streamline-mortgage-servicing-for-borrowers-experiencing-payment-difficulties/",
+    "https://public-inspection.federalregister.gov/2026-25387.pdf"
+   ],
+   "summary": "The Consumer Financial Protection Bureau has finalized a rule that lets mortgage servicers evaluate incomplete applications for help and offer assistance to borrowers who are behind without first collecting a complete application, while extending foreclosure protections to borrowers who get help that way (CFPB, ABA Banking Journal). The rule also pauses routine early-intervention calls and notices while borrowers keep up with a forbearance plan, but requires contact before the forbearance ends; clarifies record-keeping; and removes COVID-era language (Cooley, Ballard Spahr). The bureau estimates savings of $2.3 billion a year: $216 million for borrowers and $2.03 billion for servicers from avoided foreclosure costs, plus $25 million for servicers from shorter servicing of non-performing loans (CFPB). \"By making these needed changes to Regulation X, we are helping everyday Americans avoid foreclosure,\" said CFPB Acting Director Mark Paoletta. The rule is narrower than the bureau's July 2024 proposal: it dropped proposed changes on foreclosure protections, fee limits, language access, notices and appeals that the American Bankers Association had opposed (ABA Banking Journal). It is scheduled for Federal Register publication Monday, Dec. 14, and takes effect Feb. 27, 2027, with mandatory compliance by Dec. 13, 2027 (Federal Register public inspection copy, Cooley).",
+   "briefing": {
+    "quickFacts": [
+     "Estimated savings: $2.3 billion a year ($216 million borrowers, $2.03 billion + $25 million servicers)",
+     "Published Dec. 14, 2026; effective Feb. 27, 2027; mandatory compliance Dec. 13, 2027",
+     "Grew out of a 2024 proposal; several parts were not finalized"
+    ],
+    "notYetConfirmed": [
+     "How many borrowers will see faster help; the bureau gave savings estimates, not a borrower count"
+    ],
+    "whatHappensNext": [
+     "Servicers may begin following the new rules once they take effect Feb. 27, 2027"
+    ]
+   }
+  },
+  {
+   "id": "ny-home-care-surge",
+   "region": "us",
+   "location": "New York",
+   "headline": "New York home care jobs up 41% since 2020, double the 2016 level",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "vitalcitynyc.org",
+     "url": "https://www.vitalcitynyc.org/home-care-job-growth-problems-nyc/"
+    },
+    {
+     "name": "empirecenter.org",
+     "url": "https://www.empirecenter.org/publications/testimony-of-bill-hammond-on-medicaids-consumer-directed-personal-assistance-program/"
+    },
+    {
+     "name": "spectrumlocalnews.com",
+     "url": "https://spectrumlocalnews.com/nys/central-ny/politics/2024/11/23/report--lack-of-state-oversight-spurs-medicaid-fraud"
+    },
+    {
+     "name": "gothamist.com",
+     "url": "https://gothamist.com/news/heres-what-to-know-about-the-ny-home-healthcare-program-being-targeted-by-feds"
+    },
+    {
+     "name": "New York Post",
+     "url": "https://nypost.com/2026/12/11/us-news/ny-medicaid-spending-explodes-to-135b-and-experts-warn-some-is-undeniable-fraud/"
+    }
+   ],
+   "officialSources": [
+    "https://www.bls.gov/oes/2025/may/oes_ny.htm",
+    "https://www.bls.gov/oes/special-requests/oesm25st.zip",
+    "https://www.bls.gov/oes/special-requests/oesm24st.zip",
+    "https://www.health.ny.gov/press/releases/2025/2025-08-20_cdpap_transition.htm"
+   ],
+   "summary": "New York had 663,140 home health and personal care aides in May 2025, up 41.3% from 469,370 in May 2020 and 100.6% above 330,660 in May 2016, according to U.S. Bureau of Labor Statistics occupational employment data for the state; it is the largest single occupation in New York, ahead of retail salespersons (238,540). The bureau reported home health aides and personal care aides separately through 2018, so the 2016 to 2018 figures here add the two categories; 2019 is the first year of the combined category. Medicaid pays for most home care in New York, including the Consumer Directed Personal Assistance Program, which lets people with disabilities and chronic conditions hire and manage their own aides, including relatives, rather than use an agency; supporters of such programs say they keep people in their homes and out of costlier nursing homes. Critics, including the Empire Center for Public Policy's Bill Hammond, say New York's home care employment and spending are far out of proportion to the size of its elderly and disabled population; the program's budget rose from under $1 billion in 2016 to more than $11 billion in 2024 (Empire Center testimony, citing state data). A November 2024 state comptroller audit found the Health Department failed to verify 44% of Medicaid home care claims over two years, about $14.5 billion; the department said missing verification does not by itself mean a claim was improper (Spectrum News). The state moved the consumer-directed program to a single payroll contractor in 2025; the Health Department says that cut administrative fees and that the workforce \"remains strong,\" while a federal lawsuit filed in June 2026 challenges the contractor selection, and the state and company deny wrongdoing (Gothamist). The surge is concentrated downstate: a University at Albany workforce center report finds home health care industry jobs in New York City rose 52.3% from 2020 to 2024 while upstate jobs fell 2.5%. Vital City reports about 546,000 home care jobs in New York City, about one in nine workers.",
+   "briefing": {
+    "quickFacts": [
+     "Statewide aides (BLS, May each year): 2016 330,660; 2017 360,220; 2018 390,880; 2019 444,880; 2020 469,370; 2021 478,620; 2022 504,160; 2023 566,160; 2024 623,000; 2025 663,140",
+     "Since 2020: +41.3%. Since 2016: +100.6% (2016 to 2018 combine two categories)",
+     "Industry jobs 2020 to 2024: New York City +52.3%, upstate -2.5%, statewide home health care +41.4% (University at Albany workforce center, state labor data)",
+     "Program spending: under $1 billion in 2016, more than $11 billion in 2024 (Empire Center; state Health Department)"
+    ],
+    "notYetConfirmed": [
+     "Whether the growth reflects unmet need, overuse or fraud; the federal lawsuit and critics' claims are contested by the state",
+     "The statewide aide count and the New York City industry count measure different things and should not be compared directly"
+    ],
+    "whatHappensNext": [
+     "The federal lawsuit over the consumer-directed program contractor continues"
+    ]
+   }
   }
  ],
  "audio": {
-  "url": "https://github.com/ljis-dot/ljiindustries-site/releases/download/briefed-2026-12-12/Briefed-2026-12-12-full-twohost.mp3",
-  "durationSeconds": 167.053,
+  "url": "https://github.com/ljis-dot/ljiindustries-site/releases/download/briefed-2026-12-13/Briefed-2026-12-13-full-twohost.mp3",
+  "durationSeconds": 161.776,
   "aiVoices": true,
   "chapters": [
    {
     "storyId": null,
     "title": null,
     "start": 0.0,
-    "end": 4.286
+    "end": 4.294
    },
    {
-    "storyId": "senate-passes-funding-bill",
-    "title": "Senate votes 82-14 to avoid a shutdown, funding the government to March 19",
-    "start": 4.286,
-    "end": 28.886
+    "storyId": "louisiana-house-runoffs",
+    "title": "260 to 175: Republicans win Louisiana\u2019s last two House runoffs",
+    "start": 4.294,
+    "end": 34.353
    },
    {
-    "storyId": "ukraine-holiday-ceasefires",
-    "title": "Trump says Putin agreed to two holiday ceasefires as Russian strikes kill 25 in Zaporizhzhia",
-    "start": 28.886,
-    "end": 54.652
+    "storyId": "social-security-cyber-cutoff",
+    "title": "Social Security cuts off state unemployment systems as cyberattacks spread",
+    "start": 34.353,
+    "end": 62.98
    },
    {
-    "storyId": "serbia-explosives-factory-blast",
-    "title": "About 700 injured and deaths confirmed in Serbian explosives factory blast",
-    "start": 54.652,
-    "end": 79.451
+    "storyId": "mixed-status-housing-rule-blocked",
+    "title": "Nearly 80,000 people: judge blocks Trump rule ending mixed-status housing aid",
+    "start": 62.98,
+    "end": 90.639
    },
    {
-    "storyId": "acting-prosecutors-supreme-court",
-    "title": "Supreme Court to decide whether Trump\u2019s acting prosecutors can skip Senate confirmation",
-    "start": 79.451,
-    "end": 103.611
+    "storyId": "cfpb-mortgage-servicing-rule",
+    "title": "$2.3 billion a year: new rule speeds mortgage help for struggling homeowners",
+    "start": 90.639,
+    "end": 117.985
    },
    {
-    "storyId": "mark-kelly-pentagon-ruling",
-    "title": "Appeals court: the Pentagon can\u2019t punish Sen. Mark Kelly over his video to troops",
-    "start": 103.611,
-    "end": 132.237
-   },
-   {
-    "storyId": "medicaid-work-requirement-delay",
-    "title": "31 states delay Medicaid work-requirement penalties to mid-2027",
-    "start": 132.237,
-    "end": 158.956
+    "storyId": "ny-home-care-surge",
+    "title": "New York home care jobs up 41% since 2020, double the 2016 level",
+    "start": 117.985,
+    "end": 153.664
    },
    {
     "storyId": null,
     "title": "Close",
-    "start": 158.956,
-    "end": 167.022
+    "start": 153.664,
+    "end": 161.73
    }
   ]
  },
  "video": {
-  "url": "/briefed/media/2026-12-12/Briefed-2026-12-12-web.mp4",
-  "durationSeconds": 167.021,
+  "url": "/briefed/media/2026-12-13/Briefed-2026-12-13-web.mp4",
+  "durationSeconds": 161.73,
   "aiVoices": true,
   "chapters": [
    {
     "storyId": null,
     "title": "Intro",
     "start": 0.0,
-    "end": 4.286
+    "end": 4.294
    },
    {
-    "storyId": "senate-passes-funding-bill",
-    "title": "Senate votes 82-14 to avoid a shutdown, funding the government to March 19",
-    "start": 4.286,
-    "end": 28.886
+    "storyId": "louisiana-house-runoffs",
+    "title": "260 to 175: Republicans win Louisiana\u2019s last two House runoffs",
+    "start": 4.294,
+    "end": 34.353
    },
    {
-    "storyId": "ukraine-holiday-ceasefires",
-    "title": "Trump says Putin agreed to two holiday ceasefires as Russian strikes kill 25 in Zaporizhzhia",
-    "start": 28.886,
-    "end": 54.652
+    "storyId": "social-security-cyber-cutoff",
+    "title": "Social Security cuts off state unemployment systems as cyberattacks spread",
+    "start": 34.353,
+    "end": 62.98
    },
    {
-    "storyId": "serbia-explosives-factory-blast",
-    "title": "About 700 injured and deaths confirmed in Serbian explosives factory blast",
-    "start": 54.652,
-    "end": 79.451
+    "storyId": "mixed-status-housing-rule-blocked",
+    "title": "Nearly 80,000 people: judge blocks Trump rule ending mixed-status housing aid",
+    "start": 62.98,
+    "end": 90.639
    },
    {
-    "storyId": "acting-prosecutors-supreme-court",
-    "title": "Supreme Court to decide whether Trump\u2019s acting prosecutors can skip Senate confirmation",
-    "start": 79.451,
-    "end": 103.611
+    "storyId": "cfpb-mortgage-servicing-rule",
+    "title": "$2.3 billion a year: new rule speeds mortgage help for struggling homeowners",
+    "start": 90.639,
+    "end": 117.985
    },
    {
-    "storyId": "mark-kelly-pentagon-ruling",
-    "title": "Appeals court: the Pentagon can\u2019t punish Sen. Mark Kelly over his video to troops",
-    "start": 103.611,
-    "end": 132.237
-   },
-   {
-    "storyId": "medicaid-work-requirement-delay",
-    "title": "31 states delay Medicaid work-requirement penalties to mid-2027",
-    "start": 132.237,
-    "end": 158.956
+    "storyId": "ny-home-care-surge",
+    "title": "New York home care jobs up 41% since 2020, double the 2016 level",
+    "start": 117.985,
+    "end": 153.664
    },
    {
     "storyId": null,
     "title": "Close",
-    "start": 158.956,
-    "end": 167.021
+    "start": 153.664,
+    "end": 161.73
    }
   ],
-  "poster": "/briefed/media/2026-12-12/Briefed-2026-12-12-poster.jpg"
+  "poster": "/briefed/media/2026-12-13/Briefed-2026-12-13-poster.jpg"
  }
 }

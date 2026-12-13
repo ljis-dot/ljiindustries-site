@@ -1,0 +1,322 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-12-13",
+ "generatedAt": "2026-12-13",
+ "stories": [
+  {
+   "id": "louisiana-house-runoffs",
+   "region": "us",
+   "location": "Louisiana",
+   "headline": "260 to 175: Republicans win Louisiana’s last two House runoffs",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "Roll Call",
+     "url": "https://rollcall.com/2026/12/12/louisiana-republicans-runoff-elections-miguez-firment"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/louisiana-house-runoffs-republicans-win-midterm-seats/"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/13/louisiana-house-midterm-runoff-elections"
+    },
+    {
+     "name": "lailluminator.com",
+     "url": "https://lailluminator.com/2026/12/12/firment-miguez/"
+    },
+    {
+     "name": "CNN",
+     "url": "https://www.cnn.com/2026/12/12/politics/louisiana-house-runoffs"
+    }
+   ],
+   "officialSources": [],
+   "summary": "Republicans won both of Louisiana's U.S. House runoffs on Saturday, the last unresolved races of the 2026 midterms. In the 5th District, state Rep. Gabe Firment led Democratic state Rep. Pat Moore 58% to 42%, and in the redrawn 6th District, state Sen. Blake Miguez led Democrat Chauna Banks, a former Baton Rouge Metropolitan Council member, 56% to 44%, with more than 95% of votes in, according to The Associated Press, as reported by Roll Call. The results leave Democrats with 260 seats and Republicans with 175 in the new Congress, the biggest House majority for either party since the 1990 elections, Roll Call reported. Miguez's win flips the seat held by Democratic Rep. Cleo Fields, whose majority-Black district was redrawn after the Supreme Court ruled in April that Louisiana's map was an unconstitutional racial gerrymander; Roll Call called it House Republicans' fourth pickup of the cycle. Firment succeeds Republican Julia Letlow, who was elected to the Senate last month. President Trump endorsed both Republicans and congratulated them on Truth Social: \"So proud of them — They will be fantastic new Members of Congress!\" (CBS News). Trump would have carried both districts by more than 30 points in 2024 (Roll Call, CNN).",
+   "briefing": {
+    "quickFacts": [
+     "5th District: Firment 58%, Moore 42% (AP, unofficial)",
+     "6th District: Miguez 56%, Banks 44% (AP, unofficial)",
+     "New House: 260 Democrats, 175 Republicans",
+     "Democrats flipped 49 House seats in the midterms; Republicans flipped four (CBS News)"
+    ],
+    "notYetConfirmed": [
+     "Results are unofficial until certified"
+    ],
+    "whatHappensNext": [
+     "The new Congress is sworn in Jan. 3, 2027"
+    ]
+   }
+  },
+  {
+   "id": "social-security-cyber-cutoff",
+   "region": "us",
+   "location": "Nationwide",
+   "headline": "Social Security cuts off state unemployment systems as cyberattacks spread",
+   "status": "reported-only",
+   "outlets": [
+    {
+     "name": "CNN",
+     "url": "https://www.cnn.com/2026/12/12/politics/cyberattacks-social-security-administration-cuts-off-states"
+    },
+    {
+     "name": "pbs.org",
+     "url": "https://www.pbs.org/newshour/nation/maryland-is-1st-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies"
+    },
+    {
+     "name": "statescoop.com",
+     "url": "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/"
+    }
+   ],
+   "officialSources": [
+    "https://labor.maryland.gov/unemployment-insurance/beacon-cybersecurity-faqs.shtml",
+    "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+    "https://www.oig.dhs.gov/sites/default/files/assets/2026-12/OIG-27-05-Dec26.pdf"
+   ],
+   "summary": "The Social Security Administration has temporarily suspended its computer connections with state unemployment insurance systems to keep a wave of cyberattacks on state systems from reaching its data, The Associated Press reported Saturday. \"To safeguard Americans' data and agency systems, SSA took preventative action, temporarily suspending connections with state unemployment insurance systems to ensure that no cyber incident can penetrate beyond its origination,\" an agency spokesperson told the AP, adding that it is looking for ways to restore access for state systems that were not hit or are \"confirmed secure.\" Michele Evermore of the National Employment Law Project told the AP the move is most likely to slow verification of new claims and less likely to affect continuing payments. Unemployment systems remained offline in at least four states (Kansas, Maryland, Missouri and Texas) as of Saturday afternoon, while New Jersey and Wisconsin have returned to service (AP). Maryland Gov. Wes Moore declared a state of emergency Friday, the first governor to do so, and mobilized Maryland National Guard cybersecurity specialists (AP via PBS). Also Friday, President Trump signed a national security memorandum ordering a cybersecurity review of federal civilian agencies and directing that states receiving certain federal grants follow basic security protocols (White House, AP). The Labor Department is leading a federal criminal investigation (AP). Separately, a Dec. 9 report from the Homeland Security inspector general (OIG-27-05) found that the Cybersecurity and Infrastructure Security Agency did not fully test cybersecurity tools before deploying them across federal agencies.",
+   "briefing": {
+    "quickFacts": [
+     "State systems have been hit since Dec. 4 (AP)",
+     "Still offline Saturday afternoon: Kansas, Maryland, Missouri, Texas",
+     "About 192,000 new unemployment claims a week lately and nearly 1.7 million continuing claims (AP)"
+    ],
+    "notYetConfirmed": [
+     "The Social Security cutoff is reported by the AP; how long it lasts and how each state's benefits are affected",
+     "Who is behind the attacks"
+    ],
+    "whatHappensNext": [
+     "Social Security says it is working to restore access for state systems that were not hit or are confirmed secure"
+    ]
+   }
+  },
+  {
+   "id": "mixed-status-housing-rule-blocked",
+   "region": "us",
+   "location": "Boston",
+   "headline": "Nearly 80,000 people: judge blocks Trump rule ending mixed-status housing aid",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "inquirer.com",
+     "url": "https://www.inquirer.com/wires/ap/federal-judge-halts-hud-rule-that-would-have-stripped-assistance-mixed-status-families-20261211.html"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/us-judge-blocks-trump-rule-ending-housing-aid-mixed-immigration-status-families-2026-12-12/"
+    },
+    {
+     "name": "news.bloomberglaw.com",
+     "url": "https://news.bloomberglaw.com/us-law-week/judge-halts-hud-rule-cutting-aid-to-mixed-status-families"
+    },
+    {
+     "name": "nchm.org",
+     "url": "https://www.nchm.org/court-postpones-huds-mixed-status-families-rule-nationwide/"
+    }
+   ],
+   "officialSources": [],
+   "summary": "A federal judge in Boston on Friday postponed, nationwide, a Department of Housing and Urban Development rule that would end housing assistance for families with mixed immigration status, days before it was to take effect Monday, Dec. 14. U.S. District Judge Brian Murphy wrote that the rule \"threatens imminent, irreparable harm,\" and that the plaintiffs \"have persuasively argued, and HUD appears to concede, that the rule will result in homelessness, displacement, and family separation\" (AP). HUD estimated the rule would affect nearly 80,000 people in mixed-status households (Reuters); plaintiffs say HUD data shows as many as 80,000 people, including 35,000 children, could be affected (AP). For more than three decades, federal law has allowed prorated aid for such families (AP). HUD Secretary Scott Turner said: \"The plaintiffs' lawsuits weaponize federal housing law for the benefit of illegal immigrants. America is not a piggybank for ineligible foreign nationals.\" The order is not a final ruling; the Massachusetts case is one of four challenging the rule (AP, National Center for Housing Management).",
+   "briefing": {
+    "quickFacts": [
+     "Rule published Nov. 12, 2026; was to take effect Dec. 14 (National Center for Housing Management)",
+     "Covers public housing, Section 8 vouchers and project-based rental aid",
+     "HUD said the rule would shift up to $218 million in benefits to Americans on waiting lists (AP)"
+    ],
+    "notYetConfirmed": [
+     "Whether HUD will appeal; the sources read did not confirm an appeal"
+    ],
+    "whatHappensNext": [
+     "The lawsuit continues; HUD lawyers said the earliest evictions under the rule would have been March 14, 2027 (AP)"
+    ]
+   }
+  },
+  {
+   "id": "cfpb-mortgage-servicing-rule",
+   "region": "us",
+   "location": "Nationwide",
+   "headline": "$2.3 billion a year: new rule speeds mortgage help for struggling homeowners",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "bankingjournal.aba.com",
+     "url": "https://bankingjournal.aba.com/2026/12/cfpb-finalizes-mortgage-servicing-rule/"
+    },
+    {
+     "name": "finsights.cooley.com",
+     "url": "https://finsights.cooley.com/cfpb-finalizes-amendments-to-loss-mitigation-provisions-in-regulation-x/"
+    },
+    {
+     "name": "consumerfinancemonitor.com",
+     "url": "https://www.consumerfinancemonitor.com/2026/12/11/cfpb-finalizes-residential-mortgage-servicing-rule-to-streamline-loss-mitigation-process/"
+    }
+   ],
+   "officialSources": [
+    "https://www.consumerfinance.gov/about-us/newsroom/cfpb-announces-finalization-of-rule-to-streamline-mortgage-servicing-for-borrowers-experiencing-payment-difficulties/",
+    "https://public-inspection.federalregister.gov/2026-25387.pdf"
+   ],
+   "summary": "The Consumer Financial Protection Bureau has finalized a rule that lets mortgage servicers evaluate incomplete applications for help and offer assistance to borrowers who are behind without first collecting a complete application, while extending foreclosure protections to borrowers who get help that way (CFPB, ABA Banking Journal). The rule also pauses routine early-intervention calls and notices while borrowers keep up with a forbearance plan, but requires contact before the forbearance ends; clarifies record-keeping; and removes COVID-era language (Cooley, Ballard Spahr). The bureau estimates savings of $2.3 billion a year: $216 million for borrowers and $2.03 billion for servicers from avoided foreclosure costs, plus $25 million for servicers from shorter servicing of non-performing loans (CFPB). \"By making these needed changes to Regulation X, we are helping everyday Americans avoid foreclosure,\" said CFPB Acting Director Mark Paoletta. The rule is narrower than the bureau's July 2024 proposal: it dropped proposed changes on foreclosure protections, fee limits, language access, notices and appeals that the American Bankers Association had opposed (ABA Banking Journal). It is scheduled for Federal Register publication Monday, Dec. 14, and takes effect Feb. 27, 2027, with mandatory compliance by Dec. 13, 2027 (Federal Register public inspection copy, Cooley).",
+   "briefing": {
+    "quickFacts": [
+     "Estimated savings: $2.3 billion a year ($216 million borrowers, $2.03 billion + $25 million servicers)",
+     "Published Dec. 14, 2026; effective Feb. 27, 2027; mandatory compliance Dec. 13, 2027",
+     "Grew out of a 2024 proposal; several parts were not finalized"
+    ],
+    "notYetConfirmed": [
+     "How many borrowers will see faster help; the bureau gave savings estimates, not a borrower count"
+    ],
+    "whatHappensNext": [
+     "Servicers may begin following the new rules once they take effect Feb. 27, 2027"
+    ]
+   }
+  },
+  {
+   "id": "ny-home-care-surge",
+   "region": "us",
+   "location": "New York",
+   "headline": "New York home care jobs up 41% since 2020, double the 2016 level",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "vitalcitynyc.org",
+     "url": "https://www.vitalcitynyc.org/home-care-job-growth-problems-nyc/"
+    },
+    {
+     "name": "empirecenter.org",
+     "url": "https://www.empirecenter.org/publications/testimony-of-bill-hammond-on-medicaids-consumer-directed-personal-assistance-program/"
+    },
+    {
+     "name": "spectrumlocalnews.com",
+     "url": "https://spectrumlocalnews.com/nys/central-ny/politics/2024/11/23/report--lack-of-state-oversight-spurs-medicaid-fraud"
+    },
+    {
+     "name": "gothamist.com",
+     "url": "https://gothamist.com/news/heres-what-to-know-about-the-ny-home-healthcare-program-being-targeted-by-feds"
+    },
+    {
+     "name": "New York Post",
+     "url": "https://nypost.com/2026/12/11/us-news/ny-medicaid-spending-explodes-to-135b-and-experts-warn-some-is-undeniable-fraud/"
+    }
+   ],
+   "officialSources": [
+    "https://www.bls.gov/oes/2025/may/oes_ny.htm",
+    "https://www.bls.gov/oes/special-requests/oesm25st.zip",
+    "https://www.bls.gov/oes/special-requests/oesm24st.zip",
+    "https://www.health.ny.gov/press/releases/2025/2025-08-20_cdpap_transition.htm"
+   ],
+   "summary": "New York had 663,140 home health and personal care aides in May 2025, up 41.3% from 469,370 in May 2020 and 100.6% above 330,660 in May 2016, according to U.S. Bureau of Labor Statistics occupational employment data for the state; it is the largest single occupation in New York, ahead of retail salespersons (238,540). The bureau reported home health aides and personal care aides separately through 2018, so the 2016 to 2018 figures here add the two categories; 2019 is the first year of the combined category. Medicaid pays for most home care in New York, including the Consumer Directed Personal Assistance Program, which lets people with disabilities and chronic conditions hire and manage their own aides, including relatives, rather than use an agency; supporters of such programs say they keep people in their homes and out of costlier nursing homes. Critics, including the Empire Center for Public Policy's Bill Hammond, say New York's home care employment and spending are far out of proportion to the size of its elderly and disabled population; the program's budget rose from under $1 billion in 2016 to more than $11 billion in 2024 (Empire Center testimony, citing state data). A November 2024 state comptroller audit found the Health Department failed to verify 44% of Medicaid home care claims over two years, about $14.5 billion; the department said missing verification does not by itself mean a claim was improper (Spectrum News). The state moved the consumer-directed program to a single payroll contractor in 2025; the Health Department says that cut administrative fees and that the workforce \"remains strong,\" while a federal lawsuit filed in June 2026 challenges the contractor selection, and the state and company deny wrongdoing (Gothamist). The surge is concentrated downstate: a University at Albany workforce center report finds home health care industry jobs in New York City rose 52.3% from 2020 to 2024 while upstate jobs fell 2.5%. Vital City reports about 546,000 home care jobs in New York City, about one in nine workers.",
+   "briefing": {
+    "quickFacts": [
+     "Statewide aides (BLS, May each year): 2016 330,660; 2017 360,220; 2018 390,880; 2019 444,880; 2020 469,370; 2021 478,620; 2022 504,160; 2023 566,160; 2024 623,000; 2025 663,140",
+     "Since 2020: +41.3%. Since 2016: +100.6% (2016 to 2018 combine two categories)",
+     "Industry jobs 2020 to 2024: New York City +52.3%, upstate -2.5%, statewide home health care +41.4% (University at Albany workforce center, state labor data)",
+     "Program spending: under $1 billion in 2016, more than $11 billion in 2024 (Empire Center; state Health Department)"
+    ],
+    "notYetConfirmed": [
+     "Whether the growth reflects unmet need, overuse or fraud; the federal lawsuit and critics' claims are contested by the state",
+     "The statewide aide count and the New York City industry count measure different things and should not be compared directly"
+    ],
+    "whatHappensNext": [
+     "The federal lawsuit over the consumer-directed program contractor continues"
+    ]
+   }
+  }
+ ],
+ "audio": {
+  "url": "https://github.com/ljis-dot/ljiindustries-site/releases/download/briefed-2026-12-13/Briefed-2026-12-13-full-twohost.mp3",
+  "durationSeconds": 161.776,
+  "aiVoices": true,
+  "chapters": [
+   {
+    "storyId": null,
+    "title": null,
+    "start": 0.0,
+    "end": 4.294
+   },
+   {
+    "storyId": "louisiana-house-runoffs",
+    "title": "260 to 175: Republicans win Louisiana’s last two House runoffs",
+    "start": 4.294,
+    "end": 34.353
+   },
+   {
+    "storyId": "social-security-cyber-cutoff",
+    "title": "Social Security cuts off state unemployment systems as cyberattacks spread",
+    "start": 34.353,
+    "end": 62.98
+   },
+   {
+    "storyId": "mixed-status-housing-rule-blocked",
+    "title": "Nearly 80,000 people: judge blocks Trump rule ending mixed-status housing aid",
+    "start": 62.98,
+    "end": 90.639
+   },
+   {
+    "storyId": "cfpb-mortgage-servicing-rule",
+    "title": "$2.3 billion a year: new rule speeds mortgage help for struggling homeowners",
+    "start": 90.639,
+    "end": 117.985
+   },
+   {
+    "storyId": "ny-home-care-surge",
+    "title": "New York home care jobs up 41% since 2020, double the 2016 level",
+    "start": 117.985,
+    "end": 153.664
+   },
+   {
+    "storyId": null,
+    "title": "Close",
+    "start": 153.664,
+    "end": 161.73
+   }
+  ]
+ },
+ "video": {
+  "url": "/briefed/media/2026-12-13/Briefed-2026-12-13-web.mp4",
+  "durationSeconds": 161.73,
+  "aiVoices": true,
+  "chapters": [
+   {
+    "storyId": null,
+    "title": "Intro",
+    "start": 0.0,
+    "end": 4.294
+   },
+   {
+    "storyId": "louisiana-house-runoffs",
+    "title": "260 to 175: Republicans win Louisiana’s last two House runoffs",
+    "start": 4.294,
+    "end": 34.353
+   },
+   {
+    "storyId": "social-security-cyber-cutoff",
+    "title": "Social Security cuts off state unemployment systems as cyberattacks spread",
+    "start": 34.353,
+    "end": 62.98
+   },
+   {
+    "storyId": "mixed-status-housing-rule-blocked",
+    "title": "Nearly 80,000 people: judge blocks Trump rule ending mixed-status housing aid",
+    "start": 62.98,
+    "end": 90.639
+   },
+   {
+    "storyId": "cfpb-mortgage-servicing-rule",
+    "title": "$2.3 billion a year: new rule speeds mortgage help for struggling homeowners",
+    "start": 90.639,
+    "end": 117.985
+   },
+   {
+    "storyId": "ny-home-care-surge",
+    "title": "New York home care jobs up 41% since 2020, double the 2016 level",
+    "start": 117.985,
+    "end": 153.664
+   },
+   {
+    "storyId": null,
+    "title": "Close",
+    "start": 153.664,
+    "end": 161.73
+   }
+  ],
+  "poster": "/briefed/media/2026-12-13/Briefed-2026-12-13-poster.jpg"
+ }
+}
