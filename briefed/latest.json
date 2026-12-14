@@ -1,322 +1,336 @@
 {
  "schemaVersion": 1,
- "date": "2026-12-13",
- "generatedAt": "2026-12-13",
+ "date": "2026-12-14",
+ "generatedAt": "2026-12-14",
  "stories": [
   {
-   "id": "louisiana-house-runoffs",
-   "region": "us",
-   "location": "Louisiana",
-   "headline": "260 to 175: Republicans win Louisiana\u2019s last two House runoffs",
+   "id": "trump-tower-hanoi",
+   "region": "world",
+   "location": "Hanoi",
+   "headline": "$920 million: Vietnam approved a Trump Tower after an eight-day review, ahead of a trade deal",
    "status": "sourced",
    "outlets": [
     {
-     "name": "Roll Call",
-     "url": "https://rollcall.com/2026/12/12/louisiana-republicans-runoff-elections-miguez-firment"
+     "name": "yahoo.com",
+     "url": "https://www.yahoo.com/news/world/articles/documents-show-vietnamese-authorities-approved-040549020.html"
     },
     {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/louisiana-house-runoffs-republicans-win-midterm-seats/"
-    },
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/us-news/2026/dec/13/louisiana-house-midterm-runoff-elections"
-    },
-    {
-     "name": "lailluminator.com",
-     "url": "https://lailluminator.com/2026/12/12/firment-miguez/"
-    },
-    {
-     "name": "CNN",
-     "url": "https://www.cnn.com/2026/12/12/politics/louisiana-house-runoffs"
+     "name": "forbes.com",
+     "url": "https://www.forbes.com/sites/siladityaray/2026/12/14/vietnam-confirms-approval-of-920-million-trump-tower-ahead-of-us-trade-deal-signing/"
     }
    ],
    "officialSources": [],
-   "summary": "Republicans won both of Louisiana's U.S. House runoffs on Saturday, the last unresolved races of the 2026 midterms. In the 5th District, state Rep. Gabe Firment led Democratic state Rep. Pat Moore 58% to 42%, and in the redrawn 6th District, state Sen. Blake Miguez led Democrat Chauna Banks, a former Baton Rouge Metropolitan Council member, 56% to 44%, with more than 95% of votes in, according to The Associated Press, as reported by Roll Call. The results leave Democrats with 260 seats and Republicans with 175 in the new Congress, the biggest House majority for either party since the 1990 elections, Roll Call reported. Miguez's win flips the seat held by Democratic Rep. Cleo Fields, whose majority-Black district was redrawn after the Supreme Court ruled in April that Louisiana's map was an unconstitutional racial gerrymander; Roll Call called it House Republicans' fourth pickup of the cycle. Firment succeeds Republican Julia Letlow, who was elected to the Senate last month. President Trump endorsed both Republicans and congratulated them on Truth Social: \"So proud of them \u2014 They will be fantastic new Members of Congress!\" (CBS News). Trump would have carried both districts by more than 30 points in 2024 (Roll Call, CNN).",
+   "summary": "Vietnam approved a $920 million Trump Tower in Hanoi after an unusually fast review, according to government documents reviewed by The Associated Press. Seven ministries, the Communist Party's central office and 10 Hanoi city agencies weighed in on the project between December 3 and 10, and city authorities approved it on Friday, December 11, two days after Vietnam said trade talks with the United States had been completed. The approval was handed over at a ceremony in Miami on Sunday, ahead of an expected U.S.-Vietnam trade deal that the AP said is expected to be announced during Vietnamese President To Lam's U.S. visit. Plans call for an 86-story tower; the developer, Trump International Vietnam, is almost entirely owned by a subsidiary of Kinh Bac City Development, the AP reported. The Trump Organization says it signed the licensing deal in 2024, before President Trump's second term began.",
    "briefing": {
     "quickFacts": [
-     "5th District: Firment 58%, Moore 42% (AP, unofficial)",
-     "6th District: Miguez 56%, Banks 44% (AP, unofficial)",
-     "New House: 260 Democrats, 175 Republicans",
-     "Democrats flipped 49 House seats in the midterms; Republicans flipped four (CBS News)"
+     "Project cost: $920 million (AP, Forbes)",
+     "Reviews: 7 ministries and 10 city agencies, Dec. 3\u201310 (AP, from documents)",
+     "Approved Friday, Dec. 11; handed over Sunday in Miami (AP)",
+     "Trump Organization says the license was signed in 2024 (Forbes)"
     ],
     "notYetConfirmed": [
-     "Results are unofficial until certified"
+     "Timing and terms of the expected trade deal"
     ],
     "whatHappensNext": [
-     "The new Congress is sworn in Jan. 3, 2027"
+     "A U.S.-Vietnam trade agreement is expected to be signed"
     ]
    }
   },
   {
-   "id": "social-security-cyber-cutoff",
-   "region": "us",
-   "location": "Nationwide",
-   "headline": "Social Security cuts off state unemployment systems as cyberattacks spread",
-   "status": "reported-only",
+   "id": "iran-veto-threat-kuwait-claim",
+   "region": "world",
+   "location": "USA / Kuwait",
+   "headline": "Trump threatens defense bill veto, says U.S. \u2018may go offensive\u2019 on Iran",
+   "status": "claimed",
    "outlets": [
     {
-     "name": "CNN",
-     "url": "https://www.cnn.com/2026/12/12/politics/cyberattacks-social-security-administration-cuts-off-states"
-    },
-    {
-     "name": "pbs.org",
-     "url": "https://www.pbs.org/newshour/nation/maryland-is-1st-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies"
-    },
-    {
-     "name": "statescoop.com",
-     "url": "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/"
-    }
-   ],
-   "officialSources": [
-    "https://labor.maryland.gov/unemployment-insurance/beacon-cybersecurity-faqs.shtml",
-    "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
-    "https://www.oig.dhs.gov/sites/default/files/assets/2026-12/OIG-27-05-Dec26.pdf"
-   ],
-   "summary": "The Social Security Administration has temporarily suspended its computer connections with state unemployment insurance systems to keep a wave of cyberattacks on state systems from reaching its data, The Associated Press reported Saturday. \"To safeguard Americans' data and agency systems, SSA took preventative action, temporarily suspending connections with state unemployment insurance systems to ensure that no cyber incident can penetrate beyond its origination,\" an agency spokesperson told the AP, adding that it is looking for ways to restore access for state systems that were not hit or are \"confirmed secure.\" Michele Evermore of the National Employment Law Project told the AP the move is most likely to slow verification of new claims and less likely to affect continuing payments. Unemployment systems remained offline in at least four states (Kansas, Maryland, Missouri and Texas) as of Saturday afternoon, while New Jersey and Wisconsin have returned to service (AP). Maryland Gov. Wes Moore declared a state of emergency Friday, the first governor to do so, and mobilized Maryland National Guard cybersecurity specialists (AP via PBS). Also Friday, President Trump signed a national security memorandum ordering a cybersecurity review of federal civilian agencies and directing that states receiving certain federal grants follow basic security protocols (White House, AP). The Labor Department is leading a federal criminal investigation (AP). Separately, a Dec. 9 report from the Homeland Security inspector general (OIG-27-05) found that the Cybersecurity and Infrastructure Security Agency did not fully test cybersecurity tools before deploying them across federal agencies.",
-   "briefing": {
-    "quickFacts": [
-     "State systems have been hit since Dec. 4 (AP)",
-     "Still offline Saturday afternoon: Kansas, Maryland, Missouri, Texas",
-     "About 192,000 new unemployment claims a week lately and nearly 1.7 million continuing claims (AP)"
-    ],
-    "notYetConfirmed": [
-     "The Social Security cutoff is reported by the AP; how long it lasts and how each state's benefits are affected",
-     "Who is behind the attacks"
-    ],
-    "whatHappensNext": [
-     "Social Security says it is working to restore access for state systems that were not hit or are confirmed secure"
-    ]
-   }
-  },
-  {
-   "id": "mixed-status-housing-rule-blocked",
-   "region": "us",
-   "location": "Boston",
-   "headline": "Nearly 80,000 people: judge blocks Trump rule ending mixed-status housing aid",
-   "status": "sourced",
-   "outlets": [
-    {
-     "name": "inquirer.com",
-     "url": "https://www.inquirer.com/wires/ap/federal-judge-halts-hud-rule-that-would-have-stripped-assistance-mixed-status-families-20261211.html"
+     "name": "independent.co.uk",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-veto-defense-bill-democrats-iran-war-b3101992.html"
     },
     {
      "name": "Reuters",
-     "url": "https://www.reuters.com/world/us-judge-blocks-trump-rule-ending-housing-aid-mixed-immigration-status-families-2026-12-12/"
+     "url": "https://www.reuters.com/world/us/trump-says-he-may-veto-defense-spending-bill-if-it-restricts-military-action-2026-12-14/"
     },
     {
-     "name": "news.bloomberglaw.com",
-     "url": "https://news.bloomberglaw.com/us-law-week/judge-halts-hud-rule-cutting-aid-to-mixed-status-families"
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/middle-east/irans-irgc-says-it-targeted-us-drone-communication-centre-kuwait-2026-12-14/"
     },
     {
-     "name": "nchm.org",
-     "url": "https://www.nchm.org/court-postpones-huds-mixed-status-families-rule-nationwide/"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again"
+    }
+   ],
+   "officialSources": [
+    "https://democrats-armedservices.house.gov/news/press-releases/crow-smith-ryan-meeks-and-himes-introduce-amendment-to-end-trumps-disastrous-war-in-iran"
+   ],
+   "summary": "President Trump said he would likely veto the annual defense bill if Democrats succeed in barring funding for offensive military operations against Iran. \"I think you'd have to, because we may go offensive and just finish it all up,\" he said, as quoted by The Independent. Senate Democrats Tammy Duckworth, Tim Kaine and Jeff Merkley have proposed barring funds for offensive operations, and in the House, Rep. Jason Crow and other Democrats proposed requiring a declaration of war or a specific authorization. Separately, early Monday, Iran's Islamic Revolutionary Guard Corps claimed, via the state news agency IRNA, that it struck a U.S. drone communications center at Kuwait's Ali Al Salem air base, calling it retaliation for an attempted U.S.-Israeli strike on a telecom tower on Iran's Hengam Island (Reuters, Al Jazeera). Kuwait's army said its air defenses responded to \"hostile\" drones, and Kuwait's foreign ministry condemned the attack. The U.S. has not commented on the claim.",
+   "briefing": {
+    "quickFacts": [
+     "Trump: likely veto if offensive Iran funding is barred (The Independent, Reuters)",
+     "Revolutionary Guards claim strike at Ali Al Salem air base, Kuwait (Reuters, via IRNA)",
+     "Kuwait: air defenses responded to hostile drones (Reuters)"
+    ],
+    "notYetConfirmed": [
+     "Iran's claim of what was hit; no damage or casualty reports confirmed",
+     "Whether the U.S. carried out the strike Iran says it was retaliating for"
+    ],
+    "whatHappensNext": [
+     "Congress continues work on the defense bill and the Iran amendments"
+    ]
+   }
+  },
+  {
+   "id": "state-health-marketplace-outage",
+   "region": "us",
+   "location": "9 states",
+   "headline": "Cyber outage knocked 9 states\u2019 health insurance sites offline at sign-up time",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "newsweek.com",
+     "url": "https://www.newsweek.com/map-shows-states-where-health-insurance-unemployment-systems-still-down-12820573"
+    },
+    {
+     "name": "acasignups.net",
+     "url": "https://acasignups.net/26/12/12/apparent-cyberattack-takes-9-aca-exchanges-offline-update-x2-6-sites-appear-be-back-online"
+    },
+    {
+     "name": "agency.pennie.com",
+     "url": "https://agency.pennie.com/pennie-system-has-been-restored-following-a-cyber-security-incident-deadline-to-enroll-for-1-1-coverage-has-been-extended-to-12-22/"
+    },
+    {
+     "name": "nevadahealthlink.com",
+     "url": "https://nevadahealthlink.com/"
+    }
+   ],
+   "officialSources": [
+    "https://getcovered.illinois.gov/message-to-our-customers.html",
+    "https://getcovered.illinois.gov/latest-news/release-1211202611.html"
+   ],
+   "summary": "A cyber incident at the software vendor Vimo took the health insurance marketplaces of nine states offline around 9 p.m. Thursday, December 10, during the busiest stretch of open enrollment: Georgia, Illinois, Minnesota, Nevada, New Jersey, New Mexico, Oregon, Pennsylvania and Virginia. Federal officials described \"unusual activity\"; HealthCare.gov, the federal marketplace, was not affected. As of Monday morning, eight of the nine are back online, including Illinois (down December 10 to 13, per Get Covered Illinois) and Pennsylvania's Pennie (restored Sunday evening). Nevada Health Link's site still said its \"enrollment platform is currently not operational\" when checked at about 6:40 a.m. ET Monday. Illinois extended its deadline for January 1 coverage to December 31 and Pennsylvania to December 22; Nevada's deadline for January 1 coverage is December 31.",
+   "briefing": {
+    "quickFacts": [
+     "9 state marketplaces went down Thursday night (Newsweek, ACA Signups)",
+     "8 back by Monday morning; Nevada still down at about 6:40 a.m. ET (Nevada Health Link)",
+     "Deadlines for Jan. 1 coverage: Illinois Dec. 31, Pennsylvania Dec. 22, Nevada Dec. 31"
+    ],
+    "notYetConfirmed": [
+     "Cause and scope of the incident; whether any personal data was taken",
+     "When Nevada's platform will return"
+    ],
+    "whatHappensNext": [
+     "Check your state marketplace for its current deadline"
+    ]
+   }
+  },
+  {
+   "id": "cisa-cyber-tools-testing",
+   "region": "us",
+   "location": "Washington",
+   "headline": "Watchdog: cyber agency skipped required testing on $3.9 billion program\u2019s tools",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "fedscoop.com",
+     "url": "https://fedscoop.com/cisa-cyber-testing-fail-inspector-general-report/"
+    }
+   ],
+   "officialSources": [
+    "https://www.oig.dhs.gov/reports/2027/cisa-did-not-fully-test-cybersecurity-tools-deploying-them-across-federal-agencies-risking-effectiveness/oig-27-05-dec26"
+   ],
+   "summary": "The Homeland Security Department's inspector general found that the Cybersecurity and Infrastructure Security Agency deployed tools from its Continuous Diagnostics and Mitigation program to 96 federal agencies without the required testing in three of its four capability areas (report OIG-27-05, December 9, 2026). The program has spent nearly $3.9 billion from fiscal 2012 through 2025. The agency's agreement with an independent test agent lapsed in July 2025, amid contract delays tied to then-Secretary Kristi Noem's requirement that she review contracts over $100,000. The report does not say any system was compromised; it warns the gaps risk the tools' effectiveness. The agency concurred with the recommendations and plans to complete testing by January 29, 2027.",
+   "briefing": {
+    "quickFacts": [
+     "Nearly $3.9 billion spent, fiscal 2012\u20132025 (inspector general)",
+     "96 agencies; 3 of 4 capability areas deployed without required testing",
+     "Independent test agreement lapsed July 2025"
+    ],
+    "notYetConfirmed": [
+     "Nothing in the report shows any system was compromised"
+    ],
+    "whatHappensNext": [
+     "Testing to be completed by Jan. 29, 2027, the agency says"
+    ]
+   }
+  },
+  {
+   "id": "snap-categorical-eligibility-rule",
+   "region": "us",
+   "location": "Nationwide",
+   "headline": "6.3 million people: food aid rule would end benefits, Agriculture Department estimates",
+   "status": "sourced",
+   "outlets": [],
+   "officialSources": [
+    "https://www.govinfo.gov/content/pkg/FR-2026-11-10/html/2026-22936.htm",
+    "https://www.regulations.gov/document/FNA-2026-0661-0001",
+    "https://www.ncdhhs.gov/news/press-releases/2026/12/10/governor-stein-leads-24-governors-calling-usda-withdraw-harmful-snap-rule-would-leave-families",
+    "https://www.congress.gov/crs-product/R49525"
+   ],
+   "summary": "The Agriculture Department has proposed ending broad-based categorical eligibility, an option most states use to extend SNAP food aid to more low-income households. The department's own regulatory impact analysis, published in the Federal Register on November 10, estimates that 3.2 million households containing 6.3 million people would lose benefits in fiscal 2029, and that federal benefits would fall by about $44.6 billion over fiscal 2027\u20132031 (with about $6.2 billion less in state transfers). Forty-six of 53 state agencies use the option, the analysis says. On December 10, North Carolina Gov. Josh Stein led 24 governors in urging the department to withdraw the rule. Public comments closed December 10; the rule is not final.",
+   "briefing": {
+    "quickFacts": [
+     "6.3 million people, 3.2 million households, fiscal 2029 (Federal Register analysis)",
+     "About $44.6 billion less in federal benefits over 5 years (same)",
+     "24 governors urged withdrawal (N.C. governor's office)"
+    ],
+    "notYetConfirmed": [
+     "Final rule text and timing"
+    ],
+    "whatHappensNext": [
+     "The department reviews comments before any final rule"
+    ]
+   }
+  },
+  {
+   "id": "gansu-earthquake",
+   "region": "world",
+   "location": "Gansu",
+   "headline": "At least 62 dead as 5.8 earthquake hits northwest China",
+   "status": "reported-only",
+   "outlets": [
+    {
+     "name": "english.news.cn",
+     "url": "https://english.news.cn/20261214/33524bd88dd44a5f938473a300b5b401/c.html"
+    },
+    {
+     "name": "CNN",
+     "url": "https://www.cnn.com/2026/12/14/china/china-earthquake-scores-killed-intl-hnk"
+    },
+    {
+     "name": "newsnationnow.com",
+     "url": "https://www.newsnationnow.com/world/ap-strong-earthquake-hits-chinas-gansu-province-killing-at-least-14/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable"
     }
    ],
    "officialSources": [],
-   "summary": "A federal judge in Boston on Friday postponed, nationwide, a Department of Housing and Urban Development rule that would end housing assistance for families with mixed immigration status, days before it was to take effect Monday, Dec. 14. U.S. District Judge Brian Murphy wrote that the rule \"threatens imminent, irreparable harm,\" and that the plaintiffs \"have persuasively argued, and HUD appears to concede, that the rule will result in homelessness, displacement, and family separation\" (AP). HUD estimated the rule would affect nearly 80,000 people in mixed-status households (Reuters); plaintiffs say HUD data shows as many as 80,000 people, including 35,000 children, could be affected (AP). For more than three decades, federal law has allowed prorated aid for such families (AP). HUD Secretary Scott Turner said: \"The plaintiffs' lawsuits weaponize federal housing law for the benefit of illegal immigrants. America is not a piggybank for ineligible foreign nationals.\" The order is not a final ruling; the Massachusetts case is one of four challenging the rule (AP, National Center for Housing Management).",
+   "summary": "A magnitude 5.8 earthquake, as measured by China, struck northwest China at 5:13 a.m. local time Monday at a depth of 10 kilometers, killing at least 62 people, 60 in Gansu province and two in Xiji county in neighboring Ningxia, the state news agency Xinhua reported Monday evening local time. More than 120 people were injured, and rescuers searched in below-freezing weather with snow for dozens of people believed trapped, state broadcaster CCTV said, as reported by AP. The U.S. Geological Survey measured the quake at 5.4.",
    "briefing": {
     "quickFacts": [
-     "Rule published Nov. 12, 2026; was to take effect Dec. 14 (National Center for Housing Management)",
-     "Covers public housing, Section 8 vouchers and project-based rental aid",
-     "HUD said the rule would shift up to $218 million in benefits to Americans on waiting lists (AP)"
+     "At least 62 dead: 60 in Gansu, 2 in Ningxia (Xinhua)",
+     "More than 120 injured (CNN, Xinhua)",
+     "Magnitude 5.8 (China); 5.4 (U.S. Geological Survey)"
     ],
     "notYetConfirmed": [
-     "Whether HUD will appeal; the sources read did not confirm an appeal"
+     "The toll may change as rescues continue"
     ],
     "whatHappensNext": [
-     "The lawsuit continues; HUD lawyers said the earliest evictions under the rule would have been March 14, 2027 (AP)"
-    ]
-   }
-  },
-  {
-   "id": "cfpb-mortgage-servicing-rule",
-   "region": "us",
-   "location": "Nationwide",
-   "headline": "$2.3 billion a year: new rule speeds mortgage help for struggling homeowners",
-   "status": "sourced",
-   "outlets": [
-    {
-     "name": "bankingjournal.aba.com",
-     "url": "https://bankingjournal.aba.com/2026/12/cfpb-finalizes-mortgage-servicing-rule/"
-    },
-    {
-     "name": "finsights.cooley.com",
-     "url": "https://finsights.cooley.com/cfpb-finalizes-amendments-to-loss-mitigation-provisions-in-regulation-x/"
-    },
-    {
-     "name": "consumerfinancemonitor.com",
-     "url": "https://www.consumerfinancemonitor.com/2026/12/11/cfpb-finalizes-residential-mortgage-servicing-rule-to-streamline-loss-mitigation-process/"
-    }
-   ],
-   "officialSources": [
-    "https://www.consumerfinance.gov/about-us/newsroom/cfpb-announces-finalization-of-rule-to-streamline-mortgage-servicing-for-borrowers-experiencing-payment-difficulties/",
-    "https://public-inspection.federalregister.gov/2026-25387.pdf"
-   ],
-   "summary": "The Consumer Financial Protection Bureau has finalized a rule that lets mortgage servicers evaluate incomplete applications for help and offer assistance to borrowers who are behind without first collecting a complete application, while extending foreclosure protections to borrowers who get help that way (CFPB, ABA Banking Journal). The rule also pauses routine early-intervention calls and notices while borrowers keep up with a forbearance plan, but requires contact before the forbearance ends; clarifies record-keeping; and removes COVID-era language (Cooley, Ballard Spahr). The bureau estimates savings of $2.3 billion a year: $216 million for borrowers and $2.03 billion for servicers from avoided foreclosure costs, plus $25 million for servicers from shorter servicing of non-performing loans (CFPB). \"By making these needed changes to Regulation X, we are helping everyday Americans avoid foreclosure,\" said CFPB Acting Director Mark Paoletta. The rule is narrower than the bureau's July 2024 proposal: it dropped proposed changes on foreclosure protections, fee limits, language access, notices and appeals that the American Bankers Association had opposed (ABA Banking Journal). It is scheduled for Federal Register publication Monday, Dec. 14, and takes effect Feb. 27, 2027, with mandatory compliance by Dec. 13, 2027 (Federal Register public inspection copy, Cooley).",
-   "briefing": {
-    "quickFacts": [
-     "Estimated savings: $2.3 billion a year ($216 million borrowers, $2.03 billion + $25 million servicers)",
-     "Published Dec. 14, 2026; effective Feb. 27, 2027; mandatory compliance Dec. 13, 2027",
-     "Grew out of a 2024 proposal; several parts were not finalized"
-    ],
-    "notYetConfirmed": [
-     "How many borrowers will see faster help; the bureau gave savings estimates, not a borrower count"
-    ],
-    "whatHappensNext": [
-     "Servicers may begin following the new rules once they take effect Feb. 27, 2027"
-    ]
-   }
-  },
-  {
-   "id": "ny-home-care-surge",
-   "region": "us",
-   "location": "New York",
-   "headline": "New York home care jobs up 41% since 2020, double the 2016 level",
-   "status": "sourced",
-   "outlets": [
-    {
-     "name": "vitalcitynyc.org",
-     "url": "https://www.vitalcitynyc.org/home-care-job-growth-problems-nyc/"
-    },
-    {
-     "name": "empirecenter.org",
-     "url": "https://www.empirecenter.org/publications/testimony-of-bill-hammond-on-medicaids-consumer-directed-personal-assistance-program/"
-    },
-    {
-     "name": "spectrumlocalnews.com",
-     "url": "https://spectrumlocalnews.com/nys/central-ny/politics/2024/11/23/report--lack-of-state-oversight-spurs-medicaid-fraud"
-    },
-    {
-     "name": "gothamist.com",
-     "url": "https://gothamist.com/news/heres-what-to-know-about-the-ny-home-healthcare-program-being-targeted-by-feds"
-    },
-    {
-     "name": "New York Post",
-     "url": "https://nypost.com/2026/12/11/us-news/ny-medicaid-spending-explodes-to-135b-and-experts-warn-some-is-undeniable-fraud/"
-    }
-   ],
-   "officialSources": [
-    "https://www.bls.gov/oes/2025/may/oes_ny.htm",
-    "https://www.bls.gov/oes/special-requests/oesm25st.zip",
-    "https://www.bls.gov/oes/special-requests/oesm24st.zip",
-    "https://www.health.ny.gov/press/releases/2025/2025-08-20_cdpap_transition.htm"
-   ],
-   "summary": "New York had 663,140 home health and personal care aides in May 2025, up 41.3% from 469,370 in May 2020 and 100.6% above 330,660 in May 2016, according to U.S. Bureau of Labor Statistics occupational employment data for the state; it is the largest single occupation in New York, ahead of retail salespersons (238,540). The bureau reported home health aides and personal care aides separately through 2018, so the 2016 to 2018 figures here add the two categories; 2019 is the first year of the combined category. Medicaid pays for most home care in New York, including the Consumer Directed Personal Assistance Program, which lets people with disabilities and chronic conditions hire and manage their own aides, including relatives, rather than use an agency; supporters of such programs say they keep people in their homes and out of costlier nursing homes. Critics, including the Empire Center for Public Policy's Bill Hammond, say New York's home care employment and spending are far out of proportion to the size of its elderly and disabled population; the program's budget rose from under $1 billion in 2016 to more than $11 billion in 2024 (Empire Center testimony, citing state data). A November 2024 state comptroller audit found the Health Department failed to verify 44% of Medicaid home care claims over two years, about $14.5 billion; the department said missing verification does not by itself mean a claim was improper (Spectrum News). The state moved the consumer-directed program to a single payroll contractor in 2025; the Health Department says that cut administrative fees and that the workforce \"remains strong,\" while a federal lawsuit filed in June 2026 challenges the contractor selection, and the state and company deny wrongdoing (Gothamist). The surge is concentrated downstate: a University at Albany workforce center report finds home health care industry jobs in New York City rose 52.3% from 2020 to 2024 while upstate jobs fell 2.5%. Vital City reports about 546,000 home care jobs in New York City, about one in nine workers.",
-   "briefing": {
-    "quickFacts": [
-     "Statewide aides (BLS, May each year): 2016 330,660; 2017 360,220; 2018 390,880; 2019 444,880; 2020 469,370; 2021 478,620; 2022 504,160; 2023 566,160; 2024 623,000; 2025 663,140",
-     "Since 2020: +41.3%. Since 2016: +100.6% (2016 to 2018 combine two categories)",
-     "Industry jobs 2020 to 2024: New York City +52.3%, upstate -2.5%, statewide home health care +41.4% (University at Albany workforce center, state labor data)",
-     "Program spending: under $1 billion in 2016, more than $11 billion in 2024 (Empire Center; state Health Department)"
-    ],
-    "notYetConfirmed": [
-     "Whether the growth reflects unmet need, overuse or fraud; the federal lawsuit and critics' claims are contested by the state",
-     "The statewide aide count and the New York City industry count measure different things and should not be compared directly"
-    ],
-    "whatHappensNext": [
-     "The federal lawsuit over the consumer-directed program contractor continues"
+     "Search and rescue continues"
     ]
    }
   }
  ],
  "audio": {
-  "url": "https://github.com/ljis-dot/ljiindustries-site/releases/download/briefed-2026-12-13/Briefed-2026-12-13-full-twohost.mp3",
-  "durationSeconds": 161.776,
+  "url": "https://github.com/ljis-dot/ljiindustries-site/releases/download/briefed-2026-12-14/Briefed-2026-12-14-full-twohost.mp3",
+  "durationSeconds": 161.907,
   "aiVoices": true,
   "chapters": [
    {
     "storyId": null,
     "title": null,
     "start": 0.0,
-    "end": 4.294
+    "end": 4.27
    },
    {
-    "storyId": "louisiana-house-runoffs",
-    "title": "260 to 175: Republicans win Louisiana\u2019s last two House runoffs",
-    "start": 4.294,
-    "end": 34.353
+    "storyId": "trump-tower-hanoi",
+    "title": "$920 million: Vietnam approved a Trump Tower after an eight-day review, ahead of a trade deal",
+    "start": 4.27,
+    "end": 31.769
    },
    {
-    "storyId": "social-security-cyber-cutoff",
-    "title": "Social Security cuts off state unemployment systems as cyberattacks spread",
-    "start": 34.353,
-    "end": 62.98
+    "storyId": "iran-veto-threat-kuwait-claim",
+    "title": "Trump threatens defense bill veto, says U.S. \u2018may go offensive\u2019 on Iran",
+    "start": 31.769,
+    "end": 56.869
    },
    {
-    "storyId": "mixed-status-housing-rule-blocked",
-    "title": "Nearly 80,000 people: judge blocks Trump rule ending mixed-status housing aid",
-    "start": 62.98,
-    "end": 90.639
+    "storyId": "state-health-marketplace-outage",
+    "title": "Cyber outage knocked 9 states\u2019 health insurance sites offline at sign-up time",
+    "start": 56.869,
+    "end": 81.655
    },
    {
-    "storyId": "cfpb-mortgage-servicing-rule",
-    "title": "$2.3 billion a year: new rule speeds mortgage help for struggling homeowners",
-    "start": 90.639,
-    "end": 117.985
+    "storyId": "cisa-cyber-tools-testing",
+    "title": "Watchdog: cyber agency skipped required testing on $3.9 billion program\u2019s tools",
+    "start": 81.655,
+    "end": 108.374
    },
    {
-    "storyId": "ny-home-care-surge",
-    "title": "New York home care jobs up 41% since 2020, double the 2016 level",
-    "start": 117.985,
-    "end": 153.664
+    "storyId": "snap-categorical-eligibility-rule",
+    "title": "6.3 million people: food aid rule would end benefits, Agriculture Department estimates",
+    "start": 108.374,
+    "end": 133.473
+   },
+   {
+    "storyId": "gansu-earthquake",
+    "title": "At least 62 dead as 5.8 earthquake hits northwest China",
+    "start": 133.473,
+    "end": 153.806
    },
    {
     "storyId": null,
     "title": "Close",
-    "start": 153.664,
-    "end": 161.73
+    "start": 153.806,
+    "end": 161.872
    }
   ]
  },
  "video": {
-  "url": "/briefed/media/2026-12-13/Briefed-2026-12-13-web.mp4",
-  "durationSeconds": 161.73,
+  "url": "/briefed/media/2026-12-14/Briefed-2026-12-14-web.mp4",
+  "durationSeconds": 161.872,
   "aiVoices": true,
   "chapters": [
    {
     "storyId": null,
     "title": "Intro",
     "start": 0.0,
-    "end": 4.294
+    "end": 4.27
    },
    {
-    "storyId": "louisiana-house-runoffs",
-    "title": "260 to 175: Republicans win Louisiana\u2019s last two House runoffs",
-    "start": 4.294,
-    "end": 34.353
+    "storyId": "trump-tower-hanoi",
+    "title": "$920 million: Vietnam approved a Trump Tower after an eight-day review, ahead of a trade deal",
+    "start": 4.27,
+    "end": 31.769
    },
    {
-    "storyId": "social-security-cyber-cutoff",
-    "title": "Social Security cuts off state unemployment systems as cyberattacks spread",
-    "start": 34.353,
-    "end": 62.98
+    "storyId": "iran-veto-threat-kuwait-claim",
+    "title": "Trump threatens defense bill veto, says U.S. \u2018may go offensive\u2019 on Iran",
+    "start": 31.769,
+    "end": 56.869
    },
    {
-    "storyId": "mixed-status-housing-rule-blocked",
-    "title": "Nearly 80,000 people: judge blocks Trump rule ending mixed-status housing aid",
-    "start": 62.98,
-    "end": 90.639
+    "storyId": "state-health-marketplace-outage",
+    "title": "Cyber outage knocked 9 states\u2019 health insurance sites offline at sign-up time",
+    "start": 56.869,
+    "end": 81.655
    },
    {
-    "storyId": "cfpb-mortgage-servicing-rule",
-    "title": "$2.3 billion a year: new rule speeds mortgage help for struggling homeowners",
-    "start": 90.639,
-    "end": 117.985
+    "storyId": "cisa-cyber-tools-testing",
+    "title": "Watchdog: cyber agency skipped required testing on $3.9 billion program\u2019s tools",
+    "start": 81.655,
+    "end": 108.374
    },
    {
-    "storyId": "ny-home-care-surge",
-    "title": "New York home care jobs up 41% since 2020, double the 2016 level",
-    "start": 117.985,
-    "end": 153.664
+    "storyId": "snap-categorical-eligibility-rule",
+    "title": "6.3 million people: food aid rule would end benefits, Agriculture Department estimates",
+    "start": 108.374,
+    "end": 133.473
+   },
+   {
+    "storyId": "gansu-earthquake",
+    "title": "At least 62 dead as 5.8 earthquake hits northwest China",
+    "start": 133.473,
+    "end": 153.806
    },
    {
     "storyId": null,
     "title": "Close",
-    "start": 153.664,
-    "end": 161.73
+    "start": 153.806,
+    "end": 161.872
    }
   ],
-  "poster": "/briefed/media/2026-12-13/Briefed-2026-12-13-poster.jpg"
+  "poster": "/briefed/media/2026-12-14/Briefed-2026-12-14-poster.jpg"
  }
 }
