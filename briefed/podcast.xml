@@ -6,7 +6,7 @@
     <language>en-us</language>
     <copyright>Briefed News</copyright>
     <description>The day's top US news in about two minutes, facts only, every story checked against at least two outlets. Full edition and sources at ljiindustries.com/briefed.</description>
-    <lastBuildDate>Mon, 14 Dec 2026 07:00:00 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 07:00:00 -0500</lastBuildDate>
     <atom:link href="https://ljiindustries.com/briefed/podcast.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://ljiindustries.com/briefed/podcast-cover.jpg</url>
@@ -25,6 +25,18 @@
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Briefed · Tue, Dec 15: Supreme Court leaves Ten Commandments classroom laws in place in Texas and Louisiana</title>
+      <description>The Supreme Court left Texas and Louisiana Ten Commandments classroom laws in place, turning away challenges after a 9–8 appeals court vote. Also: a White House panel weighs firing Federal Reserve Governor Lisa Cook; the House votes 358–6 to block a Medicare doctor pay cut; the U.S. and India sign a 17% tariff trade deal; and a Qatari tanker is hit in Hormuz. Full edition and sources: ljiindustries.com/briefed/2026-12-15/</description>
+      <link>https://ljiindustries.com/briefed/2026-12-15/</link>
+      <guid isPermaLink="false">briefed-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 07:00:00 -0500</pubDate>
+      <enclosure url="https://ljiindustries.com/briefed/2026-12-15/Briefed-2026-12-15.mp3" length="3030770" type="audio/mpeg"/>
+      <itunes:title>Briefed · Tue, Dec 15: Supreme Court leaves Ten Commandments classroom laws in place in Texas and Louisiana</itunes:title>
+      <itunes:author>Briefed News</itunes:author>
+      <itunes:duration>2:32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Briefed · Mon, Dec 14, 2026: Trump Tower Hanoi, Iran Veto Threat, State Health Site Outage &amp; More</title>
       <description>Monday, December 14, 2026. Today’s stories: (1) Vietnam approved a $920 million Trump Tower in Hanoi after an eight-day review, ahead of an expected U.S. trade deal. (2) President Trump says he would likely veto the defense bill if Democrats bar funding for offensive operations against Iran; Iran’s Revolutionary Guards claim a strike at a Kuwait air base, and the U.S. has not commented. (3) A cyber incident knocked nine states’ health insurance marketplaces offline at sign-up time; eight are back, Nevada’s was still down Monday morning. (4) Homeland Security’s inspector general says the federal cyber agency deployed tools from a $3.9 billion program without required testing; the report does not say any system was compromised. (5) A proposed Agriculture Department rule would end food aid benefits for an estimated 6.3 million people by 2029; it is not final. (6) At least 62 people died in a magnitude 5.8 earthquake in northwest China, state media report. Full edition and sources: ljiindustries.com/briefed/2026-12-14/</description>

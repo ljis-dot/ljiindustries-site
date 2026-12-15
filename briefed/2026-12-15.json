@@ -1,0 +1,307 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-12-15",
+ "generatedAt": "2026-12-15",
+ "stories": [
+  {
+   "id": "ten-commandments-classrooms",
+   "region": "us",
+   "location": "Texas / Louisiana",
+   "headline": "Supreme Court leaves Ten Commandments classroom laws in place in Texas and Louisiana",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "SCOTUSblog",
+     "url": "https://www.scotusblog.com/2026/12/court-declines-to-hear-cases-on-ten-commandments-in-public-schools/"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.com/news/articles/cq702ddk8w4xo"
+    }
+   ],
+   "officialSources": [
+    "https://www.supremecourt.gov/orders/ordersofthecourt/26"
+   ],
+   "summary": "On Monday, December 14, the Supreme Court declined to review rulings from the 5th U.S. Circuit Court of Appeals on laws requiring the Ten Commandments to be displayed in public school classrooms, with no explanation and no noted dissents. The full appeals court had upheld Texas's 2025 law by a 9-8 vote, reasoning that the Supreme Court's 1980 decision in Stone v. Graham rested on the since-abandoned Lemon test (SCOTUSblog, NPR). Texas's law requires framed posters of the Ten Commandments, at least 16 by 20 inches, in every elementary and secondary classroom; districts must display donated posters but do not have to buy them. The justices also turned away Louisiana's case, where the challenge had been ruled premature, and a separate teacher's challenge. The ACLU's Cecilia Wang criticized the order. Because the court only declined to hear the cases, the order sets no national precedent, and challenges to similar laws in other states are pending. Texas's incoming attorney general, Nathan Johnson, a Democrat who takes office January 1, has said he won't defend the law (SCOTUSblog).",
+   "briefing": {
+    "quickFacts": [
+     "Full appeals court vote upholding the Texas law: 9-8 (SCOTUSblog, NPR)",
+     "Supreme Court declined review with no explanation and no noted dissents (Supreme Court order list)",
+     "Texas: donated posters, at least 16 by 20 inches, in every classroom (NPR, BBC)",
+     "Louisiana's case was also turned away; its challenge had been ruled premature (SCOTUSblog)"
+    ],
+    "notYetConfirmed": [
+     "How Texas will defend the law after Nathan Johnson takes office January 1",
+     "When challenges to similar laws in other states will be decided"
+    ],
+    "whatHappensNext": [
+     "Texas districts must display donated posters under the law",
+     "Challenges to similar laws in other states continue in lower courts"
+    ]
+   }
+  },
+  {
+   "id": "lisa-cook-white-house-hearing",
+   "region": "us",
+   "location": "Washington",
+   "headline": "White House panel weighs whether President Trump can fire Federal Reserve Governor Lisa Cook",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/Politics/white-house-holds-hearing-fed-governor-lisa-cook/story?id=138906359"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/14/nx-s1-6078137/white-house-holds-unusual-hearing-on-charges-against-federal-reserve-governor-lisa-cook"
+    }
+   ],
+   "officialSources": [],
+   "summary": "Three administration officials, National Economic Council Director Kevin Hassett, Labor Secretary Keith Sonderling and Equal Employment Opportunity Commission Chair Andrea Lucas, held a closed-door hearing in the White House's Roosevelt Room on Monday on allegations that Federal Reserve Governor Lisa Cook listed two homes as primary residences on mortgage paperwork before she joined the Fed (ABC News, NPR). They will send President Trump a written recommendation on whether there is \"cause\" to remove her. No deadline has been set, and no recommendation had been reported as of Tuesday morning. Cook did not take part. Her lawyer called the hearing an \"ambush\" (Axios), and Cook denies wrongdoing. The White House told her there is \"no active DOJ criminal investigation\" (ABC News). In June, the Supreme Court found that Trump's earlier attempt to remove her gave her no notice or chance to respond; the White House says this process \"went beyond what the Supreme Court required.\"",
+   "briefing": {
+    "quickFacts": [
+     "Panel: Hassett, Sonderling and Lucas (ABC News, NPR)",
+     "Allegations concern mortgage paperwork for two homes (NPR)",
+     "Cook did not take part and denies wrongdoing; her lawyer called it an \"ambush\" (Axios)"
+    ],
+    "notYetConfirmed": [
+     "What the panel will recommend, and when",
+     "Whether President Trump will try again to remove Cook"
+    ],
+    "whatHappensNext": [
+     "The panel sends President Trump a written recommendation on whether there is cause to remove Cook"
+    ]
+   }
+  },
+  {
+   "id": "house-medicare-doctor-pay-bill",
+   "region": "us",
+   "location": "Washington",
+   "headline": "House votes 358 to 6 to block a Medicare doctor pay cut and require faster prior authorization",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "fiercehealthcare.com",
+     "url": "https://www.fiercehealthcare.com/payers/lawmakers-are-now-turning-their-focus-health-reform-here-are-3-key-elements"
+    },
+    {
+     "name": "The Hill",
+     "url": "https://thehill.com/homenews/6280375-house-passes-bipartisan-healthcare-package/"
+    },
+    {
+     "name": "upi.com",
+     "url": "https://www.upi.com/Top_News/US/2026/12/14/House-passes-healthcare-bill/4411797306395/"
+    }
+   ],
+   "officialSources": [
+    "https://www.congress.gov/bill/119th-congress/house-bill/11321"
+   ],
+   "summary": "On Monday evening the House passed the bipartisan Health Care Extenders and Improvement Act (H.R. 11321) by a vote of 358-6. According to Fierce Healthcare and The Hill, the bill offsets the scheduled 2027 cut to Medicare physician payments through December 31, 2027; requires Medicare Advantage plans to accept electronic prior authorization requests and publish their approval, denial and appeal-reversal rates; bars pharmacy benefit managers in Medicaid from charging plans more than they pay pharmacies and keeping the difference; writes hospital, insurer and pharmacy benefit manager price-transparency rules into law; and lets Medicare pay pharmacists to test and treat flu, RSV and strep where states allow it. An identical Senate bill (S. 5911) is in the Finance Committee, and the Senate is scheduled to leave for the year on December 18, so its path there is unclear. The package affects about 67 million Medicare enrollees.",
+   "briefing": {
+    "quickFacts": [
+     "House vote: 358-6, Monday night (Congress.gov, The Hill)",
+     "Doctor pay cut offset through Dec. 31, 2027 (Fierce Healthcare)",
+     "Medicare Advantage plans must accept electronic prior authorization and publish approval and denial rates (Fierce Healthcare)",
+     "Medicaid: ban on pharmacy middlemen keeping the difference between what plans pay and what pharmacies get (The Hill)"
+    ],
+    "notYetConfirmed": [
+     "Whether the Senate will vote before it leaves December 18"
+    ],
+    "whatHappensNext": [
+     "The Senate's matching bill (S. 5911) sits in the Finance Committee"
+    ]
+   }
+  },
+  {
+   "id": "us-india-interim-trade-deal",
+   "region": "world",
+   "location": "USA / India",
+   "headline": "United States and India sign interim trade deal setting a 17% tariff on Indian goods",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "indianexpress.com",
+     "url": "https://indianexpress.com/article/world/us-india-trade-deal-signed-modi-trump-17-percent-tariff-who-benefits-framers-workers-11005844/"
+    },
+    {
+     "name": "business-standard.com",
+     "url": "https://www.business-standard.com/economy/news/india-us-announce-substantial-conclusion-interim-trade-deal-17-per-cent-tariff-126121500206_1.html"
+    },
+    {
+     "name": "Associated Press",
+     "url": "https://apnews.com/article/india-us-interim-trade-deal-tariffs-trump-modi-3a551a6e7372d857076c2a4fe44fa081"
+    }
+   ],
+   "officialSources": [
+    "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ambassador-greer-issues-statement-us-india-bilateral-trade-agreement"
+   ],
+   "summary": "U.S. Trade Representative Jamieson Greer and India's commerce minister, Piyush Goyal, signed an interim trade deal on Monday in Doral, Florida, with President Trump and Prime Minister Narendra Modi present. The U.S. trade office says India committed to eliminate or reduce tariffs on all U.S. industrial goods and many farm products, and to buy $500 billion of U.S. energy, aircraft, technology and coal over five years. India's government says eligible Indian goods will face a 17% U.S. tariff, compared with 20% for China and Vietnam, and that more than 1,850 product categories, about $16 billion of exports, are exempt (Indian Express, Business Standard). The deal is not in force yet: the final text and domestic approvals are expected to take about two to four months. The same day, Trump also signed a trade document with Vietnam, under which Vietnam ends nearly all tariffs on U.S. goods and buys $2.6 billion of farm goods and Boeing jets; no U.S. tariff rate for Vietnam was announced (AP).",
+   "briefing": {
+    "quickFacts": [
+     "U.S. tariff on eligible Indian goods: 17%, India's government says (Indian Express)",
+     "$500 billion of U.S. purchases over five years, the U.S. trade office says (USTR)",
+     "More than 1,850 product categories exempt, India says (Business Standard)",
+     "Approvals expected to take two to four months"
+    ],
+    "notYetConfirmed": [
+     "The final text of the agreement",
+     "How the $500 billion purchase commitment will be measured"
+    ],
+    "whatHappensNext": [
+     "Final text and domestic approvals in both countries, expected in two to four months"
+    ]
+   },
+   "whyItMattersToUS": "The deal sets the U.S. tariff on Indian imports and India\u2019s promised purchases of U.S. energy, aircraft, technology and coal."
+  },
+  {
+   "id": "hormuz-qatari-tanker-hit",
+   "region": "world",
+   "location": "Strait of Hormuz",
+   "headline": "Qatari gas tanker hit in the Strait of Hormuz as Iran claims more tankers struck mines",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "freemalaysiatoday.com",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/15/lng-tanker-hit-in-strait-of-hormuz-iran-says-2-tankers-struck-naval-mines"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz"
+    },
+    {
+     "name": "argusmedia.com",
+     "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2916719-iran-claims-four-tankers-hit-mines-near-hormuz"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html"
+    },
+    {
+     "name": "ukmto.org",
+     "url": "https://www.ukmto.org/recent-incidents"
+    }
+   ],
+   "officialSources": [],
+   "summary": "The owner, Nakilat, says its liquefied natural gas carrier Al Kharsaah was hit by an unidentified object in the Strait of Hormuz on Monday. The ship was damaged, no crew were hurt, and damage and pollution checks are ongoing. UK Maritime Trade Operations reported an engine-room fire 11 nautical miles west of Khasab, Oman, and a second tanker struck by a projectile with no major damage. Iran's Revolutionary Guards navy claims two more tankers hit mines and caught fire overnight, after claiming five on Sunday and eight on Monday; it gave no names or evidence. U.S. Central Command called Sunday's claim false and says the main shipping lanes are clear of mines (CNBC). Separately, Saudi Arabia says it intercepted a Houthi missile aimed at Riyadh early Tuesday (AP). Brent crude was around $84 to $85 a barrel, giving back early gains on forecasts of a supply surplus. Why it matters to the U.S.: U.S. forces escort commercial ships through the strait, and disruptions there affect energy prices.",
+   "briefing": {
+    "quickFacts": [
+     "Qatari gas carrier Al Kharsaah damaged; no crew hurt (Nakilat, via Reuters)",
+     "Engine-room fire 11 nautical miles west of Khasab, Oman (UK Maritime Trade Operations)",
+     "Brent crude around $84 to $85 a barrel (Reuters)"
+    ],
+    "notYetConfirmed": [
+     "Iran's claims that tankers struck mines; no ships named and no independent confirmation, and the U.S. called Sunday's claim false",
+     "What object hit the Qatari tanker"
+    ],
+    "whatHappensNext": [
+     "Damage and pollution checks on the Qatari tanker continue"
+    ]
+   },
+   "whyItMattersToUS": "U.S. forces escort commercial ships through the strait, and disruptions there affect energy prices.",
+   "statusNote": "+1."
+  }
+ ],
+ "audio": {
+  "url": "https://github.com/ljis-dot/ljiindustries-site/releases/download/briefed-2026-12-15/Briefed-2026-12-15-full-twohost.mp3",
+  "durationSeconds": 151.51,
+  "aiVoices": true,
+  "chapters": [
+   {
+    "storyId": null,
+    "title": null,
+    "start": 0.0,
+    "end": 4.269
+   },
+   {
+    "storyId": "ten-commandments-classrooms",
+    "title": "Supreme Court leaves Ten Commandments classroom laws in place in Texas and Louisiana",
+    "start": 4.269,
+    "end": 33.361
+   },
+   {
+    "storyId": "lisa-cook-white-house-hearing",
+    "title": "White House panel weighs whether President Trump can fire Federal Reserve Governor Lisa Cook",
+    "start": 33.361,
+    "end": 60.707
+   },
+   {
+    "storyId": "house-medicare-doctor-pay-bill",
+    "title": "House votes 358 to 6 to block a Medicare doctor pay cut and require faster prior authorization",
+    "start": 60.707,
+    "end": 88.053
+   },
+   {
+    "storyId": "us-india-interim-trade-deal",
+    "title": "United States and India sign interim trade deal setting a 17% tariff on Indian goods",
+    "start": 88.053,
+    "end": 116.679
+   },
+   {
+    "storyId": "hormuz-qatari-tanker-hit",
+    "title": "Qatari gas tanker hit in the Strait of Hormuz as Iran claims more tankers struck mines",
+    "start": 116.679,
+    "end": 143.399
+   },
+   {
+    "storyId": null,
+    "title": "Close",
+    "start": 143.399,
+    "end": 151.464
+   }
+  ]
+ },
+ "video": {
+  "url": "/briefed/media/2026-12-15/Briefed-2026-12-15-web.mp4",
+  "durationSeconds": 151.464,
+  "aiVoices": true,
+  "chapters": [
+   {
+    "storyId": null,
+    "title": "Intro",
+    "start": 0.0,
+    "end": 4.269
+   },
+   {
+    "storyId": "ten-commandments-classrooms",
+    "title": "Supreme Court leaves Ten Commandments classroom laws in place in Texas and Louisiana",
+    "start": 4.269,
+    "end": 33.361
+   },
+   {
+    "storyId": "lisa-cook-white-house-hearing",
+    "title": "White House panel weighs whether President Trump can fire Federal Reserve Governor Lisa Cook",
+    "start": 33.361,
+    "end": 60.707
+   },
+   {
+    "storyId": "house-medicare-doctor-pay-bill",
+    "title": "House votes 358 to 6 to block a Medicare doctor pay cut and require faster prior authorization",
+    "start": 60.707,
+    "end": 88.053
+   },
+   {
+    "storyId": "us-india-interim-trade-deal",
+    "title": "United States and India sign interim trade deal setting a 17% tariff on Indian goods",
+    "start": 88.053,
+    "end": 116.679
+   },
+   {
+    "storyId": "hormuz-qatari-tanker-hit",
+    "title": "Qatari gas tanker hit in the Strait of Hormuz as Iran claims more tankers struck mines",
+    "start": 116.679,
+    "end": 143.399
+   },
+   {
+    "storyId": null,
+    "title": "Close",
+    "start": 143.399,
+    "end": 151.464
+   }
+  ],
+  "poster": "/briefed/media/2026-12-15/Briefed-2026-12-15-poster.jpg"
+ }
+}
