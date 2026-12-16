@@ -6,7 +6,7 @@
     <language>en-us</language>
     <copyright>Briefed News</copyright>
     <description>The day's top US news in about two minutes, facts only, every story checked against at least two outlets. Full edition and sources at ljiindustries.com/briefed.</description>
-    <lastBuildDate>Tue, 15 Dec 2026 07:00:00 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 07:00:00 -0500</lastBuildDate>
     <atom:link href="https://ljiindustries.com/briefed/podcast.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://ljiindustries.com/briefed/podcast-cover.jpg</url>
@@ -25,6 +25,18 @@
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Briefed · Wed, Dec 16: Pennsylvania pays relatives to care for family at home; lawmakers want hour limits</title>
+      <description>Pennsylvania pays relatives to care for family at home, with no statewide cap on hours; two state senators now propose hour caps and surprise home visits. Also: the House blocks the defense bill again, 212–216; the first blood test that screens for dozens of cancers wins approval; two LaGuardia controllers are fired; and Iran orders forces to break the U.S. blockade. Full edition and sources: ljiindustries.com/briefed/2026-12-16/</description>
+      <link>https://ljiindustries.com/briefed/2026-12-16/</link>
+      <guid isPermaLink="false">briefed-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 07:00:00 -0500</pubDate>
+      <enclosure url="https://ljiindustries.com/briefed/2026-12-16/Briefed-2026-12-16.mp3" length="3056370" type="audio/mpeg"/>
+      <itunes:title>Briefed · Wed, Dec 16: Pennsylvania pays relatives to care for family at home; lawmakers want hour limits</itunes:title>
+      <itunes:author>Briefed News</itunes:author>
+      <itunes:duration>2:33</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Briefed · Tue, Dec 15: Supreme Court leaves Ten Commandments classroom laws in place in Texas and Louisiana</title>
       <description>The Supreme Court left Texas and Louisiana Ten Commandments classroom laws in place, turning away challenges after a 9–8 appeals court vote. Also: a White House panel weighs firing Federal Reserve Governor Lisa Cook; the House votes 358–6 to block a Medicare doctor pay cut; the U.S. and India sign a 17% tariff trade deal; and a Qatari tanker is hit in Hormuz. Full edition and sources: ljiindustries.com/briefed/2026-12-15/</description>

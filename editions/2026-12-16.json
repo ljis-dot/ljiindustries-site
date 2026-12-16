@@ -1,0 +1,294 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-12-16",
+ "generatedAt": "2026-12-16",
+ "stories": [
+  {
+   "id": "pa-medicaid-paid-family-caregivers",
+   "region": "us",
+   "location": "Pennsylvania",
+   "headline": "Pennsylvania pays relatives to care for family at home, and lawmakers now want limits on hours",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "palegis.us",
+     "url": "https://www.palegis.us/senate/co-sponsorship/memo?memoID=51010"
+    },
+    {
+     "name": "kff.org",
+     "url": "https://www.kff.org/medicaid/medicaids-home-care-support-for-family-caregivers-in-2026/"
+    },
+    {
+     "name": "kff.org",
+     "url": "https://www.kff.org/medicaid/a-look-at-waiting-lists-for-medicaid-home-and-community-based-services-from-2016-to-2024/"
+    },
+    {
+     "name": "caregivingintheus.org",
+     "url": "https://www.caregivingintheus.org/reports/prevalence-of-caregiving/"
+    },
+    {
+     "name": "witf.org",
+     "url": "https://www.witf.org/2025/03/25/lhotshampa-bhutanese-face-ice-arrests-deportations-but-to-where/"
+    }
+   ],
+   "officialSources": [
+    "https://www.pa.gov/content/dam/copapwp-pagov/en/dhs/documents/contact/dhs-offices/documents/oltl/oltl-waivers/2026-chc-waiver/2026-01-28-chc-1915c-appendix-c.pdf",
+    "https://www.pa.gov/content/dam/copapwp-pagov/en/dhs/documents/providers/documents/long_term_care_providers/2026-01-01-oltl-hcbs-rates.pdf",
+    "https://www.pa.gov/agencies/dhs/resources/for-providers/evv/faq-evv",
+    "https://www.irs.gov/individuals/certain-medicaid-waiver-payments-may-be-excludable-from-income"
+   ],
+   "summary": "Pennsylvania, like every state that answered a recent KFF survey, pays family caregivers through at least one Medicaid home-care program (KFF, Nov. 20). Under Pennsylvania's Community HealthChoices waiver, a relative can be the paid personal-care worker, but not a spouse, legal guardian, representative payee or holder of power of attorney (waiver Appendix C). The 2026 state rate for consumer-directed personal assistance is $4.00 to $4.90 per 15 minutes, about $16 to $19.60 an hour (state rate sheet). The hours come from an assessment; there is no statewide cap on daily paid hours, and live-in caregiver pay can be excluded from federal income tax under IRS Notice 2014-7.\n\nThe program has drawn attention in Harrisburg's Bhutanese refugee community, where use is high. Census survey data for 2020–24 (a Briefed calculation, with small samples) show about 49% of Bhutan-born Pennsylvanians on Medicaid, compared with 21% of all state residents; among those 60 and older, 44% report difficulty with self-care, compared with about 8% statewide. The reasons are documented: many arrived as refugees with little savings or U.S. work history, so they meet the roughly $2,000 asset limit; refugees can get Medicaid right away, without the five-year wait other immigrants face; many have health needs tied to years in refugee camps and late-life arrival; multigenerational homes mean a relative already lives there; and community-run agencies help families in Nepali with the paperwork.\n\nPaying relatives costs far less than a nursing home, which can run more than $100,000 a year, and about 710,000 people were on Medicaid home-care waiting lists nationally in 2024 (KFF). But many ordinary seniors don't qualify: savings over the asset limit, no relative at home, or no one to help with the application.\n\nThe concern lawmakers raise is that the care is hard to verify. Relatives log their own hours. Pennsylvania requires electronic visit verification for live-in caregivers, but the app or phone check-in records when and where a shift is logged, not how much care is given, and there are no routine unannounced home visits. On December 15, state Sens. Kristin Phillips-Hill and Tom Jones, both Republicans, circulated a co-sponsorship memo for a bill (not yet introduced) that would cap reimbursable hours for live-in family caregivers, require one combined care plan when several Medicaid recipients live in the same or adjacent homes, and have the state Human Services Department make periodic unannounced home visits. The memo cites reporting by The Daily Wire that some households bill 16 to 24 hours of care a day, up to $180,000 a year. No charges have been filed against any home-care agency named in that reporting, and community leaders in Ohio have called similar claims a disinformation campaign (NBC4 Columbus).",
+   "briefing": {
+    "quickFacts": [
+     "About $16 to $19.60 an hour for consumer-directed personal assistance in 2026 (Pennsylvania Human Services)",
+     "No statewide cap on daily paid hours (state Senate memo)",
+     "About 49% of Bhutan-born Pennsylvanians are on Medicaid vs 21% of all residents (Census 2020–24, Briefed calculation)",
+     "Proposed: hour caps for live-in family caregivers, combined care plans, surprise home visits (memo 51010)"
+    ],
+    "notYetConfirmed": [
+     "Whether the bill will be introduced, and its exact hour cap",
+     "How many Pennsylvania households receive the highest hour counts"
+    ],
+    "whatHappensNext": [
+     "The senators are seeking co-sponsors; the bill needs committee action in the 2027–28 session"
+    ]
+   }
+  },
+  {
+   "id": "house-defense-bill-fails-again",
+   "region": "us",
+   "location": "Washington",
+   "headline": "House blocks the annual defense bill for the second time in a week, 212 to 216",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/Politics/house-fails-advance-crucial-defense-spending-bill/story?id=138957136"
+    },
+    {
+     "name": "Roll Call",
+     "url": "https://rollcall.com/2026/12/15/ndaa-stumbles-again-in-house-jeopardizing-65-year-streak"
+    },
+    {
+     "name": "Politico",
+     "url": "https://www.politico.com/news/2026/12/15/pentagon-ndaa-fail-01212915"
+    },
+    {
+     "name": "The Hill",
+     "url": "https://thehill.com/homenews/house/6282801-conservatives-block-ndaa-progress/"
+    },
+    {
+     "name": "The Hill",
+     "url": "https://thehill.com/homenews/house/6282500-house-gop-punts-fisa-vote/"
+    }
+   ],
+   "officialSources": [],
+   "summary": "For the second time in a week, the House on Tuesday rejected the rule needed to open debate on the $1.15 trillion National Defense Authorization Act, 212 to 216 (ABC News, Roll Call). Republican Reps. Thomas Massie, Warren Davidson, Tim Burchett and Victoria Spartz voted with every Democrat present. \"It's just too much daggum money,\" Burchett said, adding that members were asked to read 4,000 pages in 12 hours (Roll Call). Most Democrats oppose the bill because it has no limits on the Iran war, and there is still no House-Senate compromise version. The annual defense policy bill has become law 65 years in a row. Congress is scheduled to leave in less than a week; the Pentagon stays funded under last week's stopgap. Separately, House leaders pulled a rule vote on renewing the Section 702 foreign surveillance program after Freedom Caucus members demanded a warrant requirement (The Hill, NBC News).",
+   "briefing": {
+    "quickFacts": [
+     "Rule vote: 212–216 (ABC News)",
+     "Four Republicans voted no: Massie, Davidson, Burchett, Spartz",
+     "65 straight years the bill has become law (ABC News, Roll Call)"
+    ],
+    "notYetConfirmed": [
+     "Whether leaders will try a third time before the holiday break"
+    ]
+   }
+  },
+  {
+   "id": "fda-multicancer-blood-test",
+   "region": "us",
+   "location": "nationwide",
+   "headline": "Food and Drug Administration approves the first blood test that screens for dozens of cancers",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/15/nx-s1-6071026/fda-approves-grails-multicancer-blood-test"
+    },
+    {
+     "name": "Associated Press",
+     "url": "https://apnews.com/article/cancer-blood-test-grail-fda-e7ea5a82c853079b2b683e68e71deba0"
+    }
+   ],
+   "officialSources": [
+    "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older"
+   ],
+   "summary": "On Tuesday the Food and Drug Administration approved GRAIL's Galleri, the first multi-cancer detection blood test to win FDA approval. It is a prescription test for adults 50 and older who are not already being evaluated for suspected cancer. It looks for cancer-specific methylation patterns in cell-free DNA from a single blood draw and, when it finds a signal, can point to where in the body it may be coming from (FDA). The agency says a negative result does not rule out cancer and the test does not replace recommended screenings such as mammograms and colonoscopies. Citing the American Cancer Society, the FDA says about 58% of projected 2026 cancer cases and deaths come from cancers with no recommended screening test, such as pancreatic, ovarian and liver cancer. The test's list price is $799, and approval could open the door to Medicare or insurance coverage (NPR). There was debate over whether it should be approved (NPR).",
+   "briefing": {
+    "quickFacts": [
+     "First FDA-approved multi-cancer blood test (FDA)",
+     "Adults 50+, by prescription (FDA)",
+     "$799 list price (NPR)"
+    ],
+    "notYetConfirmed": [
+     "Whether Medicare or private insurers will cover it"
+    ]
+   }
+  },
+  {
+   "id": "laguardia-controllers-fired",
+   "region": "us",
+   "location": "New York",
+   "headline": "Two LaGuardia air traffic controllers fired for leaving their shift early on the night of the deadly crash",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "Associated Press",
+     "url": "https://apnews.com/article/laguardia-crash-air-traffic-controllers-374082eca02e5aeb21afef227c625884"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/newyork/news/laguardia-airport-deadly-crash-air-traffic-controllers-fired/"
+    },
+    {
+     "name": "gothamist.com",
+     "url": "https://gothamist.com/news/6-workers-fired-after-deadly-laguardia-airport-crash-feds-say"
+    }
+   ],
+   "officialSources": [
+    "https://www1.oig.dot.gov/library-item/47455"
+   ],
+   "summary": "A Transportation Department inspector general memo made public Tuesday says that when a jet struck a vehicle on a LaGuardia Airport runway on March 22, killing the captain and first officer, only two of the four controllers scheduled were in the tower; two had left before their shifts ended (DOT Office of Inspector General). Those two were fired, and four other Federal Aviation Administration workers were fired in a broader timecard investigation (AP, CBS New York). At the Transportation Secretary's request, the inspector general will audit how controllers' time and attendance are recorded, starting in January.",
+   "briefing": {
+    "quickFacts": [
+     "2 of 4 scheduled controllers in the tower (inspector general)",
+     "2 fired for leaving early; 4 more fired in a timecard probe (AP)",
+     "Audit of controller timekeeping begins in January"
+    ]
+   }
+  },
+  {
+   "id": "iran-blockade-order",
+   "region": "world",
+   "location": "Strait of Hormuz",
+   "headline": "Iran orders its military to break the U.S. naval blockade and warns American warships",
+   "status": "reported-only",
+   "outlets": [
+    {
+     "name": "euronews.com",
+     "url": "https://www.euronews.com/2026/12/15/iran-threatens-us-warships-as-it-says-blockade-breaking-has-begun"
+    },
+    {
+     "name": "english.alarabiya.net",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/12/15/iran-issues-orders-aimed-at-breaking-the-us-naval-blockade-top-security-official-says"
+    },
+    {
+     "name": "al-monitor.com",
+     "url": "https://www.al-monitor.com/originals/2026/12/iran-vows-break-us-naval-blockade-least-4-ships-attacked-hormuz"
+    }
+   ],
+   "officialSources": [],
+   "summary": "Mohsen Rezaei, secretary of Iran's Supreme National Security Council, told Iranian state television on Monday that \"the first order to break the blockade has been given to the armed forces,\" and that Iranian forces would target U.S. warships that come closer than a specified distance (Euronews, Al Arabiya). He also threatened to strike U.S. bases used in any attack. No attack had been confirmed as of Wednesday morning. U.S. Central Command says it has redirected 170 commercial vessels since the blockade resumed July 14, and that more than 4,500 have passed through the Strait of Hormuz under U.S. protection in recent months (Euronews). President Trump said at the Group of 20 summit that the United States had \"essentially won\" against Iran.",
+   "briefing": {
+    "quickFacts": [
+     "170 vessels redirected since July 14 (U.S. Central Command)",
+     "4,500+ vessels escorted through Hormuz (U.S. Central Command)"
+    ],
+    "notYetConfirmed": [
+     "Any Iranian action against U.S. ships; the distance Iran set"
+    ]
+   },
+   "whyItMattersToUS": "Iran threatens U.S. Navy ships enforcing the blockade, and disruptions in the Strait of Hormuz affect energy prices."
+  }
+ ],
+ "audio": {
+  "url": "https://github.com/ljis-dot/ljiindustries-site/releases/download/briefed-2026-12-16/Briefed-2026-12-16-full-twohost.mp3",
+  "durationSeconds": 152.79,
+  "aiVoices": true,
+  "chapters": [
+   {
+    "storyId": null,
+    "title": null,
+    "start": 0.0,
+    "end": 4.281
+   },
+   {
+    "storyId": "pa-medicaid-paid-family-caregivers",
+    "title": "Pennsylvania pays relatives to care for family at home, and lawmakers now want limits on hours",
+    "start": 4.281,
+    "end": 43.614
+   },
+   {
+    "storyId": "house-defense-bill-fails-again",
+    "title": "House blocks the annual defense bill for the second time in a week, 212 to 216",
+    "start": 43.614,
+    "end": 67.773
+   },
+   {
+    "storyId": "fda-multicancer-blood-test",
+    "title": "Food and Drug Administration approves the first blood test that screens for dozens of cancers",
+    "start": 67.773,
+    "end": 92.873
+   },
+   {
+    "storyId": "laguardia-controllers-fired",
+    "title": "Two LaGuardia air traffic controllers fired for leaving their shift early on the night of the deadly crash",
+    "start": 92.873,
+    "end": 117.032
+   },
+   {
+    "storyId": "iran-blockade-order",
+    "title": "Iran orders its military to break the U.S. naval blockade and warns American warships",
+    "start": 117.032,
+    "end": 144.691
+   },
+   {
+    "storyId": null,
+    "title": "Close",
+    "start": 144.691,
+    "end": 152.757
+   }
+  ]
+ },
+ "video": {
+  "url": "/briefed/media/2026-12-16/Briefed-2026-12-16-web.mp4",
+  "durationSeconds": 152.757,
+  "aiVoices": true,
+  "chapters": [
+   {
+    "storyId": null,
+    "title": "Intro",
+    "start": 0.0,
+    "end": 4.281
+   },
+   {
+    "storyId": "pa-medicaid-paid-family-caregivers",
+    "title": "Pennsylvania pays relatives to care for family at home, and lawmakers now want limits on hours",
+    "start": 4.281,
+    "end": 43.614
+   },
+   {
+    "storyId": "house-defense-bill-fails-again",
+    "title": "House blocks the annual defense bill for the second time in a week, 212 to 216",
+    "start": 43.614,
+    "end": 67.773
+   },
+   {
+    "storyId": "fda-multicancer-blood-test",
+    "title": "Food and Drug Administration approves the first blood test that screens for dozens of cancers",
+    "start": 67.773,
+    "end": 92.873
+   },
+   {
+    "storyId": "laguardia-controllers-fired",
+    "title": "Two LaGuardia air traffic controllers fired for leaving their shift early on the night of the deadly crash",
+    "start": 92.873,
+    "end": 117.032
+   },
+   {
+    "storyId": "iran-blockade-order",
+    "title": "Iran orders its military to break the U.S. naval blockade and warns American warships",
+    "start": 117.032,
+    "end": 144.691
+   },
+   {
+    "storyId": null,
+    "title": "Close",
+    "start": 144.691,
+    "end": 152.757
+   }
+  ],
+  "poster": "/briefed/media/2026-12-16/Briefed-2026-12-16-poster.jpg"
+ }
+}
