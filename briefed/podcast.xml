@@ -6,7 +6,7 @@
     <language>en-us</language>
     <copyright>Briefed News</copyright>
     <description>The day's top US news in about two minutes, facts only, every story checked against at least two outlets. Full edition and sources at ljiindustries.com/briefed.</description>
-    <lastBuildDate>Wed, 16 Dec 2026 07:00:00 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 07:00:00 -0500</lastBuildDate>
     <atom:link href="https://ljiindustries.com/briefed/podcast.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://ljiindustries.com/briefed/podcast-cover.jpg</url>
@@ -25,6 +25,18 @@
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Briefed · Thu, Dec 17: Trump vetoes the Epstein files bill that passed the House 419 to 4</title>
+      <description>President Trump vetoed the Epstein files bill, which passed the House 419 to 4, and a House override vote is set for Thursday morning. Also: no immigration agency office protects tax records on 47,000 people; 740+ Afghan evacuee referrals sat unreviewed; the defense bill fails a third time; Russia and Ukraine swap 502 prisoners each; and 4 Nepalese peacekeepers are killed in Syria. Full edition and sources: ljiindustries.com/briefed/2026-12-17/</description>
+      <link>https://ljiindustries.com/briefed/2026-12-17/</link>
+      <guid isPermaLink="false">briefed-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 07:00:00 -0500</pubDate>
+      <enclosure url="https://ljiindustries.com/briefed/2026-12-17/Briefed-2026-12-17.mp3" length="3232435" type="audio/mpeg"/>
+      <itunes:title>Briefed · Thu, Dec 17: Trump vetoes the Epstein files bill that passed the House 419 to 4</itunes:title>
+      <itunes:author>Briefed News</itunes:author>
+      <itunes:duration>2:42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Briefed · Wed, Dec 16: Pennsylvania pays relatives to care for family at home; lawmakers want hour limits</title>
       <description>Pennsylvania pays relatives to care for family at home, with no statewide cap on hours; two state senators now propose hour caps and surprise home visits. Also: the House blocks the defense bill again, 212–216; the first blood test that screens for dozens of cancers wins approval; two LaGuardia controllers are fired; and Iran orders forces to break the U.S. blockade. Full edition and sources: ljiindustries.com/briefed/2026-12-16/</description>

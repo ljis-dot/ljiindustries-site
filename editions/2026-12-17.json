@@ -1,0 +1,360 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-12-17",
+ "generatedAt": "2026-12-17",
+ "stories": [
+  {
+   "id": "epstein-files-veto",
+   "region": "us",
+   "location": "Washington",
+   "headline": "Trump vetoes the Epstein files bill that passed the House 419 to 4, and an override vote is set for this morning",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "Associated Press",
+     "url": "https://apnews.com/article/trump-epstein-records-release-congress-14fa6bd167f3d963478b39b570112299"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/justice-department/new-epstein-files-bill-set-become-law-trump-inaction-rcna614910"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/5f374b32b07b/legal/government/trump-vetoes-new-bill-requiring-release-epstein-files-2026-12-17/"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.com/news/articles/c6x2wvzz2ez1o"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/17/trump-epstein-files-bill-veto"
+    }
+   ],
+   "officialSources": [
+    "https://clerk.house.gov/Votes/2026333"
+   ],
+   "summary": "President Trump late Wednesday vetoed the Epstein Files Transparency Act II, less than 20 minutes before it would have become law without his signature (NBC News, BBC). The bill, sponsored by Rep. Thomas Massie, R-Ky., would strengthen the disclosure rules in the original Epstein Files Transparency Act and let victims, state prosecutors and members of Congress sue the Justice Department in federal court over records they believe were wrongly withheld or redacted (NBC News, BBC). The House passed it 419 to 4 on Dec. 1 (House Clerk roll call 333: Republicans 208–4, Democrats 210–0, one independent yes), and the Senate passed it by unanimous consent on Dec. 2 (NBC News, CBS News). In his veto message, Trump called the bill unconstitutional, said it would not sufficiently protect witnesses, and said the Justice Department had \"already released every permissible Epstein document\" (NBC News, Reuters). Trump has denied wrongdoing in his relationship with Epstein and has not been charged with any crime (NBC News). The House schedule set the override vote for 10:15 a.m. Thursday after debate starting at 9 a.m. (NBC News). An override takes two-thirds of both chambers; if it succeeds, it would be the first override of a Trump veto in his second term (AP).",
+   "briefing": {
+    "quickFacts": [
+     "House vote to pass: 419–4, Dec. 1, roll call 333 (House Clerk)",
+     "Senate: unanimous consent, Dec. 2 (NBC News, CBS News)",
+     "House override vote: set for 10:15 a.m. ET Thursday, Dec. 17 (NBC News)"
+    ],
+    "notYetConfirmed": [
+     "The result of the House override vote, and when the Senate would vote"
+    ],
+    "whatHappensNext": [
+     "If the House overrides, the bill goes to the Senate, where two-thirds is also needed"
+    ]
+   }
+  },
+  {
+   "id": "ice-irs-tax-records-gao",
+   "region": "us",
+   "location": "Washington",
+   "headline": "Government watchdog: immigration agency has no office in charge of protecting tax records on 47,000 people",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "fedscoop.com",
+     "url": "https://fedscoop.com/ice-taxpayer-data-safeguards-gao-report/"
+    },
+    {
+     "name": "Politico",
+     "url": "https://www.politico.com/news/2026/12/16/ice-failed-to-secure-taxpayer-data-from-irs-government-watchdog-finds-01215791"
+    },
+    {
+     "name": "news.bloomberglaw.com",
+     "url": "https://news.bloomberglaw.com/daily-tax-report-state/ice-lacks-proper-procedure-to-handle-irs-data-watchdog-says"
+    }
+   ],
+   "officialSources": [
+    "https://www.gao.gov/products/gao-27-108684"
+   ],
+   "summary": "The Government Accountability Office said Wednesday that Immigration and Customs Enforcement \"cannot ensure it is adequately safeguarding taxpayer information\" it received from the Internal Revenue Service under an April 2025 agreement (GAO-27-108684). In June 2025 the agency asked for the last known addresses of 1.28 million people with final orders of removal, and in August 2025 the IRS sent data on about 47,000 people (GAO). IRS rules require agencies that receive taxpayer data to name senior officials responsible for safeguards, such as reporting breaches and training staff. But as of October 2026, no office or official at the agency, including the Office of the Chief Information Officer, had accepted responsibility (GAO). Agency officials cited limited experience with bulk taxpayer data and a decentralized structure split between headquarters and field offices (GAO). One official pointed to a litigation hold; the watchdog said court orders did not stop the agency from planning safeguards (FedScoop). The data sharing is being challenged in court, and two courts have issued preliminary injunctions (GAO). The Department of Homeland Security agreed with both recommendations and said the agency would carry them out before the end of 2027 (GAO, FedScoop).",
+   "briefing": {
+    "quickFacts": [
+     "About 47,000 people's tax data sent to the agency in August 2025 (GAO)",
+     "1.28 million addresses requested in June 2025 (GAO)",
+     "No office or official accepted responsibility, as of October 2026 (GAO)"
+    ],
+    "notYetConfirmed": [
+     "Whether any of the data has been misused; the report does not say it was"
+    ],
+    "whatHappensNext": [
+     "The agency is to name a responsible office and set roles for program offices by the end of 2027"
+    ]
+   }
+  },
+  {
+   "id": "afghan-evacuee-vetting-oig",
+   "region": "us",
+   "location": "nationwide",
+   "headline": "Homeland Security watchdog: more than 740 referrals on Afghan evacuees sat unreviewed",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "hstoday.us",
+     "url": "https://www.hstoday.us/industry/latest-from-the-inspector-general/oig-report-finds-significant-gaps-in-dhs-vetting-and-enforcement-of-afghan-parolees/"
+    },
+    {
+     "name": "Washington Times",
+     "url": "https://www.washingtontimes.com/news/2026/dec/15/dhs-ignored-warnings-hundreds-afghan-evacuees/"
+    },
+    {
+     "name": "dcnewsline.com",
+     "url": "https://dcnewsline.com/dhs-did-not-consistently-vet-afghan-parolees-and-took-limited-enforcement-action-on-derogatory-information-inspector-general-finds"
+    }
+   ],
+   "officialSources": [
+    "https://www.oig.dhs.gov/sites/default/files/assets/2026-12/OIG-27-07-Dec26.pdf"
+   ],
+   "summary": "The Department of Homeland Security's inspector general said in a Dec. 11 report that the department did not consistently re-vet Afghans paroled into the United States after the 2021 evacuation, and took limited enforcement action even when concerning information existed (OIG-27-07). Customs and Border Protection identified nearly 94,000 derogatory information indicators on Afghan parolees from October 2021 through May 2026 and referred 2,950 cases for review; the report notes that a single individual could have multiple indicators (OIG-27-07). One immigration enforcement group had more than 740 referrals, dating back to July 2023, that it did not review until after Aug. 21, 2025, when the inspector general asked to meet (OIG-27-07, DC News Line). The report also found a parolee with a terrorism record who was on a watch list from February 2022 to September 2023 without further review (OIG-27-07). Immigration and Customs Enforcement removed 11 Afghan parolees between fiscal years 2021 and 2025, but the watchdog could not tell whether those removals were based on the shared information (OIG-27-07). The report blames inadequate guidance, resources and oversight. The department agreed with both recommendations and expects new guidance by Dec. 31, 2027 (HSToday).",
+   "briefing": {
+    "quickFacts": [
+     "Nearly 94,000 warning flags, October 2021 to May 2026; one person can have several (OIG-27-07)",
+     "2,950 cases referred; more than 740 referrals unreviewed until after Aug. 21, 2025 (OIG-27-07)",
+     "11 Afghan parolees removed, fiscal 2021 to 2025 (OIG-27-07)"
+    ],
+    "notYetConfirmed": [
+     "How many individual people the 94,000 flags involve"
+    ],
+    "whatHappensNext": [
+     "Homeland Security is building a central re-vetting process, with guidance due by Dec. 31, 2027"
+    ]
+   }
+  },
+  {
+   "id": "house-defense-bill-fails-third-time",
+   "region": "us",
+   "location": "Washington",
+   "headline": "House rejects the $1.15 trillion defense bill a third time, 205 to 216",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "Roll Call",
+     "url": "https://rollcall.com/2026/12/17/ndaa-is-knocked-down-again-in-the-house"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/congress/house-rejects-defense-policy-bill-raising-concern-may-fail-first-time-rcna615102"
+    },
+    {
+     "name": "The Hill",
+     "url": "https://thehill.com/homenews/house/6286235-house-rejects-ndaa-third-attempt/"
+    },
+    {
+     "name": "USA Today",
+     "url": "https://www.usatoday.com/story/news/politics/2026/12/17/congress-may-fail-to-pass-a-crucial-defense-bill/93272989007/"
+    }
+   ],
+   "officialSources": [
+    "https://clerk.house.gov/Votes/2026366"
+   ],
+   "summary": "The House late Wednesday rejected the $1.15 trillion fiscal 2027 National Defense Authorization Act, 205 to 216, on a motion that needed two-thirds to pass (House Clerk roll call 366, Roll Call). Republicans voted 200–15 for it, Democrats 4–201 against, and one independent voted yes (House Clerk). It was the House's third failed vote on the bill this month, after rule votes to open debate failed on Dec. 10 and Dec. 15 (Roll Call). Most Democrats oppose the record spending level and the bill's lack of limits on the Iran war (Roll Call, Reuters via NBC News). No Congress in 65 years has failed to clear the bill (Roll Call). The Pentagon stays funded under the stopgap spending law. Senate Majority Leader John Thune said Senate passage \"would take some significant changes,\" and next steps are unclear (Roll Call).",
+   "briefing": {
+    "quickFacts": [
+     "Vote: 205–216, roll call 366, Dec. 16 (House Clerk)",
+     "Republicans 200–15; Democrats 4–201; one independent yes (House Clerk)",
+     "Third failed House vote this month (Roll Call)"
+    ],
+    "notYetConfirmed": [
+     "Whether a smaller version can pass before this Congress ends"
+    ],
+    "whatHappensNext": [
+     "Senate leaders weigh their own version; the new Congress could take it up in January"
+    ]
+   }
+  },
+  {
+   "id": "russia-ukraine-prisoner-swap",
+   "region": "world",
+   "location": "Belarus-Ukraine border",
+   "headline": "Russia and Ukraine finish the war's biggest prisoner swap, with just over 2,000 freed in two days",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "Associated Press",
+     "url": "https://apnews.com/article/russia-ukraine-war-prisoner-exchange-belarus-34d78ab93323acf8ffc1656803792968"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.com/news/articles/cwdr18prkzj2o"
+    },
+    {
+     "name": "kyivindependent.com",
+     "url": "https://kyivindependent.com/ukraine-brings-home-502-pows-on-2nd-day-of-largest-prisoner-exchange-of-russias-war/"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap"
+    }
+   ],
+   "officialSources": [],
+   "summary": "Russia and Ukraine exchanged 502 prisoners from each side on Wednesday at the Belarus-Ukraine border, bringing the two-day total to just over 2,000 (2,004), the biggest swap of the nearly five-year-old war (AP, BBC). U.S. envoys Steve Witkoff and Jared Kushner oversaw the exchange and called it a sign of progress in their peace efforts; Witkoff called it \"a pretty amazing day\" (AP, BBC). Boris Gryzlov, Russia's ambassador to Belarus, said the two sides plan to exchange another 700 soldiers before the end of the year; Ukraine's David Arakhamia said a preliminary agreement covers about 700 people (AP, Kyiv Independent). Kushner said 3,404 people would be exchanged overall, though that total has not been reached (BBC).\n\nWhy it matters to the U.S.: the swap was overseen by U.S. envoys as part of the American-led effort to end the war.",
+   "briefing": {
+    "quickFacts": [
+     "502 each on Wednesday; 1,002 returned to each side over two days (Kyiv Independent)",
+     "Next exchange: about 700, planned by year end (AP, Kyiv Independent)"
+    ],
+    "notYetConfirmed": [
+     "Kushner's figure of 3,404 people exchanged overall"
+    ],
+    "whatHappensNext": [
+     "A further exchange of about 700 before the end of 2026"
+    ]
+   },
+   "whyItMattersToUS": "The swap was overseen by U.S. envoys Steve Witkoff and Jared Kushner as part of the American-led effort to end the war."
+  },
+  {
+   "id": "un-peacekeepers-killed-golan",
+   "region": "world",
+   "location": "Golan, southern Syria",
+   "headline": "Israeli shell kills 4 Nepalese United Nations peacekeepers in southern Syria",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.com/news/articles/c6j9mkke711no"
+    },
+    {
+     "name": "timesofisrael.com",
+     "url": "https://www.timesofisrael.com/errant-israeli-shell-hits-un-site-in-syria-idf-says-killing-4-nepalese-peacekeepers/"
+    }
+   ],
+   "officialSources": [
+    "https://news.un.org/en/story/2026/12/1169017"
+   ],
+   "summary": "Four Nepalese peacekeepers with the United Nations Disengagement Observer Force were killed early Wednesday when an Israeli artillery shell struck their position in the Mount Hermon area of the Golan, in southern Syria (UN News, BBC). The United Nations says 10 other Nepalese peacekeepers were wounded; other counts differ (UN News, BBC, Times of Israel). The Israeli military said the shell, fired from a base about 10 kilometers away, was meant to fly over the post and land in an open area to the north, but deviated about 1.3 kilometers for reasons still unclear (Times of Israel). Israel called the strike inadvertent, expressed deep regret to Nepal, and opened an investigation (BBC, Times of Israel). Nepal's prime minister called the attack \"unacceptable,\" and Secretary-General António Guterres expressed profound sorrow (BBC, UN News).\n\nWhy it matters to the U.S.: Israel is a close U.S. ally, and the United States helps fund United Nations peacekeeping.",
+   "briefing": {
+    "quickFacts": [
+     "4 Nepalese peacekeepers killed; 10 wounded, the United Nations says (UN News)",
+     "Shell deviated about 1.3 km from its target, the Israeli military says (Times of Israel)"
+    ],
+    "notYetConfirmed": [
+     "Why the shell deviated; the Israeli investigation is ongoing"
+    ],
+    "whatHappensNext": [
+     "Nepal has asked for a probe; the Israeli military's review continues"
+    ]
+   },
+   "whyItMattersToUS": "Israel is a close U.S. ally, and the United States helps fund United Nations peacekeeping."
+  }
+ ],
+ "audio": {
+  "url": "https://github.com/ljis-dot/ljiindustries-site/releases/download/briefed-2026-12-17/Briefed-2026-12-17-full-twohost.mp3",
+  "durationSeconds": 161.593,
+  "aiVoices": true,
+  "chapters": [
+   {
+    "storyId": null,
+    "title": null,
+    "start": 0.0,
+    "end": 4.27
+   },
+   {
+    "storyId": "epstein-files-veto",
+    "title": "Trump vetoes the Epstein files bill that passed the House 419 to 4, and an override vote is set for this morning",
+    "start": 4.27,
+    "end": 28.869
+   },
+   {
+    "storyId": "ice-irs-tax-records-gao",
+    "title": "Government watchdog: immigration agency has no office in charge of protecting tax records on 47,000 people",
+    "start": 28.869,
+    "end": 53.969
+   },
+   {
+    "storyId": "afghan-evacuee-vetting-oig",
+    "title": "Homeland Security watchdog: more than 740 referrals on Afghan evacuees sat unreviewed",
+    "start": 53.969,
+    "end": 82.909
+   },
+   {
+    "storyId": "house-defense-bill-fails-third-time",
+    "title": "House rejects the $1.15 trillion defense bill a third time, 205 to 216",
+    "start": 82.909,
+    "end": 107.381
+   },
+   {
+    "storyId": "russia-ukraine-prisoner-swap",
+    "title": "Russia and Ukraine finish the war's biggest prisoner swap, with just over 2,000 freed in two days",
+    "start": 107.381,
+    "end": 130.26
+   },
+   {
+    "storyId": "un-peacekeepers-killed-golan",
+    "title": "Israeli shell kills 4 Nepalese United Nations peacekeepers in southern Syria",
+    "start": 130.26,
+    "end": 153.153
+   },
+   {
+    "storyId": null,
+    "title": "Close",
+    "start": 153.153,
+    "end": 161.558
+   }
+  ]
+ },
+ "video": {
+  "url": "/briefed/media/2026-12-17/Briefed-2026-12-17-web.mp4",
+  "durationSeconds": 161.558,
+  "aiVoices": true,
+  "chapters": [
+   {
+    "storyId": null,
+    "title": "Intro",
+    "start": 0.0,
+    "end": 4.27
+   },
+   {
+    "storyId": "epstein-files-veto",
+    "title": "Trump vetoes the Epstein files bill that passed the House 419 to 4, and an override vote is set for this morning",
+    "start": 4.27,
+    "end": 28.869
+   },
+   {
+    "storyId": "ice-irs-tax-records-gao",
+    "title": "Government watchdog: immigration agency has no office in charge of protecting tax records on 47,000 people",
+    "start": 28.869,
+    "end": 53.969
+   },
+   {
+    "storyId": "afghan-evacuee-vetting-oig",
+    "title": "Homeland Security watchdog: more than 740 referrals on Afghan evacuees sat unreviewed",
+    "start": 53.969,
+    "end": 82.909
+   },
+   {
+    "storyId": "house-defense-bill-fails-third-time",
+    "title": "House rejects the $1.15 trillion defense bill a third time, 205 to 216",
+    "start": 82.909,
+    "end": 107.381
+   },
+   {
+    "storyId": "russia-ukraine-prisoner-swap",
+    "title": "Russia and Ukraine finish the war's biggest prisoner swap, with just over 2,000 freed in two days",
+    "start": 107.381,
+    "end": 130.26
+   },
+   {
+    "storyId": "un-peacekeepers-killed-golan",
+    "title": "Israeli shell kills 4 Nepalese United Nations peacekeepers in southern Syria",
+    "start": 130.26,
+    "end": 153.153
+   },
+   {
+    "storyId": null,
+    "title": "Close",
+    "start": 153.153,
+    "end": 161.558
+   }
+  ],
+  "poster": "/briefed/media/2026-12-17/Briefed-2026-12-17-poster.jpg"
+ }
+}
