@@ -1,360 +1,323 @@
 {
  "schemaVersion": 1,
- "date": "2026-12-17",
- "generatedAt": "2026-12-17",
+ "date": "2026-12-18",
+ "generatedAt": "2026-12-18",
  "stories": [
   {
-   "id": "epstein-files-veto",
+   "id": "us-population-growth-record-low",
    "region": "us",
-   "location": "Washington",
-   "headline": "Trump vetoes the Epstein files bill that passed the House 419 to 4, and an override vote is set for this morning",
+   "location": "Nationwide",
+   "headline": "U.S. population growth slows to a record low 0.15% as net migration turns negative",
    "status": "sourced",
    "outlets": [
     {
      "name": "Associated Press",
-     "url": "https://apnews.com/article/trump-epstein-records-release-congress-14fa6bd167f3d963478b39b570112299"
-    },
+     "url": "https://apnews.com/article/census-immigration-migrant-population-trump-4d881d19441d48218e8a4be637051b55"
+    }
+   ],
+   "officialSources": [
+    "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html",
+    "https://www.census.gov/library/stories/2026/12/whats-driving-population.html"
+   ],
+   "summary": "U.S. Census Bureau Vintage 2026 estimates released Thursday, Dec. 17, show the U.S. population grew just 0.15% (507,881 people) to 342.3 million in the year ending July 2026, the slowest annual rate on record (U.S. Census Bureau, AP). Net international migration turned negative at minus 28,344 for the first time in 72 years, and 17 states plus the District of Columbia lost residents, the most since 1945 (U.S. Census Bureau, AP).",
+   "briefing": {
+    "quickFacts": [
+     "Annual population growth: 0.15% (507,881 people) to 342.3 million in the year ending July 2026 (U.S. Census Bureau)",
+     "Net international migration: minus 28,344, the first negative figure in 72 years (U.S. Census Bureau)",
+     "17 states plus the District of Columbia lost population, the most since 1945 (U.S. Census Bureau)"
+    ],
+    "notYetConfirmed": [
+     "Whether net international migration will stay negative in the 2027 estimates"
+    ],
+    "whatHappensNext": [
+     "State-by-state population shifts feed into federal funding formulas and the 2030 congressional apportionment count"
+    ]
+   }
+  },
+  {
+   "id": "epstein-veto-override",
+   "region": "us",
+   "location": "Washington",
+   "headline": "Congress overrides Trump's Epstein files veto 415 to 5 in the House and 98 to 1 in the Senate",
+   "status": "sourced",
+   "outlets": [
     {
-     "name": "NBC News",
-     "url": "https://www.nbcnews.com/politics/justice-department/new-epstein-files-bill-set-become-law-trump-inaction-rcna614910"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/"
+     "name": "Associated Press",
+     "url": "https://apnews.com/article/epstein-files-trump-veto-congress-override-de06349c70ec020b657821abf48e9105"
     },
     {
      "name": "Reuters",
-     "url": "https://www.reuters.com/5f374b32b07b/legal/government/trump-vetoes-new-bill-requiring-release-epstein-files-2026-12-17/"
+     "url": "https://www.reuters.com/5f374b32b07b/legal/government/congress-races-override-epstein-veto-unusual-rebuke-trump-2026-12-17/"
     },
     {
-     "name": "BBC",
-     "url": "https://www.bbc.com/news/articles/c6x2wvzz2ez1o"
-    },
-    {
-     "name": "Axios",
-     "url": "https://www.axios.com/2026/12/17/trump-epstein-files-bill-veto"
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/blanche-says-justice-department-will-challenge-new-epstein-files-bill-in-court/"
     }
    ],
    "officialSources": [
-    "https://clerk.house.gov/Votes/2026333"
+    "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00316.htm"
    ],
-   "summary": "President Trump late Wednesday vetoed the Epstein Files Transparency Act II, less than 20 minutes before it would have become law without his signature (NBC News, BBC). The bill, sponsored by Rep. Thomas Massie, R-Ky., would strengthen the disclosure rules in the original Epstein Files Transparency Act and let victims, state prosecutors and members of Congress sue the Justice Department in federal court over records they believe were wrongly withheld or redacted (NBC News, BBC). The House passed it 419 to 4 on Dec. 1 (House Clerk roll call 333: Republicans 208\u20134, Democrats 210\u20130, one independent yes), and the Senate passed it by unanimous consent on Dec. 2 (NBC News, CBS News). In his veto message, Trump called the bill unconstitutional, said it would not sufficiently protect witnesses, and said the Justice Department had \"already released every permissible Epstein document\" (NBC News, Reuters). Trump has denied wrongdoing in his relationship with Epstein and has not been charged with any crime (NBC News). The House schedule set the override vote for 10:15 a.m. Thursday after debate starting at 9 a.m. (NBC News). An override takes two-thirds of both chambers; if it succeeds, it would be the first override of a Trump veto in his second term (AP).",
+   "summary": "Both chambers of Congress overrode President Trump's veto of the Epstein Files Transparency Act II (H.R. 185) on Thursday, Dec. 17, making the measure law and marking the first veto override of Trump's second term (U.S. Senate Roll Call 316, AP, Reuters). The House voted 415 to 5, and the Senate voted 98 to 1 (U.S. Senate Roll Call 316, AP). Attorney General Todd Blanche said the Justice Department may challenge parts of the law in court (CBS News).",
    "briefing": {
     "quickFacts": [
-     "House vote to pass: 419\u20134, Dec. 1, roll call 333 (House Clerk)",
-     "Senate: unanimous consent, Dec. 2 (NBC News, CBS News)",
-     "House override vote: set for 10:15 a.m. ET Thursday, Dec. 17 (NBC News)"
+     "House override vote: 415 to 5 on Dec. 17 (AP, Reuters)",
+     "Senate override vote: 98 to 1 on Dec. 17, roll call 316 (U.S. Senate)",
+     "First veto override of President Trump's second term (AP, Reuters)"
     ],
     "notYetConfirmed": [
-     "The result of the House override vote, and when the Senate would vote"
+     "Which specific provisions of the law the Justice Department plans to challenge in court"
     ],
     "whatHappensNext": [
-     "If the House overrides, the bill goes to the Senate, where two-thirds is also needed"
+     "Members of Congress, victims, and state prosecutors can seek expanded access to records and sue in federal court if documents are withheld"
     ]
    }
   },
   {
-   "id": "ice-irs-tax-records-gao",
-   "region": "us",
-   "location": "Washington",
-   "headline": "Government watchdog: immigration agency has no office in charge of protecting tax records on 47,000 people",
-   "status": "sourced",
-   "outlets": [
-    {
-     "name": "fedscoop.com",
-     "url": "https://fedscoop.com/ice-taxpayer-data-safeguards-gao-report/"
-    },
-    {
-     "name": "Politico",
-     "url": "https://www.politico.com/news/2026/12/16/ice-failed-to-secure-taxpayer-data-from-irs-government-watchdog-finds-01215791"
-    },
-    {
-     "name": "news.bloomberglaw.com",
-     "url": "https://news.bloomberglaw.com/daily-tax-report-state/ice-lacks-proper-procedure-to-handle-irs-data-watchdog-says"
-    }
-   ],
-   "officialSources": [
-    "https://www.gao.gov/products/gao-27-108684"
-   ],
-   "summary": "The Government Accountability Office said Wednesday that Immigration and Customs Enforcement \"cannot ensure it is adequately safeguarding taxpayer information\" it received from the Internal Revenue Service under an April 2025 agreement (GAO-27-108684). In June 2025 the agency asked for the last known addresses of 1.28 million people with final orders of removal, and in August 2025 the IRS sent data on about 47,000 people (GAO). IRS rules require agencies that receive taxpayer data to name senior officials responsible for safeguards, such as reporting breaches and training staff. But as of October 2026, no office or official at the agency, including the Office of the Chief Information Officer, had accepted responsibility (GAO). Agency officials cited limited experience with bulk taxpayer data and a decentralized structure split between headquarters and field offices (GAO). One official pointed to a litigation hold; the watchdog said court orders did not stop the agency from planning safeguards (FedScoop). The data sharing is being challenged in court, and two courts have issued preliminary injunctions (GAO). The Department of Homeland Security agreed with both recommendations and said the agency would carry them out before the end of 2027 (GAO, FedScoop).",
-   "briefing": {
-    "quickFacts": [
-     "About 47,000 people's tax data sent to the agency in August 2025 (GAO)",
-     "1.28 million addresses requested in June 2025 (GAO)",
-     "No office or official accepted responsibility, as of October 2026 (GAO)"
-    ],
-    "notYetConfirmed": [
-     "Whether any of the data has been misused; the report does not say it was"
-    ],
-    "whatHappensNext": [
-     "The agency is to name a responsible office and set roles for program offices by the end of 2027"
-    ]
-   }
-  },
-  {
-   "id": "afghan-evacuee-vetting-oig",
-   "region": "us",
-   "location": "nationwide",
-   "headline": "Homeland Security watchdog: more than 740 referrals on Afghan evacuees sat unreviewed",
-   "status": "sourced",
-   "outlets": [
-    {
-     "name": "hstoday.us",
-     "url": "https://www.hstoday.us/industry/latest-from-the-inspector-general/oig-report-finds-significant-gaps-in-dhs-vetting-and-enforcement-of-afghan-parolees/"
-    },
-    {
-     "name": "Washington Times",
-     "url": "https://www.washingtontimes.com/news/2026/dec/15/dhs-ignored-warnings-hundreds-afghan-evacuees/"
-    },
-    {
-     "name": "dcnewsline.com",
-     "url": "https://dcnewsline.com/dhs-did-not-consistently-vet-afghan-parolees-and-took-limited-enforcement-action-on-derogatory-information-inspector-general-finds"
-    }
-   ],
-   "officialSources": [
-    "https://www.oig.dhs.gov/sites/default/files/assets/2026-12/OIG-27-07-Dec26.pdf"
-   ],
-   "summary": "The Department of Homeland Security's inspector general said in a Dec. 11 report that the department did not consistently re-vet Afghans paroled into the United States after the 2021 evacuation, and took limited enforcement action even when concerning information existed (OIG-27-07). Customs and Border Protection identified nearly 94,000 derogatory information indicators on Afghan parolees from October 2021 through May 2026 and referred 2,950 cases for review; the report notes that a single individual could have multiple indicators (OIG-27-07). One immigration enforcement group had more than 740 referrals, dating back to July 2023, that it did not review until after Aug. 21, 2025, when the inspector general asked to meet (OIG-27-07, DC News Line). The report also found a parolee with a terrorism record who was on a watch list from February 2022 to September 2023 without further review (OIG-27-07). Immigration and Customs Enforcement removed 11 Afghan parolees between fiscal years 2021 and 2025, but the watchdog could not tell whether those removals were based on the shared information (OIG-27-07). The report blames inadequate guidance, resources and oversight. The department agreed with both recommendations and expects new guidance by Dec. 31, 2027 (HSToday).",
-   "briefing": {
-    "quickFacts": [
-     "Nearly 94,000 warning flags, October 2021 to May 2026; one person can have several (OIG-27-07)",
-     "2,950 cases referred; more than 740 referrals unreviewed until after Aug. 21, 2025 (OIG-27-07)",
-     "11 Afghan parolees removed, fiscal 2021 to 2025 (OIG-27-07)"
-    ],
-    "notYetConfirmed": [
-     "How many individual people the 94,000 flags involve"
-    ],
-    "whatHappensNext": [
-     "Homeland Security is building a central re-vetting process, with guidance due by Dec. 31, 2027"
-    ]
-   }
-  },
-  {
-   "id": "house-defense-bill-fails-third-time",
-   "region": "us",
-   "location": "Washington",
-   "headline": "House rejects the $1.15 trillion defense bill a third time, 205 to 216",
-   "status": "sourced",
-   "outlets": [
-    {
-     "name": "Roll Call",
-     "url": "https://rollcall.com/2026/12/17/ndaa-is-knocked-down-again-in-the-house"
-    },
-    {
-     "name": "NBC News",
-     "url": "https://www.nbcnews.com/politics/congress/house-rejects-defense-policy-bill-raising-concern-may-fail-first-time-rcna615102"
-    },
-    {
-     "name": "The Hill",
-     "url": "https://thehill.com/homenews/house/6286235-house-rejects-ndaa-third-attempt/"
-    },
-    {
-     "name": "USA Today",
-     "url": "https://www.usatoday.com/story/news/politics/2026/12/17/congress-may-fail-to-pass-a-crucial-defense-bill/93272989007/"
-    }
-   ],
-   "officialSources": [
-    "https://clerk.house.gov/Votes/2026366"
-   ],
-   "summary": "The House late Wednesday rejected the $1.15 trillion fiscal 2027 National Defense Authorization Act, 205 to 216, on a motion that needed two-thirds to pass (House Clerk roll call 366, Roll Call). Republicans voted 200\u201315 for it, Democrats 4\u2013201 against, and one independent voted yes (House Clerk). It was the House's third failed vote on the bill this month, after rule votes to open debate failed on Dec. 10 and Dec. 15 (Roll Call). Most Democrats oppose the record spending level and the bill's lack of limits on the Iran war (Roll Call, Reuters via NBC News). No Congress in 65 years has failed to clear the bill (Roll Call). The Pentagon stays funded under the stopgap spending law. Senate Majority Leader John Thune said Senate passage \"would take some significant changes,\" and next steps are unclear (Roll Call).",
-   "briefing": {
-    "quickFacts": [
-     "Vote: 205\u2013216, roll call 366, Dec. 16 (House Clerk)",
-     "Republicans 200\u201315; Democrats 4\u2013201; one independent yes (House Clerk)",
-     "Third failed House vote this month (Roll Call)"
-    ],
-    "notYetConfirmed": [
-     "Whether a smaller version can pass before this Congress ends"
-    ],
-    "whatHappensNext": [
-     "Senate leaders weigh their own version; the new Congress could take it up in January"
-    ]
-   }
-  },
-  {
-   "id": "russia-ukraine-prisoner-swap",
+   "id": "eu-fines-tiktok-2-billion",
    "region": "world",
-   "location": "Belarus-Ukraine border",
-   "headline": "Russia and Ukraine finish the war's biggest prisoner swap, with just over 2,000 freed in two days",
+   "location": "Brussels, Belgium",
+   "headline": "European Union fines TikTok $2 billion over addictive design and orders changes to infinite scroll",
    "status": "sourced",
    "outlets": [
     {
      "name": "Associated Press",
-     "url": "https://apnews.com/article/russia-ukraine-war-prisoner-exchange-belarus-34d78ab93323acf8ffc1656803792968"
+     "url": "https://apnews.com/article/tiktok-fine-minors-children-social-media-8a224c67496fa130378b600b42e48e3f"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html"
     },
     {
      "name": "BBC",
-     "url": "https://www.bbc.com/news/articles/cwdr18prkzj2o"
+     "url": "https://www.bbc.com/news/articles/cqe8770kw60go"
     },
     {
-     "name": "kyivindependent.com",
-     "url": "https://kyivindependent.com/ukraine-brings-home-502-pows-on-2nd-day-of-largest-prisoner-exchange-of-russias-war/"
-    },
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap"
+     "name": "newsroom.tiktok.com",
+     "url": "https://newsroom.tiktok.com/tiktoks-response-to-the-european-commissions-decision-about-our-dsa-obligations"
     }
    ],
    "officialSources": [],
-   "summary": "Russia and Ukraine exchanged 502 prisoners from each side on Wednesday at the Belarus-Ukraine border, bringing the two-day total to just over 2,000 (2,004), the biggest swap of the nearly five-year-old war (AP, BBC). U.S. envoys Steve Witkoff and Jared Kushner oversaw the exchange and called it a sign of progress in their peace efforts; Witkoff called it \"a pretty amazing day\" (AP, BBC). Boris Gryzlov, Russia's ambassador to Belarus, said the two sides plan to exchange another 700 soldiers before the end of the year; Ukraine's David Arakhamia said a preliminary agreement covers about 700 people (AP, Kyiv Independent). Kushner said 3,404 people would be exchanged overall, though that total has not been reached (BBC).\n\nWhy it matters to the U.S.: the swap was overseen by U.S. envoys as part of the American-led effort to end the war.",
+   "summary": "European Union regulators fined TikTok \u20ac1.91 billion ($2 billion) on Thursday, Dec. 17, the largest penalty ever issued under the Digital Services Act, over what they called addictive app design (AP, CNBC, BBC). The order directs TikTok to disable infinite scroll, autoplay, and night-time use for minors (AP, CNBC). TikTok vowed to appeal the decision (TikTok Newsroom, AP).\n\nWhy it matters to the U.S.: design changes ordered by European regulators often set global precedents for how social media platforms treat young users.",
    "briefing": {
     "quickFacts": [
-     "502 each on Wednesday; 1,002 returned to each side over two days (Kyiv Independent)",
-     "Next exchange: about 700, planned by year end (AP, Kyiv Independent)"
+     "Fine: \u20ac1.91 billion ($2 billion), the largest penalty ever under the Digital Services Act (AP, CNBC)",
+     "Ordered changes: disable infinite scroll, autoplay, and night-time use for minors (AP, CNBC)",
+     "TikTok says it will appeal the ruling (TikTok Newsroom)"
     ],
     "notYetConfirmed": [
-     "Kushner's figure of 3,404 people exchanged overall"
+     "Whether TikTok will apply any of the ordered design changes outside the European Union"
     ],
     "whatHappensNext": [
-     "A further exchange of about 700 before the end of 2026"
+     "TikTok is expected to file a formal appeal in European courts while regulators monitor compliance"
     ]
-   },
-   "whyItMattersToUS": "The swap was overseen by U.S. envoys Steve Witkoff and Jared Kushner as part of the American-led effort to end the war."
+   }
   },
   {
-   "id": "un-peacekeepers-killed-golan",
-   "region": "world",
-   "location": "Golan, southern Syria",
-   "headline": "Israeli shell kills 4 Nepalese United Nations peacekeepers in southern Syria",
+   "id": "us-healthcare-spending-5-7-trillion",
+   "region": "us",
+   "location": "Nationwide",
+   "headline": "U.S. healthcare spending hits $5.7 trillion, or $16,667 per person, outpacing the economy",
    "status": "sourced",
    "outlets": [
     {
-     "name": "BBC",
-     "url": "https://www.bbc.com/news/articles/c6j9mkke711no"
+     "name": "healthaffairs.org",
+     "url": "https://www.healthaffairs.org/doi/10.1377/hlthaff.2026.01637"
     },
     {
-     "name": "timesofisrael.com",
-     "url": "https://www.timesofisrael.com/errant-israeli-shell-hits-un-site-in-syria-idf-says-killing-4-nepalese-peacekeepers/"
+     "name": "stateline.org",
+     "url": "https://stateline.org/2026/12/16/national-healthcare-spending-in-2025-outpaced-economy-for-third-year-researchers-say/"
     }
    ],
    "officialSources": [
-    "https://news.un.org/en/story/2026/12/1169017"
+    "https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/nhe-fact-sheet"
    ],
-   "summary": "Four Nepalese peacekeepers with the United Nations Disengagement Observer Force were killed early Wednesday when an Israeli artillery shell struck their position in the Mount Hermon area of the Golan, in southern Syria (UN News, BBC). The United Nations says 10 other Nepalese peacekeepers were wounded; other counts differ (UN News, BBC, Times of Israel). The Israeli military said the shell, fired from a base about 10 kilometers away, was meant to fly over the post and land in an open area to the north, but deviated about 1.3 kilometers for reasons still unclear (Times of Israel). Israel called the strike inadvertent, expressed deep regret to Nepal, and opened an investigation (BBC, Times of Israel). Nepal's prime minister called the attack \"unacceptable,\" and Secretary-General Ant\u00f3nio Guterres expressed profound sorrow (BBC, UN News).\n\nWhy it matters to the U.S.: Israel is a close U.S. ally, and the United States helps fund United Nations peacekeeping.",
+   "summary": "The Centers for Medicare and Medicaid Services National Health Expenditure Fact Sheet shows U.S. healthcare spending rose 7.6% in 2025 to $5.7 trillion, or $16,667 per person, reaching 18.5% of the U.S. economy (CMS, Health Affairs, Stateline). Prescription drug spending jumped 10.2% to $523.8 billion, hospital spending grew 9.7% to $1.82 trillion, Medicaid rose 9.6% to $1.03 trillion, and Medicare increased 8.3% to $1.22 trillion (CMS).",
    "briefing": {
     "quickFacts": [
-     "4 Nepalese peacekeepers killed; 10 wounded, the United Nations says (UN News)",
-     "Shell deviated about 1.3 km from its target, the Israeli military says (Times of Israel)"
+     "2025 total U.S. healthcare spending: $5.7 trillion, up 7.6% ($16,667 per person; 18.5% of the economy) (CMS)",
+     "Prescription drugs: up 10.2% to $523.8 billion; hospitals: up 9.7% to $1.82 trillion (CMS)",
+     "Medicaid: up 9.6% to $1.03 trillion; Medicare: up 8.3% to $1.22 trillion (CMS)"
     ],
     "notYetConfirmed": [
-     "Why the shell deviated; the Israeli investigation is ongoing"
+     "Whether 2026 spending growth will slow as states and insurers adjust rates"
     ],
     "whatHappensNext": [
-     "Nepal has asked for a probe; the Israeli military's review continues"
+     "Federal and state lawmakers face mounting Medicaid and Medicare budget pressure heading into 2027 appropriations"
     ]
-   },
-   "whyItMattersToUS": "Israel is a close U.S. ally, and the United States helps fund United Nations peacekeeping."
+   }
+  },
+  {
+   "id": "chinese-connected-cars-ban-2042",
+   "region": "us",
+   "location": "Washington",
+   "headline": "Congress passes bill banning Chinese-linked connected cars and auto software until 2042",
+   "status": "sourced",
+   "outlets": [],
+   "officialSources": [
+    "https://www.congress.gov/bill/119th-congress/house-bill/8730/all-actions",
+    "https://clerk.house.gov/evs/2026/roll380"
+   ],
+   "summary": "Congress passed the bipartisan Connected Vehicle Security Act (H.R. 8730), clearing the House 405 to 7 and passing the Senate unanimously (Congress.gov, House Clerk). The bill heads to President Trump's desk and would ban connected vehicles and certain automotive software and hardware linked to China, Russia, Iran, or North Korea for 15 years through 2042 (Congress.gov).",
+   "briefing": {
+    "quickFacts": [
+     "House vote: 405 to 7, roll call 380 (House Clerk)",
+     "Senate: passed unanimously (Congress.gov)",
+     "Scope: 15-year ban through 2042 on connected vehicles and covered auto software/hardware linked to China, Russia, Iran, or North Korea (Congress.gov)"
+    ],
+    "notYetConfirmed": [
+     "The exact date President Trump will sign the bill"
+    ],
+    "whatHappensNext": [
+     "Once signed, federal agencies will enforce the restrictions across new model-year vehicles and covered software suppliers"
+    ]
+   }
+  },
+  {
+   "id": "iran-hits-eight-oil-tankers",
+   "region": "world",
+   "location": "Strait of Hormuz and Persian Gulf",
+   "headline": "Iran hits at least eight oil tankers in a single day across the Strait of Hormuz and Gulf",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/3fec1b0a85a0/world/iran-says-two-tankers-hit-mines-during-oil-transfers-part-new-hormuz-management-2026-12-17/"
+    },
+    {
+     "name": "arabnews.com",
+     "url": "https://www.arabnews.com/middle-east/iran-hits-at-least-eight-oil-tankers-in-a-day-sources-say-3016815"
+    },
+    {
+     "name": "gcaptain.com",
+     "url": "https://gcaptain.com/iran-hits-at-least-eight-oil-tankers-in-a-day/"
+    }
+   ],
+   "officialSources": [],
+   "summary": "Iran struck at least eight oil tankers in a single day across the Strait of Hormuz and the Persian Gulf, the highest one-day toll since the war began (Reuters, Arab News, gCaptain). Six vessels were carrying crude oil, with drone hits reported near Basra and damage off Fujairah (Reuters, Arab News). Iran's Revolutionary Guard said two tankers hit mines after switching off their transponders (Reuters).\n\nWhy it matters to the U.S.: attacks in the Strait of Hormuz threaten global crude oil shipments and energy prices.",
+   "briefing": {
+    "quickFacts": [
+     "At least eight oil tankers hit in one day, the highest single-day toll since the war began (Reuters, Arab News)",
+     "Six of the vessels were carrying crude oil, with hits near Basra and off Fujairah (Reuters, Arab News)",
+     "Iran's Revolutionary Guard says two tankers struck mines after turning off transponders (Reuters)"
+    ],
+    "notYetConfirmed": [
+     "Total casualties or the extent of any oil spill from the damaged vessels"
+    ],
+    "whatHappensNext": [
+     "Shipping insurers and naval coalitions are assessing transit risks through the Strait of Hormuz and Persian Gulf"
+    ]
+   }
   }
  ],
  "audio": {
-  "url": "https://github.com/ljis-dot/ljiindustries-site/releases/download/briefed-2026-12-17/Briefed-2026-12-17-full-twohost.mp3",
-  "durationSeconds": 161.593,
+  "url": "https://github.com/ljis-dot/ljiindustries-site/releases/download/briefed-2026-12-18/Briefed-2026-12-18-full-twohost.mp3",
+  "durationSeconds": 150.805,
   "aiVoices": true,
   "chapters": [
    {
     "storyId": null,
     "title": null,
     "start": 0.0,
-    "end": 4.27
+    "end": 4.382
    },
    {
-    "storyId": "epstein-files-veto",
-    "title": "Trump vetoes the Epstein files bill that passed the House 419 to 4, and an override vote is set for this morning",
-    "start": 4.27,
-    "end": 28.869
+    "storyId": "us-population-growth-record-low",
+    "title": "U.S. population growth slows to a record low 0.15% as net migration turns negative",
+    "start": 4.382,
+    "end": 34.755
    },
    {
-    "storyId": "ice-irs-tax-records-gao",
-    "title": "Government watchdog: immigration agency has no office in charge of protecting tax records on 47,000 people",
-    "start": 28.869,
-    "end": 53.969
+    "storyId": "epstein-veto-override",
+    "title": "Congress overrides Trump's Epstein files veto 415 to 5 in the House and 98 to 1 in the Senate",
+    "start": 34.755,
+    "end": 56.981
    },
    {
-    "storyId": "afghan-evacuee-vetting-oig",
-    "title": "Homeland Security watchdog: more than 740 referrals on Afghan evacuees sat unreviewed",
-    "start": 53.969,
-    "end": 82.909
+    "storyId": "eu-fines-tiktok-2-billion",
+    "title": "European Union fines TikTok $2 billion over addictive design and orders changes to infinite scroll",
+    "start": 56.981,
+    "end": 76.02
    },
    {
-    "storyId": "house-defense-bill-fails-third-time",
-    "title": "House rejects the $1.15 trillion defense bill a third time, 205 to 216",
-    "start": 82.909,
-    "end": 107.381
+    "storyId": "us-healthcare-spending-5-7-trillion",
+    "title": "U.S. healthcare spending hits $5.7 trillion, or $16,667 per person, outpacing the economy",
+    "start": 76.02,
+    "end": 100.806
    },
    {
-    "storyId": "russia-ukraine-prisoner-swap",
-    "title": "Russia and Ukraine finish the war's biggest prisoner swap, with just over 2,000 freed in two days",
-    "start": 107.381,
-    "end": 130.26
+    "storyId": "chinese-connected-cars-ban-2042",
+    "title": "Congress passes bill banning Chinese-linked connected cars and auto software until 2042",
+    "start": 100.806,
+    "end": 122.719
    },
    {
-    "storyId": "un-peacekeepers-killed-golan",
-    "title": "Israeli shell kills 4 Nepalese United Nations peacekeepers in southern Syria",
-    "start": 130.26,
-    "end": 153.153
+    "storyId": "iran-hits-eight-oil-tankers",
+    "title": "Iran hits at least eight oil tankers in a single day across the Strait of Hormuz and Gulf",
+    "start": 122.719,
+    "end": 142.699
    },
    {
     "storyId": null,
     "title": "Close",
-    "start": 153.153,
-    "end": 161.558
+    "start": 142.699,
+    "end": 150.764
    }
   ]
  },
  "video": {
-  "url": "/briefed/media/2026-12-17/Briefed-2026-12-17-web.mp4",
-  "durationSeconds": 161.558,
+  "url": "/briefed/media/2026-12-18/Briefed-2026-12-18-web.mp4",
+  "durationSeconds": 150.764,
   "aiVoices": true,
   "chapters": [
    {
     "storyId": null,
     "title": "Intro",
     "start": 0.0,
-    "end": 4.27
+    "end": 4.382
    },
    {
-    "storyId": "epstein-files-veto",
-    "title": "Trump vetoes the Epstein files bill that passed the House 419 to 4, and an override vote is set for this morning",
-    "start": 4.27,
-    "end": 28.869
+    "storyId": "us-population-growth-record-low",
+    "title": "U.S. population growth slows to a record low 0.15% as net migration turns negative",
+    "start": 4.382,
+    "end": 34.755
    },
    {
-    "storyId": "ice-irs-tax-records-gao",
-    "title": "Government watchdog: immigration agency has no office in charge of protecting tax records on 47,000 people",
-    "start": 28.869,
-    "end": 53.969
+    "storyId": "epstein-veto-override",
+    "title": "Congress overrides Trump's Epstein files veto 415 to 5 in the House and 98 to 1 in the Senate",
+    "start": 34.755,
+    "end": 56.981
    },
    {
-    "storyId": "afghan-evacuee-vetting-oig",
-    "title": "Homeland Security watchdog: more than 740 referrals on Afghan evacuees sat unreviewed",
-    "start": 53.969,
-    "end": 82.909
+    "storyId": "eu-fines-tiktok-2-billion",
+    "title": "European Union fines TikTok $2 billion over addictive design and orders changes to infinite scroll",
+    "start": 56.981,
+    "end": 76.02
    },
    {
-    "storyId": "house-defense-bill-fails-third-time",
-    "title": "House rejects the $1.15 trillion defense bill a third time, 205 to 216",
-    "start": 82.909,
-    "end": 107.381
+    "storyId": "us-healthcare-spending-5-7-trillion",
+    "title": "U.S. healthcare spending hits $5.7 trillion, or $16,667 per person, outpacing the economy",
+    "start": 76.02,
+    "end": 100.806
    },
    {
-    "storyId": "russia-ukraine-prisoner-swap",
-    "title": "Russia and Ukraine finish the war's biggest prisoner swap, with just over 2,000 freed in two days",
-    "start": 107.381,
-    "end": 130.26
+    "storyId": "chinese-connected-cars-ban-2042",
+    "title": "Congress passes bill banning Chinese-linked connected cars and auto software until 2042",
+    "start": 100.806,
+    "end": 122.719
    },
    {
-    "storyId": "un-peacekeepers-killed-golan",
-    "title": "Israeli shell kills 4 Nepalese United Nations peacekeepers in southern Syria",
-    "start": 130.26,
-    "end": 153.153
+    "storyId": "iran-hits-eight-oil-tankers",
+    "title": "Iran hits at least eight oil tankers in a single day across the Strait of Hormuz and Gulf",
+    "start": 122.719,
+    "end": 142.699
    },
    {
     "storyId": null,
     "title": "Close",
-    "start": 153.153,
-    "end": 161.558
+    "start": 142.699,
+    "end": 150.764
    }
   ],
-  "poster": "/briefed/media/2026-12-17/Briefed-2026-12-17-poster.jpg"
+  "poster": "/briefed/media/2026-12-18/Briefed-2026-12-18-poster.jpg"
  }
 }
