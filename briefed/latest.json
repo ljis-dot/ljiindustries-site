@@ -1,323 +1,307 @@
 {
  "schemaVersion": 1,
- "date": "2026-12-18",
- "generatedAt": "2026-12-18",
+ "date": "2026-12-19",
+ "generatedAt": "2026-12-19",
  "stories": [
   {
-   "id": "us-population-growth-record-low",
+   "id": "blue-state-energy-grants-restored",
    "region": "us",
-   "location": "Nationwide",
-   "headline": "U.S. population growth slows to a record low 0.15% as net migration turns negative",
+   "location": "California",
+   "headline": "Federal judge orders Energy Department to restore canceled blue-state energy grants",
    "status": "sourced",
    "outlets": [
     {
-     "name": "Associated Press",
-     "url": "https://apnews.com/article/census-immigration-migrant-population-trump-4d881d19441d48218e8a4be637051b55"
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/trump-administration/judge-orders-trump-administration-reinstate-grants-blue-states-rcna615437"
+    },
+    {
+     "name": "bostonglobe.com",
+     "url": "https://www.bostonglobe.com/2026/12/19/nation/trump-administration-restore-billions-grants-blue-states-judge/"
     }
    ],
-   "officialSources": [
-    "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html",
-    "https://www.census.gov/library/stories/2026/12/whats-driving-population.html"
-   ],
-   "summary": "U.S. Census Bureau Vintage 2026 estimates released Thursday, Dec. 17, show the U.S. population grew just 0.15% (507,881 people) to 342.3 million in the year ending July 2026, the slowest annual rate on record (U.S. Census Bureau, AP). Net international migration turned negative at minus 28,344 for the first time in 72 years, and 17 states plus the District of Columbia lost residents, the most since 1945 (U.S. Census Bureau, AP).",
+   "officialSources": [],
+   "summary": "U.S. District Judge Rita Lin issued a 32-page order on Friday, Dec. 18, directing the Energy Department to reinstate more than $1.2 billion in University of California grants that were part of over $7 billion (284 grants) terminated in October 2025 solely in states that voted against President Donald Trump in 2024 (NBC News, Boston Globe). The Energy Department acknowledged in July that the terminations were based solely on the political identity of each recipient's state, and Lin ruled that playing politics violates the Constitution's Equal Protection Clause (NBC News, Boston Globe).",
    "briefing": {
     "quickFacts": [
-     "Annual population growth: 0.15% (507,881 people) to 342.3 million in the year ending July 2026 (U.S. Census Bureau)",
-     "Net international migration: minus 28,344, the first negative figure in 72 years (U.S. Census Bureau)",
-     "17 states plus the District of Columbia lost population, the most since 1945 (U.S. Census Bureau)"
+     "University of California grants ordered reinstated: more than $1.2 billion (NBC News)",
+     "Broader pool canceled in October 2025: over $7 billion across 284 grants in states that voted against Trump in 2024 (NBC News, Boston Globe)",
+     "Ruling: 32-page order by U.S. District Judge Rita Lin finding political targeting unconstitutional under the Equal Protection Clause (NBC News)"
     ],
     "notYetConfirmed": [
-     "Whether net international migration will stay negative in the 2027 estimates"
+     "Whether the Energy Department will seek an emergency stay or appeal Judge Lin's order to the Ninth Circuit"
     ],
     "whatHappensNext": [
-     "State-by-state population shifts feed into federal funding formulas and the 2030 congressional apportionment count"
+     "The Energy Department faces court-ordered reinstatement of the affected University of California grants unless an appellate court pauses the ruling"
     ]
    }
   },
   {
-   "id": "epstein-veto-override",
+   "id": "luigi-mangione-sentenced-35-years",
    "region": "us",
-   "location": "Washington",
-   "headline": "Congress overrides Trump's Epstein files veto 415 to 5 in the House and 98 to 1 in the Senate",
+   "location": "New York, USA",
+   "headline": "Luigi Mangione sentenced to 35 years and 5 months in federal prison",
    "status": "sourced",
    "outlets": [
-    {
-     "name": "Associated Press",
-     "url": "https://apnews.com/article/epstein-files-trump-veto-congress-override-de06349c70ec020b657821abf48e9105"
-    },
-    {
-     "name": "Reuters",
-     "url": "https://www.reuters.com/5f374b32b07b/legal/government/congress-races-override-epstein-veto-unusual-rebuke-trump-2026-12-17/"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/blanche-says-justice-department-will-challenge-new-epstein-files-bill-in-court/"
-    }
-   ],
-   "officialSources": [
-    "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00316.htm"
-   ],
-   "summary": "Both chambers of Congress overrode President Trump's veto of the Epstein Files Transparency Act II (H.R. 185) on Thursday, Dec. 17, making the measure law and marking the first veto override of Trump's second term (U.S. Senate Roll Call 316, AP, Reuters). The House voted 415 to 5, and the Senate voted 98 to 1 (U.S. Senate Roll Call 316, AP). Attorney General Todd Blanche said the Justice Department may challenge parts of the law in court (CBS News).",
-   "briefing": {
-    "quickFacts": [
-     "House override vote: 415 to 5 on Dec. 17 (AP, Reuters)",
-     "Senate override vote: 98 to 1 on Dec. 17, roll call 316 (U.S. Senate)",
-     "First veto override of President Trump's second term (AP, Reuters)"
-    ],
-    "notYetConfirmed": [
-     "Which specific provisions of the law the Justice Department plans to challenge in court"
-    ],
-    "whatHappensNext": [
-     "Members of Congress, victims, and state prosecutors can seek expanded access to records and sue in federal court if documents are withheld"
-    ]
-   }
-  },
-  {
-   "id": "eu-fines-tiktok-2-billion",
-   "region": "world",
-   "location": "Brussels, Belgium",
-   "headline": "European Union fines TikTok $2 billion over addictive design and orders changes to infinite scroll",
-   "status": "sourced",
-   "outlets": [
-    {
-     "name": "Associated Press",
-     "url": "https://apnews.com/article/tiktok-fine-minors-children-social-media-8a224c67496fa130378b600b42e48e3f"
-    },
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html"
-    },
     {
      "name": "BBC",
-     "url": "https://www.bbc.com/news/articles/cqe8770kw60go"
+     "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo"
     },
     {
-     "name": "newsroom.tiktok.com",
-     "url": "https://newsroom.tiktok.com/tiktoks-response-to-the-european-commissions-decision-about-our-dsa-obligations"
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing"
     }
    ],
    "officialSources": [],
-   "summary": "European Union regulators fined TikTok \u20ac1.91 billion ($2 billion) on Thursday, Dec. 17, the largest penalty ever issued under the Digital Services Act, over what they called addictive app design (AP, CNBC, BBC). The order directs TikTok to disable infinite scroll, autoplay, and night-time use for minors (AP, CNBC). TikTok vowed to appeal the decision (TikTok Newsroom, AP).\n\nWhy it matters to the U.S.: design changes ordered by European regulators often set global precedents for how social media platforms treat young users.",
+   "summary": "U.S. District Judge Margaret Garnett sentenced 28-year-old Luigi Mangione on Friday, Dec. 18, to 35 years and 5 months in federal prison for stalking and fatally shooting UnitedHealthcare chief executive Brian Thompson on a Manhattan sidewalk in 2024 (BBC, The Guardian). Mangione pleaded guilty to federal stalking charges in August; federal prosecutors had requested a life sentence, and he still faces a separate New York state murder trial (BBC, The Guardian).",
    "briefing": {
     "quickFacts": [
-     "Fine: \u20ac1.91 billion ($2 billion), the largest penalty ever under the Digital Services Act (AP, CNBC)",
-     "Ordered changes: disable infinite scroll, autoplay, and night-time use for minors (AP, CNBC)",
-     "TikTok says it will appeal the ruling (TikTok Newsroom)"
+     "Federal sentence: 35 years and 5 months (425 months), handed down by U.S. District Judge Margaret Garnett (BBC, The Guardian)",
+     "Guilty plea: pleaded guilty in August 2026 to federal stalking charges in the 2024 killing of UnitedHealthcare chief executive Brian Thompson (BBC)",
+     "Prosecutors had asked for life in federal prison (The Guardian)"
     ],
     "notYetConfirmed": [
-     "Whether TikTok will apply any of the ordered design changes outside the European Union"
+     "The start date and outcome of Mangione's separate New York state murder trial"
     ],
     "whatHappensNext": [
-     "TikTok is expected to file a formal appeal in European courts while regulators monitor compliance"
+     "Mangione will be transferred to federal custody while proceedings continue in his pending New York state murder case"
     ]
    }
   },
   {
-   "id": "us-healthcare-spending-5-7-trillion",
-   "region": "us",
-   "location": "Nationwide",
-   "headline": "U.S. healthcare spending hits $5.7 trillion, or $16,667 per person, outpacing the economy",
-   "status": "sourced",
-   "outlets": [
-    {
-     "name": "healthaffairs.org",
-     "url": "https://www.healthaffairs.org/doi/10.1377/hlthaff.2026.01637"
-    },
-    {
-     "name": "stateline.org",
-     "url": "https://stateline.org/2026/12/16/national-healthcare-spending-in-2025-outpaced-economy-for-third-year-researchers-say/"
-    }
-   ],
-   "officialSources": [
-    "https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/nhe-fact-sheet"
-   ],
-   "summary": "The Centers for Medicare and Medicaid Services National Health Expenditure Fact Sheet shows U.S. healthcare spending rose 7.6% in 2025 to $5.7 trillion, or $16,667 per person, reaching 18.5% of the U.S. economy (CMS, Health Affairs, Stateline). Prescription drug spending jumped 10.2% to $523.8 billion, hospital spending grew 9.7% to $1.82 trillion, Medicaid rose 9.6% to $1.03 trillion, and Medicare increased 8.3% to $1.22 trillion (CMS).",
-   "briefing": {
-    "quickFacts": [
-     "2025 total U.S. healthcare spending: $5.7 trillion, up 7.6% ($16,667 per person; 18.5% of the economy) (CMS)",
-     "Prescription drugs: up 10.2% to $523.8 billion; hospitals: up 9.7% to $1.82 trillion (CMS)",
-     "Medicaid: up 9.6% to $1.03 trillion; Medicare: up 8.3% to $1.22 trillion (CMS)"
-    ],
-    "notYetConfirmed": [
-     "Whether 2026 spending growth will slow as states and insurers adjust rates"
-    ],
-    "whatHappensNext": [
-     "Federal and state lawmakers face mounting Medicaid and Medicare budget pressure heading into 2027 appropriations"
-    ]
-   }
-  },
-  {
-   "id": "chinese-connected-cars-ban-2042",
+   "id": "somali-refugees-deportation",
    "region": "us",
    "location": "Washington",
-   "headline": "Congress passes bill banning Chinese-linked connected cars and auto software until 2042",
+   "headline": "Marco Rubio clears way to deport thousands of Somali refugees without green cards",
    "status": "sourced",
-   "outlets": [],
-   "officialSources": [
-    "https://www.congress.gov/bill/119th-congress/house-bill/8730/all-actions",
-    "https://clerk.house.gov/evs/2026/roll380"
+   "outlets": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/minnesota/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/"
+    },
+    {
+     "name": "union-bulletin.com",
+     "url": "https://www.union-bulletin.com/news/national/ap-news-summary-at-4-00-a-m-est/article_2da3130e-cc10-587a-8445-400e53f18ee2.html"
+    }
    ],
-   "summary": "Congress passed the bipartisan Connected Vehicle Security Act (H.R. 8730), clearing the House 405 to 7 and passing the Senate unanimously (Congress.gov, House Clerk). The bill heads to President Trump's desk and would ban connected vehicles and certain automotive software and hardware linked to China, Russia, Iran, or North Korea for 15 years through 2042 (Congress.gov).",
+   "officialSources": [],
+   "summary": "Secretary of State Marco Rubio determined on Friday, Dec. 18, that Somali refugees in the United States who have not obtained lawful permanent residence present serious adverse foreign policy consequences, clearing the Department of Homeland Security to initiate removal proceedings (CBS Minnesota, Associated Press). The State Department noted that more than 150,000 Somalis have been admitted to the United States as refugees since 1991, and roughly 4,400 have not acquired green cards (CBS Minnesota, Associated Press).",
    "briefing": {
     "quickFacts": [
-     "House vote: 405 to 7, roll call 380 (House Clerk)",
-     "Senate: passed unanimously (Congress.gov)",
-     "Scope: 15-year ban through 2042 on connected vehicles and covered auto software/hardware linked to China, Russia, Iran, or North Korea (Congress.gov)"
+     "Determination issued Friday, Dec. 18, by Secretary of State Marco Rubio citing serious adverse foreign policy consequences (CBS Minnesota, Associated Press)",
+     "Potentially affected population: roughly 4,400 Somali refugees without green cards out of more than 150,000 admitted since 1991 (CBS Minnesota)",
+     "Enforcement authority: clears the Department of Homeland Security to begin removal proceedings (CBS Minnesota)"
     ],
     "notYetConfirmed": [
-     "The exact date President Trump will sign the bill"
+     "How quickly Homeland Security will initiate individual removal cases or whether federal courts will face legal challenges to the determination"
     ],
     "whatHappensNext": [
-     "Once signed, federal agencies will enforce the restrictions across new model-year vehicles and covered software suppliers"
+     "Homeland Security can begin issuing removal notices to Somali refugees who do not hold lawful permanent resident status"
     ]
    }
   },
   {
-   "id": "iran-hits-eight-oil-tankers",
-   "region": "world",
-   "location": "Strait of Hormuz and Persian Gulf",
-   "headline": "Iran hits at least eight oil tankers in a single day across the Strait of Hormuz and Gulf",
+   "id": "cash-for-clearance-scheme",
+   "region": "us",
+   "location": "Washington",
+   "headline": "Five charged in cash-for-clearance scheme selling over 1,000 U.S. security clearances",
    "status": "sourced",
    "outlets": [
     {
-     "name": "Reuters",
-     "url": "https://www.reuters.com/3fec1b0a85a0/world/iran-says-two-tankers-hit-mines-during-oil-transfers-part-new-hormuz-management-2026-12-17/"
+     "name": "news.clearancejobs.com",
+     "url": "https://news.clearancejobs.com/2026/12/17/cash-for-clearance-scheme-30-day-self-reporting-window-active/"
+    }
+   ],
+   "officialSources": [
+    "https://oig.justice.gov/sites/default/files/2026-12/12-17-2026_0.pdf",
+    "https://www.justice.gov/usao-dc/report-fraudulent-security-clearance"
+   ],
+   "summary": "Federal prosecutors announced criminal charges on Dec. 17 against five individuals accused of running a years-long cash-for-clearance scheme that sold sponsorships for Secret and Top Secret security clearances for about $3,000 using fabricated employment records (Justice Inspector General, U.S. Attorney District of Columbia, ClearanceJobs). Investigators allege more than 1,000 people enrolled in the scheme and hundreds gained access to classified material; U.S. Attorney Jeanine Pirro opened a 30-day window for participants to self-report to the Federal Bureau of Investigation (U.S. Attorney District of Columbia, ClearanceJobs).",
+   "briefing": {
+    "quickFacts": [
+     "Five defendants arrested Dec. 17, 2026, on federal criminal charges (Justice Inspector General, U.S. Attorney District of Columbia)",
+     "Scale: more than 1,000 people allegedly enrolled at about $3,000 each, with hundreds gaining access to classified material (Justice Inspector General, ClearanceJobs)",
+     "Self-reporting window: 30 days for buyers to report themselves to the Federal Bureau of Investigation (U.S. Attorney District of Columbia)"
+    ],
+    "notYetConfirmed": [
+     "How many clearance holders will come forward during the 30-day window or whether any classified material was compromised by foreign actors"
+    ],
+    "whatHappensNext": [
+     "The 30-day self-reporting window runs through mid-January 2027 as federal agencies review affected clearances and prosecute the five charged defendants"
+    ]
+   }
+  },
+  {
+   "id": "south-korea-texas-ai-power-plant",
+   "region": "world",
+   "location": "Texas, USA",
+   "headline": "South Korea approves $7.6 billion payment for massive Texas AI power plant",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "en.yna.co.kr",
+     "url": "https://en.yna.co.kr/view/AEN20261218006151320"
+    }
+   ],
+   "officialSources": [
+    "https://www.whitehouse.gov/releases/2026/12/america-first-at-work-president-trump-fortified-american-energy-dominance-and-revived-american-manufacturing-with-u-s-korea-deals/?query-11-page=15"
+   ],
+   "summary": "South Korea's Ministry of Finance and Economy approved a second payment of $7.6 billion on Friday, Dec. 18, for Project Star, a $22.3 billion, 6,472-megawatt gas-fired combined-cycle power plant in Texas designed to power artificial intelligence data centers (Yonhap, White House). The payment follows an initial $2.4 billion transfer earlier this year under Seoul's U.S. investment initiative and was approved ahead of South Korean President Lee Jae Myung's meeting with President Donald Trump at Mar-a-Lago (Yonhap, White House).",
+   "briefing": {
+    "quickFacts": [
+     "Second payment approved Dec. 18: $7.6 billion, due by Tuesday's deadline, after an initial $2.4 billion transfer earlier in 2026 (Yonhap)",
+     "Project Star scale: $22.3 billion total cost and 6,472 megawatts of gas-fired generation capacity for Texas AI data centers (Yonhap)",
+     "Diplomatic context: approved ahead of President Lee Jae Myung's Mar-a-Lago meeting with President Trump (White House)"
+    ],
+    "notYetConfirmed": [
+     "The exact construction timeline and commercial operation date for the 6,472-megawatt Texas facility"
+    ],
+    "whatHappensNext": [
+     "South Korea is scheduled to complete the $7.6 billion transfer by Tuesday as Project Star advances under the bilateral investment framework"
+    ]
+   }
+  },
+  {
+   "id": "israel-weapons-sale-bypasses-congress",
+   "region": "world",
+   "location": "Washington",
+   "headline": "State Department bypasses Congress on $6 billion to $7 billion weapons sale to Israel",
+   "status": "reported-only",
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel"
     },
     {
-     "name": "arabnews.com",
-     "url": "https://www.arabnews.com/middle-east/iran-hits-at-least-eight-oil-tankers-in-a-day-sources-say-3016815"
-    },
-    {
-     "name": "gcaptain.com",
-     "url": "https://gcaptain.com/iran-hits-at-least-eight-oil-tankers-in-a-day/"
+     "name": "washingtonexaminer.com",
+     "url": "https://www.washingtonexaminer.com/policy/foreign-policy/4840422/state-department-sidesteps-congress-approval-weapons-sale-israel/"
     }
    ],
    "officialSources": [],
-   "summary": "Iran struck at least eight oil tankers in a single day across the Strait of Hormuz and the Persian Gulf, the highest one-day toll since the war began (Reuters, Arab News, gCaptain). Six vessels were carrying crude oil, with drone hits reported near Basra and damage off Fujairah (Reuters, Arab News). Iran's Revolutionary Guard said two tankers hit mines after switching off their transponders (Reuters).\n\nWhy it matters to the U.S.: attacks in the Strait of Hormuz threaten global crude oil shipments and energy prices.",
+   "summary": "The State Department notified Congress on Friday, Dec. 18, that it is bypassing standard congressional review to advance a major arms sale to Israel as lawmakers prepare to adjourn for the holidays, according to the New York Times citing government documents and a statement from Senator Jeanne Shaheen (Al Jazeera, Washington Examiner). The Times reports nearly $7 billion in Israeli weapons packages \u2014 including heavy bombs, guided munitions, and missile interceptors \u2014 within a broader $7.8 billion set of transfers, while Shaheen, the top Democrat on the Senate Foreign Relations Committee, condemned bypassing review on $6 billion in offensive weapons (Al Jazeera, Washington Examiner).",
    "briefing": {
     "quickFacts": [
-     "At least eight oil tankers hit in one day, the highest single-day toll since the war began (Reuters, Arab News)",
-     "Six of the vessels were carrying crude oil, with hits near Basra and off Fujairah (Reuters, Arab News)",
-     "Iran's Revolutionary Guard says two tankers struck mines after turning off transponders (Reuters)"
+     "Reported package value: nearly $7 billion in total weapons for Israel cited by the New York Times; $6 billion in offensive weapons cited by Senator Jeanne Shaheen (Al Jazeera, Washington Examiner)",
+     "Reported items: tens of thousands of 2,000-pound bombs, bunker-penetrating warheads, guided munitions, and missile defense interceptors (Washington Examiner)",
+     "Timing: notified Friday as Congress prepares to adjourn for the year-end recess (Al Jazeera, Washington Examiner)"
     ],
     "notYetConfirmed": [
-     "Total casualties or the extent of any oil spill from the damaged vessels"
+     "Whether lawmakers will introduce disapproval resolutions when Congress reconvenes or when deliveries will begin"
     ],
     "whatHappensNext": [
-     "Shipping insurers and naval coalitions are assessing transit risks through the Strait of Hormuz and Persian Gulf"
+     "The State Department plans to proceed with the transfers while Democratic lawmakers on the Senate Foreign Relations Committee press for formal review"
     ]
    }
   }
  ],
  "audio": {
-  "url": "https://github.com/ljis-dot/ljiindustries-site/releases/download/briefed-2026-12-18/Briefed-2026-12-18-full-twohost.mp3",
-  "durationSeconds": 150.805,
+  "url": "https://github.com/ljis-dot/ljiindustries-site/releases/download/briefed-2026-12-19/Briefed-2026-12-19-full-twohost.mp3",
+  "durationSeconds": 154.906,
   "aiVoices": true,
   "chapters": [
    {
     "storyId": null,
     "title": null,
     "start": 0.0,
-    "end": 4.382
+    "end": 4.295
    },
    {
-    "storyId": "us-population-growth-record-low",
-    "title": "U.S. population growth slows to a record low 0.15% as net migration turns negative",
-    "start": 4.382,
-    "end": 34.755
+    "storyId": "blue-state-energy-grants-restored",
+    "title": "Federal judge orders Energy Department to restore canceled blue-state energy grants",
+    "start": 4.295,
+    "end": 28.581
    },
    {
-    "storyId": "epstein-veto-override",
-    "title": "Congress overrides Trump's Epstein files veto 415 to 5 in the House and 98 to 1 in the Senate",
-    "start": 34.755,
-    "end": 56.981
+    "storyId": "luigi-mangione-sentenced-35-years",
+    "title": "Luigi Mangione sentenced to 35 years and 5 months in federal prison",
+    "start": 28.581,
+    "end": 51.16
    },
    {
-    "storyId": "eu-fines-tiktok-2-billion",
-    "title": "European Union fines TikTok $2 billion over addictive design and orders changes to infinite scroll",
-    "start": 56.981,
-    "end": 76.02
+    "storyId": "somali-refugees-deportation",
+    "title": "Marco Rubio clears way to deport thousands of Somali refugees without green cards",
+    "start": 51.16,
+    "end": 74.039
    },
    {
-    "storyId": "us-healthcare-spending-5-7-trillion",
-    "title": "U.S. healthcare spending hits $5.7 trillion, or $16,667 per person, outpacing the economy",
-    "start": 76.02,
-    "end": 100.806
+    "storyId": "cash-for-clearance-scheme",
+    "title": "Five charged in cash-for-clearance scheme selling over 1,000 U.S. security clearances",
+    "start": 74.039,
+    "end": 100.105
    },
    {
-    "storyId": "chinese-connected-cars-ban-2042",
-    "title": "Congress passes bill banning Chinese-linked connected cars and auto software until 2042",
-    "start": 100.806,
-    "end": 122.719
+    "storyId": "south-korea-texas-ai-power-plant",
+    "title": "South Korea approves $7.6 billion payment for massive Texas AI power plant",
+    "start": 100.105,
+    "end": 123.925
    },
    {
-    "storyId": "iran-hits-eight-oil-tankers",
-    "title": "Iran hits at least eight oil tankers in a single day across the Strait of Hormuz and Gulf",
-    "start": 122.719,
-    "end": 142.699
+    "storyId": "israel-weapons-sale-bypasses-congress",
+    "title": "State Department bypasses Congress on $6 billion to $7 billion weapons sale to Israel",
+    "start": 123.925,
+    "end": 146.804
    },
    {
     "storyId": null,
     "title": "Close",
-    "start": 142.699,
-    "end": 150.764
+    "start": 146.804,
+    "end": 154.87
    }
   ]
  },
  "video": {
-  "url": "/briefed/media/2026-12-18/Briefed-2026-12-18-web.mp4",
-  "durationSeconds": 150.764,
+  "url": "/briefed/media/2026-12-19/Briefed-2026-12-19-web.mp4",
+  "durationSeconds": 154.87,
   "aiVoices": true,
   "chapters": [
    {
     "storyId": null,
     "title": "Intro",
     "start": 0.0,
-    "end": 4.382
+    "end": 4.295
    },
    {
-    "storyId": "us-population-growth-record-low",
-    "title": "U.S. population growth slows to a record low 0.15% as net migration turns negative",
-    "start": 4.382,
-    "end": 34.755
+    "storyId": "blue-state-energy-grants-restored",
+    "title": "Federal judge orders Energy Department to restore canceled blue-state energy grants",
+    "start": 4.295,
+    "end": 28.581
    },
    {
-    "storyId": "epstein-veto-override",
-    "title": "Congress overrides Trump's Epstein files veto 415 to 5 in the House and 98 to 1 in the Senate",
-    "start": 34.755,
-    "end": 56.981
+    "storyId": "luigi-mangione-sentenced-35-years",
+    "title": "Luigi Mangione sentenced to 35 years and 5 months in federal prison",
+    "start": 28.581,
+    "end": 51.16
    },
    {
-    "storyId": "eu-fines-tiktok-2-billion",
-    "title": "European Union fines TikTok $2 billion over addictive design and orders changes to infinite scroll",
-    "start": 56.981,
-    "end": 76.02
+    "storyId": "somali-refugees-deportation",
+    "title": "Marco Rubio clears way to deport thousands of Somali refugees without green cards",
+    "start": 51.16,
+    "end": 74.039
    },
    {
-    "storyId": "us-healthcare-spending-5-7-trillion",
-    "title": "U.S. healthcare spending hits $5.7 trillion, or $16,667 per person, outpacing the economy",
-    "start": 76.02,
-    "end": 100.806
+    "storyId": "cash-for-clearance-scheme",
+    "title": "Five charged in cash-for-clearance scheme selling over 1,000 U.S. security clearances",
+    "start": 74.039,
+    "end": 100.105
    },
    {
-    "storyId": "chinese-connected-cars-ban-2042",
-    "title": "Congress passes bill banning Chinese-linked connected cars and auto software until 2042",
-    "start": 100.806,
-    "end": 122.719
+    "storyId": "south-korea-texas-ai-power-plant",
+    "title": "South Korea approves $7.6 billion payment for massive Texas AI power plant",
+    "start": 100.105,
+    "end": 123.925
    },
    {
-    "storyId": "iran-hits-eight-oil-tankers",
-    "title": "Iran hits at least eight oil tankers in a single day across the Strait of Hormuz and Gulf",
-    "start": 122.719,
-    "end": 142.699
+    "storyId": "israel-weapons-sale-bypasses-congress",
+    "title": "State Department bypasses Congress on $6 billion to $7 billion weapons sale to Israel",
+    "start": 123.925,
+    "end": 146.804
    },
    {
     "storyId": null,
     "title": "Close",
-    "start": 142.699,
-    "end": 150.764
+    "start": 146.804,
+    "end": 154.87
    }
   ],
-  "poster": "/briefed/media/2026-12-18/Briefed-2026-12-18-poster.jpg"
+  "poster": "/briefed/media/2026-12-19/Briefed-2026-12-19-poster.jpg"
  }
 }
