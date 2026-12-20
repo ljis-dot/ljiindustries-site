@@ -1,307 +1,251 @@
 {
  "schemaVersion": 1,
- "date": "2026-12-19",
- "generatedAt": "2026-12-19",
+ "date": "2026-12-20",
+ "generatedAt": "2026-12-20",
  "stories": [
   {
-   "id": "blue-state-energy-grants-restored",
+   "id": "tariff-refunds-smaller-importers",
    "region": "us",
-   "location": "California",
-   "headline": "Federal judge orders Energy Department to restore canceled blue-state energy grants",
+   "location": "New York",
+   "headline": "Federal judge orders U.S. to open up to $30 billion in tariff refunds to smaller importers",
    "status": "sourced",
    "outlets": [
     {
-     "name": "NBC News",
-     "url": "https://www.nbcnews.com/politics/trump-administration/judge-orders-trump-administration-reinstate-grants-blue-states-rcna615437"
-    },
-    {
-     "name": "bostonglobe.com",
-     "url": "https://www.bostonglobe.com/2026/12/19/nation/trump-administration-restore-billions-grants-blue-states-judge/"
+     "name": "business-standard.com",
+     "url": "https://www.business-standard.com/world-news/us-govt-agrees-to-extend-trump-tariff-refunds-for-smaller-importers-126122000123_1.html"
     }
    ],
    "officialSources": [],
-   "summary": "U.S. District Judge Rita Lin issued a 32-page order on Friday, Dec. 18, directing the Energy Department to reinstate more than $1.2 billion in University of California grants that were part of over $7 billion (284 grants) terminated in October 2025 solely in states that voted against President Donald Trump in 2024 (NBC News, Boston Globe). The Energy Department acknowledged in July that the terminations were based solely on the political identity of each recipient's state, and Lin ruled that playing politics violates the Constitution's Equal Protection Clause (NBC News, Boston Globe).",
+   "summary": "U.S. Court of International Trade Judge Richard Eaton in Manhattan ordered the federal government to update its electronic refund system within 60 days so smaller importers can claim reimbursements for tariffs the U.S. Supreme Court ruled illegal under emergency powers (Reuters, Business Standard). The Trump administration agreed on Friday to expand refunds to smaller companies that had been excluded from earlier payouts; customs officials reported as of November 24 that they had already returned $138 billion of an estimated $166 billion collected, mostly to large firms (Reuters, Business Standard).",
    "briefing": {
     "quickFacts": [
-     "University of California grants ordered reinstated: more than $1.2 billion (NBC News)",
-     "Broader pool canceled in October 2025: over $7 billion across 284 grants in states that voted against Trump in 2024 (NBC News, Boston Globe)",
-     "Ruling: 32-page order by U.S. District Judge Rita Lin finding political targeting unconstitutional under the Equal Protection Clause (NBC News)"
+     "Potential refunds opened to smaller importers: up to $30 billion (Reuters, Business Standard)",
+     "Deadline to update the electronic refund system: 60 days, ordered by Judge Richard Eaton (Reuters, Business Standard)",
+     "Already returned as of November 24: $138 billion of an estimated $166 billion in illegally collected tariffs (Reuters, Business Standard)"
     ],
     "notYetConfirmed": [
-     "Whether the Energy Department will seek an emergency stay or appeal Judge Lin's order to the Ninth Circuit"
+     "Whether the government will appeal Judge Eaton's earlier ruling allowing importers who did not file individual lawsuits to seek refunds"
     ],
     "whatHappensNext": [
-     "The Energy Department faces court-ordered reinstatement of the affected University of California grants unless an appellate court pauses the ruling"
+     "Customs officials have 60 days to update the electronic portal, and Judge Eaton indicated he is not inclined to delay implementation during any appeal"
     ]
    }
   },
   {
-   "id": "luigi-mangione-sentenced-35-years",
+   "id": "bipartisan-health-care-package",
    "region": "us",
-   "location": "New York, USA",
-   "headline": "Luigi Mangione sentenced to 35 years and 5 months in federal prison",
+   "location": "Washington, D.C.",
+   "headline": "Senate passes bipartisan health care package on price transparency and drug middlemen",
    "status": "sourced",
    "outlets": [
     {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo"
+     "name": "The Hill",
+     "url": "https://thehill.com/policy/healthcare/6282542-senate-passes-bipartisan-health-act/"
     },
     {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing"
+     "name": "USA Today",
+     "url": "https://www.usatoday.com/story/news/politics/2026/12/20/senate-final-sprint-college-sports-health-care/93315634007/"
     }
    ],
    "officialSources": [],
-   "summary": "U.S. District Judge Margaret Garnett sentenced 28-year-old Luigi Mangione on Friday, Dec. 18, to 35 years and 5 months in federal prison for stalking and fatally shooting UnitedHealthcare chief executive Brian Thompson on a Manhattan sidewalk in 2024 (BBC, The Guardian). Mangione pleaded guilty to federal stalking charges in August; federal prosecutors had requested a life sentence, and he still faces a separate New York state murder trial (BBC, The Guardian).",
+   "summary": "Early Sunday morning, the Senate passed the Health Care Extenders and Improvement Act by voice vote, matching the version approved by the House on Monday and sending the bipartisan bill to President Donald Trump's desk (The Hill, USA Today). The legislation writes hospital and insurer price transparency regulations into law, requires electronic prior authorization, reforms how pharmacy benefit managers are paid, funds community health centers and rural hospitals, and boosts Medicare physician payments through 2027 (The Hill, USA Today).",
    "briefing": {
     "quickFacts": [
-     "Federal sentence: 35 years and 5 months (425 months), handed down by U.S. District Judge Margaret Garnett (BBC, The Guardian)",
-     "Guilty plea: pleaded guilty in August 2026 to federal stalking charges in the 2024 killing of UnitedHealthcare chief executive Brian Thompson (BBC)",
-     "Prosecutors had asked for life in federal prison (The Guardian)"
+     "Passage: approved early Sunday by Senate voice vote after clearing the House on Monday (The Hill, USA Today)",
+     "Core provisions: codifies hospital and insurer price transparency rules, requires electronic prior authorization, and reforms pharmacy benefit manager payments (The Hill)",
+     "Additional funding: supports community health centers and rural hospitals and boosts Medicare doctor payments through 2027 (The Hill)"
     ],
     "notYetConfirmed": [
-     "The start date and outcome of Mangione's separate New York state murder trial"
+     "The exact date President Trump will sign the legislation into law"
     ],
     "whatHappensNext": [
-     "Mangione will be transferred to federal custody while proceedings continue in his pending New York state murder case"
+     "The measure heads to President Trump's desk for signature before federal agencies begin implementing the new transparency and payment rules"
     ]
    }
   },
   {
-   "id": "somali-refugees-deportation",
+   "id": "soldier-convicted-maduro-bets",
    "region": "us",
-   "location": "Washington",
-   "headline": "Marco Rubio clears way to deport thousands of Somali refugees without green cards",
+   "location": "New York",
+   "headline": "Army Special Forces soldier convicted of wire fraud over $400,000 Maduro-raid bets",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/soldier-polymarket-bets-maduro-raid-convicted-wire-fraud/story?id=139022648"
+    }
+   ],
+   "officialSources": [],
+   "summary": "A Manhattan federal jury on Friday convicted U.S. Army Special Forces Master Sergeant Gannon Ken Van Dyke of wire fraud in the first insider trading trial involving prediction markets (ABC News). Prosecutors accused Van Dyke of using inside information ahead of the January 3 raid that captured Venezuelan leader Nicolas Maduro to win $400,000 on Polymarket; jurors acquitted him on four other counts, including misusing classified information for personal gain (ABC News).",
+   "briefing": {
+    "quickFacts": [
+     "Conviction: guilty of wire fraud, which carries a maximum statutory sentence of up to 20 years in federal prison (ABC News)",
+     "Acquittals: found not guilty on four of five counts, including unlawful use of confidential government information (ABC News)",
+     "Winnings at issue: $400,000 won on Polymarket ahead of the January 3 operation that ousted Nicolas Maduro (ABC News)"
+    ],
+    "notYetConfirmed": [
+     "The sentencing date and whether the defense will appeal after questioning the restarted jury deliberations"
+    ],
+    "whatHappensNext": [
+     "U.S. District Judge Margaret Garnett will oversee post-trial motions and schedule sentencing in Manhattan federal court"
+    ]
+   }
+  },
+  {
+   "id": "medicare-94b-watchdog-report",
+   "region": "us",
+   "location": "Washington, D.C.",
+   "headline": "Government watchdog finds $94 billion in Medicare doctor payments rely on potentially biased estimates",
+   "status": "sourced",
+   "outlets": [],
+   "officialSources": [
+    "https://www.gao.gov/products/gao-27-108512"
+   ],
+   "summary": "In a report released Friday, December 18, the Government Accountability Office found that Medicare and its beneficiaries paid more than 10,000 clinicians $94 billion in 2024 using resource estimates that may be biased and lack sufficient public documentation (Government Accountability Office). Federal health officials relied on recommendations from an American Medical Association specialty panel for 70 of 89 services reviewed in 2024, and the watchdog warned that inaccurate values can create distorted incentives for providers to overprovide or underprovide care (Government Accountability Office).",
+   "briefing": {
+    "quickFacts": [
+     "Total 2024 spending flagged: $94 billion paid by Medicare and beneficiaries across more than 10,000 clinicians (Government Accountability Office)",
+     "Reliance on outside panel: federal health officials used American Medical Association specialty panel recommendations for 70 of 89 reviewed services in 2024 (Government Accountability Office)",
+     "Core concern: potential conflicts of interest in resource estimates and limited public documentation of how payment values are set (Government Accountability Office)"
+    ],
+    "notYetConfirmed": [
+     "Whether federal health officials will adopt the watchdog's remaining unimplemented recommendations from its prior review"
+    ],
+    "whatHappensNext": [
+     "Federal health officials face renewed oversight to document how clinician service values are set and address potential bias in Medicare physician payment rates"
+    ]
+   }
+  },
+  {
+   "id": "romania-russia-black-sea-drones",
+   "region": "world",
+   "location": "Black Sea",
+   "headline": "Romania accuses Russia of Black Sea drone attacks on three cargo ships",
    "status": "sourced",
    "outlets": [
     {
      "name": "CBS News",
-     "url": "https://www.cbsnews.com/minnesota/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/"
+     "url": "https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/"
     },
     {
-     "name": "union-bulletin.com",
-     "url": "https://www.union-bulletin.com/news/national/ap-news-summary-at-4-00-a-m-est/article_2da3130e-cc10-587a-8445-400e53f18ee2.html"
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo"
     }
    ],
    "officialSources": [],
-   "summary": "Secretary of State Marco Rubio determined on Friday, Dec. 18, that Somali refugees in the United States who have not obtained lawful permanent residence present serious adverse foreign policy consequences, clearing the Department of Homeland Security to initiate removal proceedings (CBS Minnesota, Associated Press). The State Department noted that more than 150,000 Somalis have been admitted to the United States as refugees since 1991, and roughly 4,400 have not acquired green cards (CBS Minnesota, Associated Press).",
+   "summary": "Romanian President Nicusor Dan said Saturday that Russian drones launched from Crimea struck three commercial cargo ships in Romanian Black Sea waters on Friday, and Romania's Defense Ministry reported that Romanian fighter jets shot down a drone that entered allied airspace over the Black Sea on Saturday afternoon (CBS News, Associated Press, BBC). Eighteen commercial vessels have been struck in the region recently, and the Turkish captain of the most damaged ship was reported missing; Russia denies targeting merchant shipping in the grain export corridor (CBS News, Associated Press, BBC).",
    "briefing": {
     "quickFacts": [
-     "Determination issued Friday, Dec. 18, by Secretary of State Marco Rubio citing serious adverse foreign policy consequences (CBS Minnesota, Associated Press)",
-     "Potentially affected population: roughly 4,400 Somali refugees without green cards out of more than 150,000 admitted since 1991 (CBS Minnesota)",
-     "Enforcement authority: clears the Department of Homeland Security to begin removal proceedings (CBS Minnesota)"
+     "Friday strikes: three commercial cargo ships hit by drones in Romanian Black Sea waters (CBS News, Associated Press, BBC)",
+     "Saturday interception: Romanian fighter jets shot down a drone entering allied airspace over the Black Sea (CBS News, Associated Press)",
+     "Broader toll: 18 commercial ships have been struck recently in the western Black Sea corridor, which Russia denies targeting (BBC)"
     ],
     "notYetConfirmed": [
-     "How quickly Homeland Security will initiate individual removal cases or whether federal courts will face legal challenges to the determination"
+     "The fate of the missing Turkish captain of the damaged cargo vessel Oris Sofi, and whether allied members will announce new maritime patrols"
     ],
     "whatHappensNext": [
-     "Homeland Security can begin issuing removal notices to Somali refugees who do not hold lawful permanent resident status"
-    ]
-   }
-  },
-  {
-   "id": "cash-for-clearance-scheme",
-   "region": "us",
-   "location": "Washington",
-   "headline": "Five charged in cash-for-clearance scheme selling over 1,000 U.S. security clearances",
-   "status": "sourced",
-   "outlets": [
-    {
-     "name": "news.clearancejobs.com",
-     "url": "https://news.clearancejobs.com/2026/12/17/cash-for-clearance-scheme-30-day-self-reporting-window-active/"
-    }
-   ],
-   "officialSources": [
-    "https://oig.justice.gov/sites/default/files/2026-12/12-17-2026_0.pdf",
-    "https://www.justice.gov/usao-dc/report-fraudulent-security-clearance"
-   ],
-   "summary": "Federal prosecutors announced criminal charges on Dec. 17 against five individuals accused of running a years-long cash-for-clearance scheme that sold sponsorships for Secret and Top Secret security clearances for about $3,000 using fabricated employment records (Justice Inspector General, U.S. Attorney District of Columbia, ClearanceJobs). Investigators allege more than 1,000 people enrolled in the scheme and hundreds gained access to classified material; U.S. Attorney Jeanine Pirro opened a 30-day window for participants to self-report to the Federal Bureau of Investigation (U.S. Attorney District of Columbia, ClearanceJobs).",
-   "briefing": {
-    "quickFacts": [
-     "Five defendants arrested Dec. 17, 2026, on federal criminal charges (Justice Inspector General, U.S. Attorney District of Columbia)",
-     "Scale: more than 1,000 people allegedly enrolled at about $3,000 each, with hundreds gaining access to classified material (Justice Inspector General, ClearanceJobs)",
-     "Self-reporting window: 30 days for buyers to report themselves to the Federal Bureau of Investigation (U.S. Attorney District of Columbia)"
-    ],
-    "notYetConfirmed": [
-     "How many clearance holders will come forward during the 30-day window or whether any classified material was compromised by foreign actors"
-    ],
-    "whatHappensNext": [
-     "The 30-day self-reporting window runs through mid-January 2027 as federal agencies review affected clearances and prosecute the five charged defendants"
-    ]
-   }
-  },
-  {
-   "id": "south-korea-texas-ai-power-plant",
-   "region": "world",
-   "location": "Texas, USA",
-   "headline": "South Korea approves $7.6 billion payment for massive Texas AI power plant",
-   "status": "sourced",
-   "outlets": [
-    {
-     "name": "en.yna.co.kr",
-     "url": "https://en.yna.co.kr/view/AEN20261218006151320"
-    }
-   ],
-   "officialSources": [
-    "https://www.whitehouse.gov/releases/2026/12/america-first-at-work-president-trump-fortified-american-energy-dominance-and-revived-american-manufacturing-with-u-s-korea-deals/?query-11-page=15"
-   ],
-   "summary": "South Korea's Ministry of Finance and Economy approved a second payment of $7.6 billion on Friday, Dec. 18, for Project Star, a $22.3 billion, 6,472-megawatt gas-fired combined-cycle power plant in Texas designed to power artificial intelligence data centers (Yonhap, White House). The payment follows an initial $2.4 billion transfer earlier this year under Seoul's U.S. investment initiative and was approved ahead of South Korean President Lee Jae Myung's meeting with President Donald Trump at Mar-a-Lago (Yonhap, White House).",
-   "briefing": {
-    "quickFacts": [
-     "Second payment approved Dec. 18: $7.6 billion, due by Tuesday's deadline, after an initial $2.4 billion transfer earlier in 2026 (Yonhap)",
-     "Project Star scale: $22.3 billion total cost and 6,472 megawatts of gas-fired generation capacity for Texas AI data centers (Yonhap)",
-     "Diplomatic context: approved ahead of President Lee Jae Myung's Mar-a-Lago meeting with President Trump (White House)"
-    ],
-    "notYetConfirmed": [
-     "The exact construction timeline and commercial operation date for the 6,472-megawatt Texas facility"
-    ],
-    "whatHappensNext": [
-     "South Korea is scheduled to complete the $7.6 billion transfer by Tuesday as Project Star advances under the bilateral investment framework"
-    ]
-   }
-  },
-  {
-   "id": "israel-weapons-sale-bypasses-congress",
-   "region": "world",
-   "location": "Washington",
-   "headline": "State Department bypasses Congress on $6 billion to $7 billion weapons sale to Israel",
-   "status": "reported-only",
-   "outlets": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel"
-    },
-    {
-     "name": "washingtonexaminer.com",
-     "url": "https://www.washingtonexaminer.com/policy/foreign-policy/4840422/state-department-sidesteps-congress-approval-weapons-sale-israel/"
-    }
-   ],
-   "officialSources": [],
-   "summary": "The State Department notified Congress on Friday, Dec. 18, that it is bypassing standard congressional review to advance a major arms sale to Israel as lawmakers prepare to adjourn for the holidays, according to the New York Times citing government documents and a statement from Senator Jeanne Shaheen (Al Jazeera, Washington Examiner). The Times reports nearly $7 billion in Israeli weapons packages \u2014 including heavy bombs, guided munitions, and missile interceptors \u2014 within a broader $7.8 billion set of transfers, while Shaheen, the top Democrat on the Senate Foreign Relations Committee, condemned bypassing review on $6 billion in offensive weapons (Al Jazeera, Washington Examiner).",
-   "briefing": {
-    "quickFacts": [
-     "Reported package value: nearly $7 billion in total weapons for Israel cited by the New York Times; $6 billion in offensive weapons cited by Senator Jeanne Shaheen (Al Jazeera, Washington Examiner)",
-     "Reported items: tens of thousands of 2,000-pound bombs, bunker-penetrating warheads, guided munitions, and missile defense interceptors (Washington Examiner)",
-     "Timing: notified Friday as Congress prepares to adjourn for the year-end recess (Al Jazeera, Washington Examiner)"
-    ],
-    "notYetConfirmed": [
-     "Whether lawmakers will introduce disapproval resolutions when Congress reconvenes or when deliveries will begin"
-    ],
-    "whatHappensNext": [
-     "The State Department plans to proceed with the transfers while Democratic lawmakers on the Senate Foreign Relations Committee press for formal review"
+     "European and allied defense officials are weighing heightened air and maritime patrols to protect commercial shipping in the western Black Sea"
     ]
    }
   }
  ],
  "audio": {
-  "url": "https://github.com/ljis-dot/ljiindustries-site/releases/download/briefed-2026-12-19/Briefed-2026-12-19-full-twohost.mp3",
-  "durationSeconds": 154.906,
+  "url": "https://github.com/ljis-dot/ljiindustries-site/releases/download/briefed-2026-12-20/Briefed-2026-12-20-full-twohost.mp3",
+  "durationSeconds": 142.184,
   "aiVoices": true,
   "chapters": [
    {
     "storyId": null,
     "title": null,
     "start": 0.0,
-    "end": 4.295
+    "end": 4.245
    },
    {
-    "storyId": "blue-state-energy-grants-restored",
-    "title": "Federal judge orders Energy Department to restore canceled blue-state energy grants",
-    "start": 4.295,
-    "end": 28.581
+    "storyId": "tariff-refunds-smaller-importers",
+    "title": "Federal judge orders U.S. to open up to $30 billion in tariff refunds to smaller importers",
+    "start": 4.245,
+    "end": 29.497
    },
    {
-    "storyId": "luigi-mangione-sentenced-35-years",
-    "title": "Luigi Mangione sentenced to 35 years and 5 months in federal prison",
-    "start": 28.581,
-    "end": 51.16
+    "storyId": "bipartisan-health-care-package",
+    "title": "Senate passes bipartisan health care package on price transparency and drug middlemen",
+    "start": 29.497,
+    "end": 55.563
    },
    {
-    "storyId": "somali-refugees-deportation",
-    "title": "Marco Rubio clears way to deport thousands of Somali refugees without green cards",
-    "start": 51.16,
-    "end": 74.039
+    "storyId": "soldier-convicted-maduro-bets",
+    "title": "Army Special Forces soldier convicted of wire fraud over $400,000 Maduro-raid bets",
+    "start": 55.563,
+    "end": 83.223
    },
    {
-    "storyId": "cash-for-clearance-scheme",
-    "title": "Five charged in cash-for-clearance scheme selling over 1,000 U.S. security clearances",
-    "start": 74.039,
-    "end": 100.105
+    "storyId": "medicare-94b-watchdog-report",
+    "title": "Government watchdog finds $94 billion in Medicare doctor payments rely on potentially biased estimates",
+    "start": 83.223,
+    "end": 109.602
    },
    {
-    "storyId": "south-korea-texas-ai-power-plant",
-    "title": "South Korea approves $7.6 billion payment for massive Texas AI power plant",
-    "start": 100.105,
-    "end": 123.925
-   },
-   {
-    "storyId": "israel-weapons-sale-bypasses-congress",
-    "title": "State Department bypasses Congress on $6 billion to $7 billion weapons sale to Israel",
-    "start": 123.925,
-    "end": 146.804
+    "storyId": "romania-russia-black-sea-drones",
+    "title": "Romania accuses Russia of Black Sea drone attacks on three cargo ships",
+    "start": 109.602,
+    "end": 134.075
    },
    {
     "storyId": null,
     "title": "Close",
-    "start": 146.804,
-    "end": 154.87
+    "start": 134.075,
+    "end": 142.141
    }
   ]
  },
  "video": {
-  "url": "/briefed/media/2026-12-19/Briefed-2026-12-19-web.mp4",
-  "durationSeconds": 154.87,
+  "url": "/briefed/media/2026-12-20/Briefed-2026-12-20-web.mp4",
+  "durationSeconds": 142.141,
   "aiVoices": true,
   "chapters": [
    {
     "storyId": null,
     "title": "Intro",
     "start": 0.0,
-    "end": 4.295
+    "end": 4.245
    },
    {
-    "storyId": "blue-state-energy-grants-restored",
-    "title": "Federal judge orders Energy Department to restore canceled blue-state energy grants",
-    "start": 4.295,
-    "end": 28.581
+    "storyId": "tariff-refunds-smaller-importers",
+    "title": "Federal judge orders U.S. to open up to $30 billion in tariff refunds to smaller importers",
+    "start": 4.245,
+    "end": 29.497
    },
    {
-    "storyId": "luigi-mangione-sentenced-35-years",
-    "title": "Luigi Mangione sentenced to 35 years and 5 months in federal prison",
-    "start": 28.581,
-    "end": 51.16
+    "storyId": "bipartisan-health-care-package",
+    "title": "Senate passes bipartisan health care package on price transparency and drug middlemen",
+    "start": 29.497,
+    "end": 55.563
    },
    {
-    "storyId": "somali-refugees-deportation",
-    "title": "Marco Rubio clears way to deport thousands of Somali refugees without green cards",
-    "start": 51.16,
-    "end": 74.039
+    "storyId": "soldier-convicted-maduro-bets",
+    "title": "Army Special Forces soldier convicted of wire fraud over $400,000 Maduro-raid bets",
+    "start": 55.563,
+    "end": 83.223
    },
    {
-    "storyId": "cash-for-clearance-scheme",
-    "title": "Five charged in cash-for-clearance scheme selling over 1,000 U.S. security clearances",
-    "start": 74.039,
-    "end": 100.105
+    "storyId": "medicare-94b-watchdog-report",
+    "title": "Government watchdog finds $94 billion in Medicare doctor payments rely on potentially biased estimates",
+    "start": 83.223,
+    "end": 109.602
    },
    {
-    "storyId": "south-korea-texas-ai-power-plant",
-    "title": "South Korea approves $7.6 billion payment for massive Texas AI power plant",
-    "start": 100.105,
-    "end": 123.925
-   },
-   {
-    "storyId": "israel-weapons-sale-bypasses-congress",
-    "title": "State Department bypasses Congress on $6 billion to $7 billion weapons sale to Israel",
-    "start": 123.925,
-    "end": 146.804
+    "storyId": "romania-russia-black-sea-drones",
+    "title": "Romania accuses Russia of Black Sea drone attacks on three cargo ships",
+    "start": 109.602,
+    "end": 134.075
    },
    {
     "storyId": null,
     "title": "Close",
-    "start": 146.804,
-    "end": 154.87
+    "start": 134.075,
+    "end": 142.141
    }
   ],
-  "poster": "/briefed/media/2026-12-19/Briefed-2026-12-19-poster.jpg"
+  "poster": "/briefed/media/2026-12-20/Briefed-2026-12-20-poster.jpg"
  }
 }
