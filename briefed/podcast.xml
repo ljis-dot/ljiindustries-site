@@ -6,7 +6,7 @@
     <language>en-us</language>
     <copyright>Briefed News</copyright>
     <description>The day's top US news in about two minutes, facts only, every story checked against at least two outlets. Full edition and sources at ljiindustries.com/briefed.</description>
-    <lastBuildDate>Sun, 20 Dec 2026 07:00:00 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 07:00:00 -0500</lastBuildDate>
     <atom:link href="https://ljiindustries.com/briefed/podcast.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://ljiindustries.com/briefed/podcast-cover.jpg</url>
@@ -25,6 +25,18 @@
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Briefed · Mon, Dec 21: Senate blocks $1.15 trillion defense bill, threatening 65-year streak</title>
+      <description>The Senate blocked the $1.15 trillion defense bill 56-42, putting a 65-year streak at risk. Also: all nine Supreme Court justices fight a Justice Department leak probe; an Alaska telecom law drives a 65% jump in school internet subsidies; a winter storm hits Christmas travel across 48 states; OpenAI shuts down an experimental model; and Ukraine strikes the Crimea rail bridge. Sources: ljiindustries.com/briefed/2026-12-21/</description>
+      <link>https://ljiindustries.com/briefed/2026-12-21/</link>
+      <guid isPermaLink="false">briefed-2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 07:00:00 -0500</pubDate>
+      <enclosure url="https://ljiindustries.com/briefed/2026-12-21/Briefed-2026-12-21.mp3" length="3070999" type="audio/mpeg"/>
+      <itunes:title>Briefed · Mon, Dec 21: Senate blocks $1.15 trillion defense bill, threatening 65-year streak</itunes:title>
+      <itunes:author>Briefed News</itunes:author>
+      <itunes:duration>2:34</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Briefed · Sun, Dec 20: Federal judge orders U.S. to open up to $30 billion in tariff refunds to smaller importers</title>
       <description>A federal judge gave the U.S. 60 days to open up to $30 billion in illegal tariff refunds to smaller importers. Also: the Senate passes a bipartisan health care package; an Army Special Forces soldier is convicted over $400,000 in Maduro-raid Polymarket bets; a watchdog flags $94 billion in Medicare doctor pay; and Romania accuses Russia of Black Sea drone attacks. Sources: ljiindustries.com/briefed/2026-12-20/</description>

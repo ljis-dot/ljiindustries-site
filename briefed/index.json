@@ -2,6 +2,13 @@
  "schemaVersion": 1,
  "editions": [
   {
+   "date": "2026-12-21",
+   "lead": "Senate blocks $1.15 trillion defense bill, threatening 65-year streak",
+   "url": "/briefed/2026-12-21/",
+   "json": "/briefed/2026-12-21.json",
+   "hasAudio": true
+  },
+  {
    "date": "2026-12-20",
    "lead": "Federal judge orders U.S. to open up to $30 billion in tariff refunds to smaller importers",
    "url": "/briefed/2026-12-20/",
