@@ -1,0 +1,285 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-12-22",
+ "generatedAt": "2026-12-22",
+ "stories": [
+  {
+   "id": "red-cross-headquarters",
+   "region": "us",
+   "location": "Washington",
+   "headline": "Government agrees to sell Red Cross headquarters to Trump library foundation",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/red-cross-meet-white-house-report-headquarters-sold-139113501"
+    },
+    {
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/investigations/2026/12/21/trump-administration-signs-deal-sell-red-cross-headquarters-presidents-library-foundation/"
+    },
+    {
+     "name": "Politico",
+     "url": "https://www.politico.com/news/2026/12/21/red-cross-trump-headquarters-building-01223727"
+    },
+    {
+     "name": "forbes.com",
+     "url": "https://www.forbes.com/sites/siladityaray/2026/12/22/trump-administration-to-sell-red-cross-headquarters-to-his-library-foundation-at-steep-discount-drawing-backlash/"
+    }
+   ],
+   "officialSources": [],
+   "summary": "The federal government agreed to sell the American Red Cross headquarters in Washington, a three-building property near the White House, to President Trump's library foundation for $25 million (Washington Post, Associated Press). The Washington Post reported the price is a quarter of the property's estimated value; later reports put it at less than a quarter of the $111.8 million assessed value, about 22% (Politico, Forbes). The property was not opened to competing bids (Politico, Forbes). Red Cross president Cliff Holtz said the organization sees \"no legal basis through which the buildings can be sold,\" citing a 1913 law designating it the permanent Red Cross headquarters (Associated Press). The General Services Administration said the sale complied with all applicable laws, kept the 1913 statute in place, and leaves historic protections in force (Washington Post via Associated Press). The Red Cross said it is working to schedule meetings with the agency and the White House (Associated Press).",
+   "briefing": {
+    "quickFacts": [
+     "Price: $25 million, reported as less than a quarter of the $111.8 million assessed value (Washington Post, Politico, Forbes)",
+     "Red Cross: sees \"no legal basis\" for the sale; was not consulted (Associated Press, Politico)",
+     "Government response: General Services Administration says the sale complied with the law and the Red Cross can remain (Washington Post via Associated Press)"
+    ]
+   }
+  },
+  {
+   "id": "stay-at-home-parents",
+   "region": "us",
+   "location": "Nationwide",
+   "headline": "Proposed rule would let states pay married stay-at-home parents for childcare",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "stateline.org",
+     "url": "https://stateline.org/2026/12/21/trump-admin-proposes-childcare-subsidies-for-married-stay-at-home-parents/"
+    }
+   ],
+   "officialSources": [
+    "https://www.federalregister.gov/public-inspection/2026-26074/reducing-bureaucracy-and-burden-in-the-child-care-and-development-fund"
+   ],
+   "summary": "A proposed federal rule would let states use childcare subsidies to pay a married parent who stays home to care for their own children, as long as the spouse works at least 35 hours a week (proposed rule, Stateline). States would have the option, but would not be required, to offer it (Stateline). The department estimates 1.6 million more children could qualify, while noting the number of children served would stay the same unless funding rises (proposed rule). The proposal also tightens immigration-status rules, requiring both children and parents to be U.S. citizens, nationals, or qualifying noncitizens (Stateline). Public comment is open for 60 days (Stateline).",
+   "briefing": {
+    "quickFacts": [
+     "Who: married two-parent households where one parent stays home and the spouse works 35+ hours a week (proposed rule)",
+     "Optional: states may choose whether to offer it (Stateline)",
+     "Scale: about 1.6 million newly eligible children; no new federal funding (proposed rule)",
+     "Note: the $8,280 figure in the rule is the current average annual subsidy used for cost estimates, not a set payment to parents"
+    ]
+   }
+  },
+  {
+   "id": "china-chip-exports",
+   "region": "us",
+   "location": "Washington / China",
+   "headline": "Congress votes 331 to 0 to tighten chip exports to China",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill"
+    },
+    {
+     "name": "finance.yahoo.com",
+     "url": "https://finance.yahoo.com/technology/articles/china-slams-us-frenzy-chip-074112644.html"
+    },
+    {
+     "name": "forbes.com",
+     "url": "https://www.forbes.com/sites/siladityaray/2026/12/22/china-threatens-retaliation-after-congress-passes-sweeping-ai-chip-export-curbs/"
+    }
+   ],
+   "officialSources": [],
+   "summary": "The House voted 331-0 Monday to pass the Export Controls Modernization Act, a day after the Senate approved it unanimously in a weekend session (Associated Press, NPR). The package bans exports of the most advanced AI chips to China and other adversaries, requires location tracking on exported chips, and restricts sales of advanced chipmaking equipment (NPR, Bloomberg). It now heads to President Trump (NPR). China's Commerce Ministry said that if the U.S. persists, China \"will take resolute countermeasures\" (Bloomberg). Lawmakers revived the measures after the Nvidia scandal (NPR).",
+   "briefing": {
+    "quickFacts": [
+     "Vote: House 331-0 Monday; Senate unanimous Sunday (Associated Press, Forbes)",
+     "Next: goes to President Trump; the White House has not said whether he will sign (Forbes)",
+     "China: Commerce Ministry vowed resolute countermeasures (Bloomberg, Forbes)"
+    ]
+   }
+  },
+  {
+   "id": "iraq-strike",
+   "region": "world",
+   "location": "Dhi Qar",
+   "headline": "U.S. strike in southern Iraq kills three Iranians and militia commander",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/world/middle-east/us-strikes-vehicle-iraq-killing-multiple-iranians-us-official-says-rcna615886"
+    },
+    {
+     "name": "wionews.com",
+     "url": "https://www.wionews.com/world/iranian-s-rezaei-vows-painful-revenge-against-its-enemies-for-hasty-assassinations-1797936844655"
+    }
+   ],
+   "officialSources": [],
+   "summary": "A strike on a vehicle on the highway between Baghdad and Basra in southern Iraq early Monday killed four people: three Iranians and one Iraqi, a senior commander of the Kataib Hezbollah militia (NBC News). An American official confirmed to NBC News that a U.S. airstrike targeted the vehicle, while a U.S. Central Command spokesperson declined to comment (NBC News). Iraq's prime minister condemned the strike as a violation of Iraqi sovereignty (NBC News). Iran's top security official, Mohsen Rezaei, vowed \"painful revenge\" against Iran's enemies (WION).",
+   "briefing": {
+    "quickFacts": [
+     "Toll: four killed, including three Iranians and a senior militia commander (NBC News)",
+     "U.S.: anonymous official confirmed the strike; Central Command declined to comment (NBC News)",
+     "Response: Iraq condemned it; Iran's top security official vowed \"painful revenge\" (NBC News, WION)"
+    ]
+   }
+  },
+  {
+   "id": "philips-breathing-machines",
+   "region": "us",
+   "location": "Pennsylvania",
+   "headline": "Philips to pay $335 million over recalled breathing machines",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "globenewswire.com",
+     "url": "https://www.globenewswire.com/news-release/2026/12/21/3425597/0/en/philips-respironics-finalizes-previously-announced-agreement-in-principle-with-the-us-department-of-justice.html"
+    }
+   ],
+   "officialSources": [
+    "https://www.justice.gov/opa/pr/philips-respironics-charged-violating-federal-food-drug-and-cosmetic-act-and-will-pay-335m"
+   ],
+   "summary": "Philips Respironics agreed to pay more than $335 million over sleep and breathing machines recalled in June 2021 (Justice Department). About $75 million is a criminal penalty under a two-year deferred prosecution agreement, and $260 million settles civil claims with the federal government and participating states (Justice Department). A misdemeanor charge filed in federal court in eastern Pennsylvania will be deferred while the company complies (Justice Department). The company admitted it failed to timely and adequately investigate complaints about degrading sound-dampening foam and failed to take sufficient corrective action (Justice Department). Philips said its testing concluded use of its sleep therapy devices is not expected to result in appreciable harm to patients (Philips).",
+   "briefing": {
+    "quickFacts": [
+     "Total: more than $335 million, about $75 million criminal and $260 million civil (Justice Department)",
+     "Charge: misdemeanor, deferred for two years (Justice Department)",
+     "Admission: failed to promptly investigate foam complaints and take sufficient corrective action (Justice Department)"
+    ]
+   }
+  },
+  {
+   "id": "wound-care-settlement",
+   "region": "us",
+   "location": "California",
+   "headline": "Wound care company agrees to $525 million Medicare settlement",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "econotimes.com",
+     "url": "https://econotimes.com/Global-Wound-Care-agrees-to-525-million-Medicare-settlement-1788623"
+    },
+    {
+     "name": "law360.com",
+     "url": "https://www.law360.com/bankruptcy-authority/articles/2524863/global-wound-care-settles-1-5b-fca-claims-for-525m"
+    }
+   ],
+   "officialSources": [
+    "https://www.justice.gov/opa/pr/global-wound-care-medical-group-enters-525m-settlement-resolve-false-claims-act-allegations"
+   ],
+   "summary": "Global Wound Care Medical Group, a Los Angeles mobile wound care practice, agreed to a $525 million settlement to resolve False Claims Act allegations involving Medicare (Justice Department). The company admitted paying independent clinicians $25 to $100 each time they applied skin substitutes, and admitted submitting false Medicare enrollment applications (Justice Department). The Justice Department called it the largest such settlement against a wound care provider (Justice Department). The company filed for Chapter 11 bankruptcy in 2024 and stopped operating in 2025; Law360 reported the settlement calls for paying \"up to\" $525 million (Justice Department, Law360).",
+   "briefing": {
+    "quickFacts": [
+     "Amount: $525 million, described as \"up to\" $525 million in bankruptcy reporting (Justice Department, Law360)",
+     "Admissions: kickbacks to clinicians; false Medicare enrollment applications (Justice Department)",
+     "Collection: bankrupt since 2024 and closed since 2025, so the amount actually collected could be far smaller"
+    ]
+   }
+  }
+ ],
+ "audio": {
+  "url": "https://github.com/ljis-dot/ljiindustries-site/releases/download/briefed-2026-12-22/Briefed-2026-12-22-full-twohost.mp3",
+  "durationSeconds": 151.38,
+  "aiVoices": true,
+  "chapters": [
+   {
+    "storyId": null,
+    "title": null,
+    "start": 0.0,
+    "end": 4.335
+   },
+   {
+    "storyId": "red-cross-headquarters",
+    "title": "Government agrees to sell Red Cross headquarters to Trump library foundation",
+    "start": 4.335,
+    "end": 28.935
+   },
+   {
+    "storyId": "stay-at-home-parents",
+    "title": "Proposed rule would let states pay married stay-at-home parents for childcare",
+    "start": 28.935,
+    "end": 52.441
+   },
+   {
+    "storyId": "china-chip-exports",
+    "title": "Congress votes 331 to 0 to tighten chip exports to China",
+    "start": 52.441,
+    "end": 73.387
+   },
+   {
+    "storyId": "iraq-strike",
+    "title": "U.S. strike in southern Iraq kills three Iranians and militia commander",
+    "start": 73.387,
+    "end": 95.627
+   },
+   {
+    "storyId": "philips-breathing-machines",
+    "title": "Philips to pay $335 million over recalled breathing machines",
+    "start": 95.627,
+    "end": 120.726
+   },
+   {
+    "storyId": "wound-care-settlement",
+    "title": "Wound care company agrees to $525 million Medicare settlement",
+    "start": 120.726,
+    "end": 143.266
+   },
+   {
+    "storyId": null,
+    "title": "Close",
+    "start": 143.266,
+    "end": 151.331
+   }
+  ]
+ },
+ "video": {
+  "url": "/briefed/media/2026-12-22/Briefed-2026-12-22-web.mp4",
+  "durationSeconds": 151.331,
+  "aiVoices": true,
+  "chapters": [
+   {
+    "storyId": null,
+    "title": "Intro",
+    "start": 0.0,
+    "end": 4.335
+   },
+   {
+    "storyId": "red-cross-headquarters",
+    "title": "Government agrees to sell Red Cross headquarters to Trump library foundation",
+    "start": 4.335,
+    "end": 28.935
+   },
+   {
+    "storyId": "stay-at-home-parents",
+    "title": "Proposed rule would let states pay married stay-at-home parents for childcare",
+    "start": 28.935,
+    "end": 52.441
+   },
+   {
+    "storyId": "china-chip-exports",
+    "title": "Congress votes 331 to 0 to tighten chip exports to China",
+    "start": 52.441,
+    "end": 73.387
+   },
+   {
+    "storyId": "iraq-strike",
+    "title": "U.S. strike in southern Iraq kills three Iranians and militia commander",
+    "start": 73.387,
+    "end": 95.627
+   },
+   {
+    "storyId": "philips-breathing-machines",
+    "title": "Philips to pay $335 million over recalled breathing machines",
+    "start": 95.627,
+    "end": 120.726
+   },
+   {
+    "storyId": "wound-care-settlement",
+    "title": "Wound care company agrees to $525 million Medicare settlement",
+    "start": 120.726,
+    "end": 143.266
+   },
+   {
+    "storyId": null,
+    "title": "Close",
+    "start": 143.266,
+    "end": 151.331
+   }
+  ],
+  "poster": "/briefed/media/2026-12-22/Briefed-2026-12-22-poster.jpg"
+ }
+}
