@@ -1101,6 +1101,13 @@ def sitemap(root, editions, addenda=None):
     urls = [("/briefed/", today), ("/briefed/archive/", today), ("/briefed/about/", today), ("/briefed/podcast.xml", today), ("/notes/", "2026-10-25")] + [(f"/briefed/{x['date']}/", x["date"]) for x in editions]
     for a in addenda or []:
         urls.append((f"/briefed/{ed_slug(a)}/", a["date"]))
+    # Standalone Briefed stories (e.g. Q&A pages) under briefed/stories/<slug>/: keep them listed on rebuilds.
+    sdir = os.path.join(root, "briefed", "stories")
+    for n in sorted(os.listdir(sdir)) if os.path.isdir(sdir) else []:
+        sp = os.path.join(sdir, n, "index.html")
+        if os.path.isfile(sp):
+            m = re.search(r'<time datetime="(\d{4}-\d{2}-\d{2})"', open(sp, encoding="utf-8").read())
+            urls.append((f"/briefed/stories/{n}/", m.group(1) if m else today))
     add = "".join(f"\n  <url><loc>{SITE}{u}</loc><lastmod>{d}</lastmod></url>" for u, d in urls)
     s = s.replace("\n</urlset>", add + "\n</urlset>")
     open(p, "w").write(s)
