@@ -6,7 +6,7 @@
     <language>en-us</language>
     <copyright>Briefed News</copyright>
     <description>The day's top US news in about two minutes, facts only, every story checked against at least two outlets. Full edition and sources at ljiindustries.com/briefed.</description>
-    <lastBuildDate>Tue, 22 Dec 2026 07:00:00 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 07:00:00 -0500</lastBuildDate>
     <atom:link href="https://ljiindustries.com/briefed/podcast.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://ljiindustries.com/briefed/podcast-cover.jpg</url>
@@ -25,6 +25,18 @@
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Roblox Child Safety Lawsuit, Christmas Travel Storm &amp; Consumer Confidence Drop — Wed, Dec 23</title>
+      <description>The Federal Trade Commission, Pennsylvania, and Utah are suing Roblox and its chief executive over child safety. Also: a Christmas storm affecting roughly 300 million Americans; U.S. consumer confidence falling 10.2 points; Russian strikes on Ukraine before a holiday ceasefire; President Trump meeting Israel's new prime minister; and a $35.5 million Pennsylvania Medicaid audit. Sources: ljiindustries.com/briefed/2026-12-23/</description>
+      <link>https://ljiindustries.com/briefed/2026-12-23/</link>
+      <guid isPermaLink="false">briefed-2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 07:00:00 -0500</pubDate>
+      <enclosure url="https://ljiindustries.com/briefed/2026-12-23/Briefed-2026-12-23.mp3" length="3207358" type="audio/mpeg"/>
+      <itunes:title>Roblox Child Safety Lawsuit, Christmas Travel Storm &amp; Consumer Confidence Drop — Wed, Dec 23</itunes:title>
+      <itunes:author>Briefed News</itunes:author>
+      <itunes:duration>2:40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Briefed · Tue, Dec 22: Government agrees to sell Red Cross headquarters to Trump library foundation</title>
       <description>The federal government agreed to sell the Red Cross headquarters in Washington to President Trump's library foundation for $25 million. Also: a proposed rule on childcare subsidies for married stay-at-home parents; a 331-0 House vote to tighten chip exports to China; a U.S. strike in southern Iraq; Philips paying $335 million over recalled devices; and a $525 million wound care settlement. Sources: ljiindustries.com/briefed/2026-12-22/</description>
