@@ -1,0 +1,309 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-12-24",
+ "generatedAt": "2026-12-24",
+ "stories": [
+  {
+   "id": "snap-delay-order",
+   "region": "us",
+   "location": "Florida / Washington",
+   "headline": "Trump signs food stamp delay, then moves to bill states for negligent payments",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "stateline.org",
+     "url": "https://stateline.org/2026/12/23/repub/trump-signs-farm-bill-along-with-order-weakening-food-assistance-provision/"
+    }
+   ],
+   "officialSources": [
+    "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program/"
+   ],
+   "summary": "President Donald Trump signed a five-year bipartisan farm bill Wednesday in Palm Beach, Florida, that revamps agricultural programs for the first time since 2018, allows year-round sales of 15% ethanol fuel, and delays for two years a provision shifting more food stamp costs onto states (Stateline). The same day, Trump signed an executive order directing the Agriculture Department to immediately use existing statutory authority to recover from states the full value of food stamp benefits improperly issued because of state negligence or fraud, and to propose an updated negligence standard within 90 days (White House, Stateline). Trump praised the bipartisan farm bill while calling the two-year food stamp delay \"a weakness,\" drawing sharp criticism from Democrats whose support for the law depended in part on that reprieve (Stateline).",
+   "briefing": {
+    "quickFacts": [
+     "Farm bill: five-year bipartisan law delays shifting food stamp costs to states for two years and allows year-round 15% ethanol sales (Stateline)",
+     "Executive order: directs Agriculture Secretary Brooke Rollins to immediately recover improperly paid benefits tied to state negligence or fraud (White House)",
+     "Rulemaking deadline: Agriculture Department must propose an updated state negligence standard within 90 days (White House)"
+    ],
+    "notYetConfirmed": [
+     "How much states would owe under the Agriculture Department's forthcoming negligence standard or how courts would view challenges to the executive order"
+    ],
+    "whatHappensNext": [
+     "The Agriculture Department begins recovery actions under existing law and prepares a proposed rule within 90 days as incoming Democratic majorities take office in Congress in January (White House, Stateline)"
+    ]
+   }
+  },
+  {
+   "id": "core-inflation-pce",
+   "region": "us",
+   "location": "Nationwide",
+   "headline": "Core inflation hits a three-year high of 3.4%",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "latimes.com",
+     "url": "https://www.latimes.com/business/story/2026-12-23/feds-favored-inflation-measure-shows-prices-climbed-3-8-last-month-above-central-banks-target"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+    }
+   ],
+   "officialSources": [
+    "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+   ],
+   "summary": "The Federal Reserve's preferred inflation gauge showed core inflation accelerating to a three-year high of 3.4% year over year in November, excluding volatile food and energy costs, according to Commerce Department data released Wednesday (Bureau of Economic Analysis, CNBC, Los Angeles Times). Overall inflation on the personal consumption expenditures index ran 3.8% from a year earlier, down slightly from a revised 3.9% in October, but above the 3.7% economist consensus and well above the central bank's 2% target (CNBC, Los Angeles Times). On a monthly basis, overall consumer costs rose 0.1% as gasoline fell, core costs rose 0.2%, personal income increased 0.3% ($94.3 billion), and consumer spending rose 0.4% ($89.2 billion) (Bureau of Economic Analysis, Los Angeles Times).",
+   "briefing": {
+    "quickFacts": [
+     "Core inflation: 3.4% year over year in November, the highest since November 2023, and up 0.2% from October (Bureau of Economic Analysis, Los Angeles Times, CNBC)",
+     "Overall inflation: 3.8% year over year, down from a revised 3.9% in October, versus the Federal Reserve's 2% target (CNBC, Los Angeles Times)",
+     "Spending and income: personal consumption expenditures rose 0.4% ($89.2 billion) and personal income rose 0.3% ($94.3 billion), with a 4.2% saving rate (Bureau of Economic Analysis)"
+    ],
+    "notYetConfirmed": [
+     "Whether the Federal Reserve will raise interest rates again in early 2027 after raising its benchmark rate twice already"
+    ],
+    "whatHappensNext": [
+     "Federal Reserve policymakers weigh the elevated November inflation reading ahead of their first rate decision of 2027 (CNBC, Los Angeles Times)"
+    ]
+   }
+  },
+  {
+   "id": "ukraine-christmas-ceasefire",
+   "region": "foreign",
+   "location": "Nationwide",
+   "headline": "Russia and Ukraine begin Christmas ceasefire after deadly barrage",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "pbs.org",
+     "url": "https://www.pbs.org/newshour/world/an-hourslong-russian-barrage-ahead-of-a-christmas-ceasefire-kills-17-people-in-ukraine"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+    }
+   ],
+   "officialSources": [],
+   "summary": "Russia and Ukraine began the first of three U.S.-brokered 48-hour holiday ceasefires Wednesday night, running through Friday, December 25 (Associated Press / PBS News, Al Jazeera). Hours before the truce took effect, an hourslong Russian missile and drone barrage killed 17 people across Ukraine according to the Associated Press — with Al Jazeera later reporting at least 20 killed, including strikes in Kyiv and Zaporizhzhia — and forced authorities to close a damaged bridge in Kyiv (Associated Press / PBS News, Al Jazeera). On Thursday, Ukrainian President Volodymyr Zelenskyy proposed extending the three scheduled holiday truces into a continuous two-week pause through January 7, while Kremlin spokesman Dmitry Peskov said there had been no talk of an extension and Russia's Defense Ministry accused Ukraine of truce violations (Al Jazeera).",
+   "briefing": {
+    "quickFacts": [
+     "Ceasefire schedule: first 48-hour U.S.-brokered truce began Wednesday night through December 25, with two more planned for New Year's and Orthodox Christmas (Associated Press / PBS News, Al Jazeera)",
+     "Pre-truce toll: 17 killed and dozens wounded in a barrage of missiles and drones (Associated Press / PBS News); Al Jazeera later reported at least 20 killed (Al Jazeera)",
+     "Extension dispute: Zelenskyy proposed a full two-week pause through January 7; the Kremlin said no extension talks have occurred and Russia alleged Ukrainian violations (Al Jazeera)"
+    ],
+    "notYetConfirmed": [
+     "Russia's allegations of hundreds of Ukrainian drone and artillery violations during the ceasefire, which Ukraine had not immediately commented on (Al Jazeera)"
+    ],
+    "whatHappensNext": [
+     "Whether the Christmas pause holds through Friday and leads into the second scheduled 48-hour ceasefire around New Year's (Associated Press / PBS News, Al Jazeera)"
+    ]
+   },
+   "whyItMattersToUS": "The three 48-hour holiday ceasefires were brokered by the United States after President Trump held separate calls with Ukrainian President Volodymyr Zelenskyy and Russian President Vladimir Putin."
+  },
+  {
+   "id": "china-trade-truce",
+   "region": "us",
+   "location": "USA / China",
+   "headline": "U.S. and China extend trade truce by six months",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+    }
+   ],
+   "officialSources": [],
+   "summary": "The United States and China agreed to extend their October 2025 trade truce by six months, pushing the expiration date from January 10 to July 10, 2027 (BBC News, Al Jazeera). Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced the extension Wednesday, saying it avoids unnecessary disruption to the economy while Washington intensifies efforts to restore critical industries (BBC News, Al Jazeera). China's Commerce Ministry confirmed the agreement, citing consensus reached during the two leaders' meeting in Miami this month, while President Trump praised the extension as a boost for American farmers even as he weighs a bipartisan bill tightening advanced semiconductor export restrictions (BBC News, Al Jazeera).",
+   "briefing": {
+    "quickFacts": [
+     "New deadline: trade truce extended six months from January 10 to July 10, 2027 (BBC News, Al Jazeera)",
+     "U.S. rationale: Bessent and Greer said the pause avoids economic disruption while restoring critical industries; Trump highlighted agricultural exports (BBC News, Al Jazeera)",
+     "Confirmation: China's Commerce Ministry confirmed the deal following leaders' talks in Miami this month (BBC News)"
+    ],
+    "notYetConfirmed": [
+     "Whether President Trump will sign or modify the bipartisan bill tightening advanced American semiconductor export curbs to China (BBC News)"
+    ],
+    "whatHappensNext": [
+     "Negotiators continue trade and supply-chain talks under the extended pause through July 10, 2027, while the White House decides on the semiconductor export legislation (BBC News, Al Jazeera)"
+    ]
+   }
+  },
+  {
+   "id": "cuba-military-activity",
+   "region": "us",
+   "location": "Near Cuba",
+   "headline": "U.S. ramps up military activity near Cuba",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/united-states-cuba-military-activity-havana/"
+    },
+    {
+     "name": "New York Post",
+     "url": "https://nypost.com/2026/12/23/us-news/trump-says-no-immediate-situation-requires-military-action-in-cuba/"
+    }
+   ],
+   "officialSources": [],
+   "summary": "U.S. military forces are expanding training exercises near Guantanamo Bay amid heightened tensions with Havana, with military sources confirming to CBS News that hundreds of troops — including Marines and Special Operations forces — are conducting maritime interdictions, vessel seizures, personnel recovery, and casualty evacuation drills while a U.S. naval hospital ship heads toward Latin America (CBS News). President Trump lowered the temperature Tuesday, telling Politico that \"no immediate situation\" requires military action in Cuba, though he added the U.S. would probably act if weapons turned up on the island (New York Post). Cuban President Miguel Diaz-Canel warned Saturday that any attacker would face \"hell on Earth,\" while Mexican President Claudia Sheinbaum and China urged against U.S. military action (CBS News).",
+   "briefing": {
+    "quickFacts": [
+     "Military activity: Marines and Special Operations forces conducting vessel-seizure and recovery exercises near Guantanamo Bay, with a naval hospital ship passing through the region (CBS News)",
+     "White House tone: Trump said Tuesday \"no immediate situation\" requires military action unless weapons turn up on the island (New York Post)",
+     "Regional reaction: Cuban President Miguel Diaz-Canel warned against any attack; Mexico and China spoke out against military action (CBS News)"
+    ],
+    "notYetConfirmed": [
+     "Whether Cuba has an active weapons program of the kind Trump cited; no public proof has been released and Trump said officials do not know that for a fact (New York Post)"
+    ],
+    "whatHappensNext": [
+     "U.S. training exercises continue near Guantanamo Bay as Washington maintains diplomatic and economic pressure on Havana (CBS News, New York Post)"
+    ]
+   }
+  },
+  {
+   "id": "surveillance-court-fbi",
+   "region": "us",
+   "location": "Washington",
+   "headline": "Secret court faults federal agents over searches of Americans' data",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "govexec.com",
+     "url": "https://www.govexec.com/technology/2026/12/fbi-failed-track-some-searches-americans-data-under-contentious-surveillance-program-court-says/417981/"
+    }
+   ],
+   "officialSources": [
+    "https://www.intelligence.gov/ic-on-the-record-database/declassified/odni-releases-declassified-december-2026-foreign-intelligence-surveillance-court-of-review-opinion-foreign-intelligence-surveillance-court-march-2026-fisa-section-702-certification-opinion-and-related-procedures"
+   ],
+   "summary": "A newly declassified March 17, 2026 opinion from the Foreign Intelligence Surveillance Court — released Monday by the Office of the Director of National Intelligence — found that the Federal Bureau of Investigation failed to properly record certain searches of Americans' data under Section 702 of the Foreign Intelligence Surveillance Act (Office of the Director of National Intelligence, Government Executive). Filtering tools allowed personnel to run additional queries without triggering required privacy safeguards, and officials initially underestimated the violations while allowing continued use of the features during review (Government Executive). The court wrote that government reporting on agencies' querying practices has been \"significantly incomplete,\" though the exact number of affected searches remains redacted days after Congress extended Section 702 through June 17, 2027, without adding a warrant requirement for U.S. person searches (Government Executive).",
+   "briefing": {
+    "quickFacts": [
+     "Ruling: March 17 Foreign Intelligence Surveillance Court opinion declassified December 21 alongside a December 16 appellate ruling (Office of the Director of National Intelligence, Government Executive)",
+     "Findings: filtering tools allowed extra searches without triggering privacy safeguards; government reporting was \"significantly incomplete\" (Government Executive)",
+     "Redaction and timing: number of affected searches is redacted; release came days after Congress extended Section 702 through June 17, 2027, without a warrant rule (Government Executive)"
+    ],
+    "notYetConfirmed": [
+     "The total number of affected queries involving Americans' communications, which remains classified in the public version of the opinion (Government Executive)"
+    ],
+    "whatHappensNext": [
+     "Lawmakers pushing for stricter privacy rules and warrant requirements are expected to press the Federal Bureau of Investigation ahead of the next Section 702 expiration in June 2027 (Government Executive)"
+    ]
+   }
+  }
+ ],
+ "audio": {
+  "url": "https://github.com/ljis-dot/ljiindustries-site/releases/download/briefed-2026-12-24/Briefed-2026-12-24-full-twohost.mp3",
+  "durationSeconds": 160.313,
+  "aiVoices": true,
+  "chapters": [
+   {
+    "storyId": null,
+    "title": null,
+    "start": 0.0,
+    "end": 4.29
+   },
+   {
+    "storyId": "snap-delay-order",
+    "title": "Farm bill delays state cost shift two years; same-day order tells Agriculture Department to recover mispayments",
+    "start": 4.29,
+    "end": 28.576
+   },
+   {
+    "storyId": "core-inflation-pce",
+    "title": "Core inflation accelerated to 3.4% in November; overall inflation ran 3.8%, down from 3.9%",
+    "start": 28.576,
+    "end": 50.802
+   },
+   {
+    "storyId": "ukraine-christmas-ceasefire",
+    "title": "48-hour holiday pause started Wednesday night after Russian strikes killed 17 to 20 people",
+    "start": 50.802,
+    "end": 76.568
+   },
+   {
+    "storyId": "china-trade-truce",
+    "title": "Tariff pause pushed from January 10 to July 10, 2027, confirmed by both governments",
+    "start": 76.568,
+    "end": 101.041
+   },
+   {
+    "storyId": "cuba-military-activity",
+    "title": "Training drills expand near Guantanamo Bay as Trump says no immediate situation requires military action",
+    "start": 101.041,
+    "end": 126.141
+   },
+   {
+    "storyId": "surveillance-court-fbi",
+    "title": "Declassified March ruling cites untracked queries and delayed fixes; affected count redacted",
+    "start": 126.141,
+    "end": 152.207
+   },
+   {
+    "storyId": null,
+    "title": "Close",
+    "start": 152.207,
+    "end": 160.272
+   }
+  ]
+ },
+ "video": {
+  "url": "/briefed/media/2026-12-24/Briefed-2026-12-24-web.mp4",
+  "durationSeconds": 160.272,
+  "aiVoices": true,
+  "chapters": [
+   {
+    "storyId": null,
+    "title": "Intro",
+    "start": 0.0,
+    "end": 4.29
+   },
+   {
+    "storyId": "snap-delay-order",
+    "title": "Farm bill delays state cost shift two years; same-day order tells Agriculture Department to recover mispayments",
+    "start": 4.29,
+    "end": 28.576
+   },
+   {
+    "storyId": "core-inflation-pce",
+    "title": "Core inflation accelerated to 3.4% in November; overall inflation ran 3.8%, down from 3.9%",
+    "start": 28.576,
+    "end": 50.802
+   },
+   {
+    "storyId": "ukraine-christmas-ceasefire",
+    "title": "48-hour holiday pause started Wednesday night after Russian strikes killed 17 to 20 people",
+    "start": 50.802,
+    "end": 76.568
+   },
+   {
+    "storyId": "china-trade-truce",
+    "title": "Tariff pause pushed from January 10 to July 10, 2027, confirmed by both governments",
+    "start": 76.568,
+    "end": 101.041
+   },
+   {
+    "storyId": "cuba-military-activity",
+    "title": "Training drills expand near Guantanamo Bay as Trump says no immediate situation requires military action",
+    "start": 101.041,
+    "end": 126.141
+   },
+   {
+    "storyId": "surveillance-court-fbi",
+    "title": "Declassified March ruling cites untracked queries and delayed fixes; affected count redacted",
+    "start": 126.141,
+    "end": 152.207
+   },
+   {
+    "storyId": null,
+    "title": "Close",
+    "start": 152.207,
+    "end": 160.272
+   }
+  ],
+  "poster": "/briefed/media/2026-12-24/Briefed-2026-12-24-poster.jpg"
+ }
+}

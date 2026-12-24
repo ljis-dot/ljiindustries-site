@@ -6,7 +6,7 @@
     <language>en-us</language>
     <copyright>Briefed News</copyright>
     <description>The day's top US news in about two minutes, facts only, every story checked against at least two outlets. Full edition and sources at ljiindustries.com/briefed.</description>
-    <lastBuildDate>Wed, 23 Dec 2026 07:00:00 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 07:00:00 -0500</lastBuildDate>
     <atom:link href="https://ljiindustries.com/briefed/podcast.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://ljiindustries.com/briefed/podcast-cover.jpg</url>
@@ -25,6 +25,18 @@
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Briefed · Thu, Dec 24: Trump signs food stamp delay, then moves to bill states for negligent payments</title>
+      <description>President Trump signed a five-year farm bill delaying a food stamp cost shift to states, then ordered the Agriculture Department to recover negligent or fraudulent payments. Also: core inflation hitting a three-year high of 3.4%; a 48-hour Ukraine Christmas ceasefire; a six-month U.S.-China trade truce; U.S. military drills near Cuba; and a secret court faulting federal data searches. Sources: ljiindustries.com/briefed/2026-12-24/</description>
+      <link>https://ljiindustries.com/briefed/2026-12-24/</link>
+      <guid isPermaLink="false">briefed-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 07:00:00 -0500</pubDate>
+      <enclosure url="https://ljiindustries.com/briefed/2026-12-24/Briefed-2026-12-24.mp3" length="3206835" type="audio/mpeg"/>
+      <itunes:title>Briefed · Thu, Dec 24: Trump signs food stamp delay, then moves to bill states for negligent payments</itunes:title>
+      <itunes:author>Briefed News</itunes:author>
+      <itunes:duration>2:40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Briefed · Wed, Dec 23: Federal Trade Commission, Pennsylvania, and Utah sue Roblox over child safety</title>
       <description>The Federal Trade Commission, Pennsylvania, and Utah are suing Roblox and its chief executive over child safety. Also: a Christmas storm affecting roughly 300 million Americans; U.S. consumer confidence falling 10.2 points; Russian strikes on Ukraine before a holiday ceasefire; President Trump meeting Israel's new prime minister; and a $35.5 million Pennsylvania Medicaid audit. Sources: ljiindustries.com/briefed/2026-12-23/</description>

@@ -1,255 +1,309 @@
 {
  "schemaVersion": 1,
- "date": "2026-12-23",
- "generatedAt": "2026-12-23",
+ "date": "2026-12-24",
+ "generatedAt": "2026-12-24",
  "stories": [
   {
-   "id": "roblox-lawsuit",
+   "id": "snap-delay-order",
    "region": "us",
-   "location": "Utah",
-   "headline": "Federal Trade Commission, Pennsylvania and Utah sue Roblox over child safety",
+   "location": "Florida / Washington",
+   "headline": "Trump signs food stamp delay, then moves to bill states for negligent payments",
    "status": "sourced",
    "outlets": [
     {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo"
-    },
-    {
-     "name": "TechCrunch",
-     "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/"
+     "name": "stateline.org",
+     "url": "https://stateline.org/2026/12/23/repub/trump-signs-farm-bill-along-with-order-weakening-food-assistance-provision/"
     }
    ],
-   "officialSources": [],
-   "summary": "The U.S. Federal Trade Commission, along with Pennsylvania and Utah, filed a lawsuit in Utah federal court against Roblox and its chief executive, David Baszucki, alleging the company made deliberate design choices that prioritized revenue and user engagement over child safety (BBC News, TechCrunch). The complaint alleges Roblox made \"empty promises\" to parents about chat controls and violated the Children's Online Privacy Protection Act by allowing children under 13 to share personal information in chat without parental consent (BBC News, TechCrunch). Roblox disagreed with what it called \"flawed claims,\" saying it holds certification under a federally approved children's privacy program and was one of the first platforms to require age checks before users can chat (BBC News, TechCrunch).",
+   "officialSources": [
+    "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program/"
+   ],
+   "summary": "President Donald Trump signed a five-year bipartisan farm bill Wednesday in Palm Beach, Florida, that revamps agricultural programs for the first time since 2018, allows year-round sales of 15% ethanol fuel, and delays for two years a provision shifting more food stamp costs onto states (Stateline). The same day, Trump signed an executive order directing the Agriculture Department to immediately use existing statutory authority to recover from states the full value of food stamp benefits improperly issued because of state negligence or fraud, and to propose an updated negligence standard within 90 days (White House, Stateline). Trump praised the bipartisan farm bill while calling the two-year food stamp delay \"a weakness,\" drawing sharp criticism from Democrats whose support for the law depended in part on that reprieve (Stateline).",
    "briefing": {
     "quickFacts": [
-     "Plaintiffs: U.S. Federal Trade Commission, Pennsylvania, and Utah in Utah federal court (BBC News, TechCrunch)",
-     "Allegations: prioritized revenue over child safety, misled parents on chat controls, and violated federal children's privacy law for users under 13 (BBC News, TechCrunch)",
-     "Roblox response: disputes the \"flawed claims,\" citing its federally approved privacy certification and mandatory age checks before chatting (BBC News, TechCrunch)"
+     "Farm bill: five-year bipartisan law delays shifting food stamp costs to states for two years and allows year-round 15% ethanol sales (Stateline)",
+     "Executive order: directs Agriculture Secretary Brooke Rollins to immediately recover improperly paid benefits tied to state negligence or fraud (White House)",
+     "Rulemaking deadline: Agriculture Department must propose an updated state negligence standard within 90 days (White House)"
+    ],
+    "notYetConfirmed": [
+     "How much states would owe under the Agriculture Department's forthcoming negligence standard or how courts would view challenges to the executive order"
+    ],
+    "whatHappensNext": [
+     "The Agriculture Department begins recovery actions under existing law and prepares a proposed rule within 90 days as incoming Democratic majorities take office in Congress in January (White House, Stateline)"
     ]
    }
   },
   {
-   "id": "christmas-travel-storm",
+   "id": "core-inflation-pce",
    "region": "us",
    "location": "Nationwide",
-   "headline": "Christmas week storm threatens travel for roughly 300 million Americans",
+   "headline": "Core inflation hits a three-year high of 3.4%",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "latimes.com",
+     "url": "https://www.latimes.com/business/story/2026-12-23/feds-favored-inflation-measure-shows-prices-climbed-3-8-last-month-above-central-banks-target"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+    }
+   ],
+   "officialSources": [
+    "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+   ],
+   "summary": "The Federal Reserve's preferred inflation gauge showed core inflation accelerating to a three-year high of 3.4% year over year in November, excluding volatile food and energy costs, according to Commerce Department data released Wednesday (Bureau of Economic Analysis, CNBC, Los Angeles Times). Overall inflation on the personal consumption expenditures index ran 3.8% from a year earlier, down slightly from a revised 3.9% in October, but above the 3.7% economist consensus and well above the central bank's 2% target (CNBC, Los Angeles Times). On a monthly basis, overall consumer costs rose 0.1% as gasoline fell, core costs rose 0.2%, personal income increased 0.3% ($94.3 billion), and consumer spending rose 0.4% ($89.2 billion) (Bureau of Economic Analysis, Los Angeles Times).",
+   "briefing": {
+    "quickFacts": [
+     "Core inflation: 3.4% year over year in November, the highest since November 2023, and up 0.2% from October (Bureau of Economic Analysis, Los Angeles Times, CNBC)",
+     "Overall inflation: 3.8% year over year, down from a revised 3.9% in October, versus the Federal Reserve's 2% target (CNBC, Los Angeles Times)",
+     "Spending and income: personal consumption expenditures rose 0.4% ($89.2 billion) and personal income rose 0.3% ($94.3 billion), with a 4.2% saving rate (Bureau of Economic Analysis)"
+    ],
+    "notYetConfirmed": [
+     "Whether the Federal Reserve will raise interest rates again in early 2027 after raising its benchmark rate twice already"
+    ],
+    "whatHappensNext": [
+     "Federal Reserve policymakers weigh the elevated November inflation reading ahead of their first rate decision of 2027 (CNBC, Los Angeles Times)"
+    ]
+   }
+  },
+  {
+   "id": "ukraine-christmas-ceasefire",
+   "region": "foreign",
+   "location": "Nationwide",
+   "headline": "Russia and Ukraine begin Christmas ceasefire after deadly barrage",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "pbs.org",
+     "url": "https://www.pbs.org/newshour/world/an-hourslong-russian-barrage-ahead-of-a-christmas-ceasefire-kills-17-people-in-ukraine"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+    }
+   ],
+   "officialSources": [],
+   "summary": "Russia and Ukraine began the first of three U.S.-brokered 48-hour holiday ceasefires Wednesday night, running through Friday, December 25 (Associated Press / PBS News, Al Jazeera). Hours before the truce took effect, an hourslong Russian missile and drone barrage killed 17 people across Ukraine according to the Associated Press \u2014 with Al Jazeera later reporting at least 20 killed, including strikes in Kyiv and Zaporizhzhia \u2014 and forced authorities to close a damaged bridge in Kyiv (Associated Press / PBS News, Al Jazeera). On Thursday, Ukrainian President Volodymyr Zelenskyy proposed extending the three scheduled holiday truces into a continuous two-week pause through January 7, while Kremlin spokesman Dmitry Peskov said there had been no talk of an extension and Russia's Defense Ministry accused Ukraine of truce violations (Al Jazeera).",
+   "briefing": {
+    "quickFacts": [
+     "Ceasefire schedule: first 48-hour U.S.-brokered truce began Wednesday night through December 25, with two more planned for New Year's and Orthodox Christmas (Associated Press / PBS News, Al Jazeera)",
+     "Pre-truce toll: 17 killed and dozens wounded in a barrage of missiles and drones (Associated Press / PBS News); Al Jazeera later reported at least 20 killed (Al Jazeera)",
+     "Extension dispute: Zelenskyy proposed a full two-week pause through January 7; the Kremlin said no extension talks have occurred and Russia alleged Ukrainian violations (Al Jazeera)"
+    ],
+    "notYetConfirmed": [
+     "Russia's allegations of hundreds of Ukrainian drone and artillery violations during the ceasefire, which Ukraine had not immediately commented on (Al Jazeera)"
+    ],
+    "whatHappensNext": [
+     "Whether the Christmas pause holds through Friday and leads into the second scheduled 48-hour ceasefire around New Year's (Associated Press / PBS News, Al Jazeera)"
+    ]
+   },
+   "whyItMattersToUS": "The three 48-hour holiday ceasefires were brokered by the United States after President Trump held separate calls with Ukrainian President Volodymyr Zelenskyy and Russian President Vladimir Putin."
+  },
+  {
+   "id": "china-trade-truce",
+   "region": "us",
+   "location": "USA / China",
+   "headline": "U.S. and China extend trade truce by six months",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+    }
+   ],
+   "officialSources": [],
+   "summary": "The United States and China agreed to extend their October 2025 trade truce by six months, pushing the expiration date from January 10 to July 10, 2027 (BBC News, Al Jazeera). Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced the extension Wednesday, saying it avoids unnecessary disruption to the economy while Washington intensifies efforts to restore critical industries (BBC News, Al Jazeera). China's Commerce Ministry confirmed the agreement, citing consensus reached during the two leaders' meeting in Miami this month, while President Trump praised the extension as a boost for American farmers even as he weighs a bipartisan bill tightening advanced semiconductor export restrictions (BBC News, Al Jazeera).",
+   "briefing": {
+    "quickFacts": [
+     "New deadline: trade truce extended six months from January 10 to July 10, 2027 (BBC News, Al Jazeera)",
+     "U.S. rationale: Bessent and Greer said the pause avoids economic disruption while restoring critical industries; Trump highlighted agricultural exports (BBC News, Al Jazeera)",
+     "Confirmation: China's Commerce Ministry confirmed the deal following leaders' talks in Miami this month (BBC News)"
+    ],
+    "notYetConfirmed": [
+     "Whether President Trump will sign or modify the bipartisan bill tightening advanced American semiconductor export curbs to China (BBC News)"
+    ],
+    "whatHappensNext": [
+     "Negotiators continue trade and supply-chain talks under the extended pause through July 10, 2027, while the White House decides on the semiconductor export legislation (BBC News, Al Jazeera)"
+    ]
+   }
+  },
+  {
+   "id": "cuba-military-activity",
+   "region": "us",
+   "location": "Near Cuba",
+   "headline": "U.S. ramps up military activity near Cuba",
    "status": "sourced",
    "outlets": [
     {
      "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/"
-    }
-   ],
-   "officialSources": [],
-   "summary": "A cross-country winter storm is disrupting holiday travel across the U.S., with forecasts showing roughly 300 million people likely to be affected in some way (CBS News). The system already knocked out power for more than half a million people and disrupted flights in the Pacific Northwest with heavy snow, and now threatens the Gulf Coast, Southeast, and parts of the Ohio Valley with damaging winds, large hail, and possible tornadoes (CBS News). In Jasper County, Texas, a tornado ripped through Evadale, killing at least one person at a paper mill and damaging more than 100 homes (CBS News).",
-   "briefing": {
-    "quickFacts": [
-     "Reach: roughly 300 million people across the U.S. likely affected in some way (CBS News)",
-     "Prior impacts: more than 500,000 power outages and flight disruptions in the Pacific Northwest (CBS News)",
-     "Texas tornado: at least one person killed at an Evadale paper mill and more than 100 homes damaged in Jasper County (CBS News)"
-    ]
-   }
-  },
-  {
-   "id": "consumer-confidence",
-   "region": "us",
-   "location": "Nationwide",
-   "headline": "U.S. consumer confidence drops 10.2 points in December to 92.2",
-   "status": "sourced",
-   "outlets": [
-    {
-     "name": "prnewswire.com",
-     "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html"
-    }
-   ],
-   "officialSources": [],
-   "summary": "The Conference Board Consumer Confidence Index declined 10.2 points in December to 92.2, down from 102.4 in November, nearly reversing November's post-election surge (The Conference Board). The Present Situation Index fell 11.4 points to 119.9, and the Expectations Index fell 9.2 points to 73.8 (The Conference Board). Senior economist Fergus McCormick pointed to stock market losses, higher interest rates signaled by the Federal Reserve, persistent inflation, and perceptions of weakening job growth, partially offset by falling gas prices (The Conference Board).",
-   "briefing": {
-    "quickFacts": [
-     "Headline index: 92.2 in December, down 10.2 points from 102.4 in November (The Conference Board)",
-     "Components: Present Situation down 11.4 points to 119.9; Expectations down 9.2 points to 73.8 (The Conference Board)",
-     "Drivers: stock market losses, Federal Reserve rate signals, persistent inflation, and weaker job-growth views, partly offset by lower gas prices (The Conference Board)"
-    ]
-   }
-  },
-  {
-   "id": "kyiv-strikes",
-   "region": "world",
-   "location": "Kyiv, Zaporizhzhia, Dnipro",
-   "headline": "Russian strikes hit Ukraine hours before Christmas ceasefire",
-   "status": "sourced",
-   "outlets": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo"
+     "url": "https://www.cbsnews.com/news/united-states-cuba-military-activity-havana/"
     },
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire"
+     "name": "New York Post",
+     "url": "https://nypost.com/2026/12/23/us-news/trump-says-no-immediate-situation-requires-military-action-in-cuba/"
     }
    ],
    "officialSources": [],
-   "summary": "Russian drone and ballistic missile strikes hit Kyiv, Zaporizhzhia, and Dnipro hours before the first of three 48-hour holiday ceasefires scheduled to begin Wednesday night (BBC News, Reuters via Al Jazeera). Ukrainian authorities reported at least 10 people killed and two dozen injured, while Reuters reported at least 14 killed and dozens wounded (BBC News, Al Jazeera). President Volodymyr Zelenskyy said Russia launched around 30 ballistic missiles overnight plus cruise missiles Wednesday, hitting residential buildings, a school, and energy sites (BBC News, Al Jazeera).",
+   "summary": "U.S. military forces are expanding training exercises near Guantanamo Bay amid heightened tensions with Havana, with military sources confirming to CBS News that hundreds of troops \u2014 including Marines and Special Operations forces \u2014 are conducting maritime interdictions, vessel seizures, personnel recovery, and casualty evacuation drills while a U.S. naval hospital ship heads toward Latin America (CBS News). President Trump lowered the temperature Tuesday, telling Politico that \"no immediate situation\" requires military action in Cuba, though he added the U.S. would probably act if weapons turned up on the island (New York Post). Cuban President Miguel Diaz-Canel warned Saturday that any attacker would face \"hell on Earth,\" while Mexican President Claudia Sheinbaum and China urged against U.S. military action (CBS News).",
    "briefing": {
     "quickFacts": [
-     "Toll: at least 10 killed per Ukrainian authorities and BBC; at least 14 killed per Reuters and Al Jazeera",
-     "Scale: about 30 ballistic missiles overnight plus cruise missiles Wednesday morning hitting homes, a school, and energy sites (BBC News, Al Jazeera)",
-     "Timing: hours before the first of three 48-hour holiday ceasefires set to begin Wednesday night (BBC News)"
+     "Military activity: Marines and Special Operations forces conducting vessel-seizure and recovery exercises near Guantanamo Bay, with a naval hospital ship passing through the region (CBS News)",
+     "White House tone: Trump said Tuesday \"no immediate situation\" requires military action unless weapons turn up on the island (New York Post)",
+     "Regional reaction: Cuban President Miguel Diaz-Canel warned against any attack; Mexico and China spoke out against military action (CBS News)"
+    ],
+    "notYetConfirmed": [
+     "Whether Cuba has an active weapons program of the kind Trump cited; no public proof has been released and Trump said officials do not know that for a fact (New York Post)"
+    ],
+    "whatHappensNext": [
+     "U.S. training exercises continue near Guantanamo Bay as Washington maintains diplomatic and economic pressure on Havana (CBS News, New York Post)"
     ]
    }
   },
   {
-   "id": "trump-eisenkot-iran",
-   "region": "world",
-   "location": "Florida",
-   "headline": "Trump says no immediate plan for Iran after meeting new Israeli prime minister",
+   "id": "surveillance-court-fbi",
+   "region": "us",
+   "location": "Washington",
+   "headline": "Secret court faults federal agents over searches of Americans' data",
    "status": "sourced",
    "outlets": [
     {
-     "name": "CNN",
-     "url": "https://www.cnn.com/2026/12/22/politics/trump-eisenkot-meeting-iran"
+     "name": "govexec.com",
+     "url": "https://www.govexec.com/technology/2026/12/fbi-failed-track-some-searches-americans-data-under-contentious-surveillance-program-court-says/417981/"
     }
    ],
-   "officialSources": [],
-   "summary": "President Donald Trump said there is \"no immediate plan\" for new action against Iran after meeting new Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago on Tuesday (CNN). Eisenkot has been in office 12 days, making the talks Trump's first meeting with an Israeli leader other than Benjamin Netanyahu, who urged renewed action against Iran in a television interview earlier Tuesday (CNN). Trump praised Eisenkot and held open possible Israeli-Saudi normalization while standing by his decision to halt nearly $4 billion in U.S. aid to Israel (CNN).",
-   "briefing": {
-    "quickFacts": [
-     "Iran: Trump said there is \"no immediate plan\" for new action against Iran (CNN)",
-     "Israeli leadership: first Trump meeting with Prime Minister Gadi Eisenkot, 12 days into office (CNN)",
-     "Aid: Trump stood by halting nearly $4 billion in U.S. aid to Israel (CNN)"
-    ]
-   }
-  },
-  {
-   "id": "pennsylvania-medicaid",
-   "region": "us",
-   "location": "Pennsylvania",
-   "headline": "Federal watchdog estimates $35.5 million in unallowable Pennsylvania Medicaid payments",
-   "status": "sourced",
-   "outlets": [],
    "officialSources": [
-    "https://oig.hhs.gov/reports/all/2026/pennsylvania-made-at-least-355-million-in-unallowable-managed-care-capitation-payments-on-behalf-of-incarcerated-medicaid-enrollees/"
+    "https://www.intelligence.gov/ic-on-the-record-database/declassified/odni-releases-declassified-december-2026-foreign-intelligence-surveillance-court-of-review-opinion-foreign-intelligence-surveillance-court-march-2026-fisa-section-702-certification-opinion-and-related-procedures"
    ],
-   "summary": "The U.S. Department of Health and Human Services Office of Inspector General estimates Pennsylvania made at least $35.5 million in unallowable Medicaid managed-care capitation payments on behalf of incarcerated enrollees, including $29.0 million in federal funds (HHS Office of Inspector General). The sample-based audit reviewed 116 incarcerated Medicaid enrollees and found unallowable payments totaling $441,671 for 37 of them (HHS Office of Inspector General). The inspector general recommended refunding $29,032,556 in federal share, training county assistance caseworkers, strengthening recovery policies, and improving prison data matching with the Pennsylvania Department of Corrections; Pennsylvania agreed with all four recommendations (HHS Office of Inspector General).",
+   "summary": "A newly declassified March 17, 2026 opinion from the Foreign Intelligence Surveillance Court \u2014 released Monday by the Office of the Director of National Intelligence \u2014 found that the Federal Bureau of Investigation failed to properly record certain searches of Americans' data under Section 702 of the Foreign Intelligence Surveillance Act (Office of the Director of National Intelligence, Government Executive). Filtering tools allowed personnel to run additional queries without triggering required privacy safeguards, and officials initially underestimated the violations while allowing continued use of the features during review (Government Executive). The court wrote that government reporting on agencies' querying practices has been \"significantly incomplete,\" though the exact number of affected searches remains redacted days after Congress extended Section 702 through June 17, 2027, without adding a warrant requirement for U.S. person searches (Government Executive).",
    "briefing": {
     "quickFacts": [
-     "Estimate: at least $35.5 million in unallowable managed-care payments, including $29.0 million in federal funds (HHS Office of Inspector General)",
-     "Sample: 116 incarcerated enrollees reviewed; 37 had unallowable payments totaling $441,671 (HHS Office of Inspector General)",
-     "Response: Pennsylvania agreed with all four recommendations, including refunding the federal share and improving prison data matching (HHS Office of Inspector General)"
+     "Ruling: March 17 Foreign Intelligence Surveillance Court opinion declassified December 21 alongside a December 16 appellate ruling (Office of the Director of National Intelligence, Government Executive)",
+     "Findings: filtering tools allowed extra searches without triggering privacy safeguards; government reporting was \"significantly incomplete\" (Government Executive)",
+     "Redaction and timing: number of affected searches is redacted; release came days after Congress extended Section 702 through June 17, 2027, without a warrant rule (Government Executive)"
+    ],
+    "notYetConfirmed": [
+     "The total number of affected queries involving Americans' communications, which remains classified in the public version of the opinion (Government Executive)"
+    ],
+    "whatHappensNext": [
+     "Lawmakers pushing for stricter privacy rules and warrant requirements are expected to press the Federal Bureau of Investigation ahead of the next Section 702 expiration in June 2027 (Government Executive)"
     ]
    }
   }
  ],
  "audio": {
-  "url": "https://github.com/ljis-dot/ljiindustries-site/releases/download/briefed-2026-12-23/Briefed-2026-12-23-full-twohost.mp3",
-  "durationSeconds": 160.34,
+  "url": "https://github.com/ljis-dot/ljiindustries-site/releases/download/briefed-2026-12-24/Briefed-2026-12-24-full-twohost.mp3",
+  "durationSeconds": 160.313,
   "aiVoices": true,
   "chapters": [
    {
     "storyId": null,
     "title": null,
     "start": 0.0,
-    "end": 4.272
+    "end": 4.29
    },
    {
-    "storyId": "roblox-lawsuit",
-    "title": "Federal Trade Commission, Pennsylvania and Utah sue Roblox over child safety",
-    "start": 4.272,
-    "end": 28.558
+    "storyId": "snap-delay-order",
+    "title": "Farm bill delays state cost shift two years; same-day order tells Agriculture Department to recover mispayments",
+    "start": 4.29,
+    "end": 28.576
    },
    {
-    "storyId": "christmas-travel-storm",
-    "title": "Christmas week storm threatens travel for roughly 300 million Americans",
-    "start": 28.558,
-    "end": 51.751
+    "storyId": "core-inflation-pce",
+    "title": "Core inflation accelerated to 3.4% in November; overall inflation ran 3.8%, down from 3.9%",
+    "start": 28.576,
+    "end": 50.802
    },
    {
-    "storyId": "consumer-confidence",
-    "title": "U.S. consumer confidence drops 10.2 points in December to 92.2",
-    "start": 51.751,
-    "end": 77.19
+    "storyId": "ukraine-christmas-ceasefire",
+    "title": "48-hour holiday pause started Wednesday night after Russian strikes killed 17 to 20 people",
+    "start": 50.802,
+    "end": 76.568
    },
    {
-    "storyId": "kyiv-strikes",
-    "title": "Russian strikes hit Ukraine hours before Christmas ceasefire",
-    "start": 77.19,
-    "end": 102.329
+    "storyId": "china-trade-truce",
+    "title": "Tariff pause pushed from January 10 to July 10, 2027, confirmed by both governments",
+    "start": 76.568,
+    "end": 101.041
    },
    {
-    "storyId": "trump-eisenkot-iran",
-    "title": "Trump says no immediate plan for Iran after meeting new Israeli prime minister",
-    "start": 102.329,
-    "end": 126.488
+    "storyId": "cuba-military-activity",
+    "title": "Training drills expand near Guantanamo Bay as Trump says no immediate situation requires military action",
+    "start": 101.041,
+    "end": 126.141
    },
    {
-    "storyId": "pennsylvania-medicaid",
-    "title": "Federal watchdog estimates $35.5 million in unallowable Pennsylvania Medicaid payments",
-    "start": 126.488,
-    "end": 152.241
+    "storyId": "surveillance-court-fbi",
+    "title": "Declassified March ruling cites untracked queries and delayed fixes; affected count redacted",
+    "start": 126.141,
+    "end": 152.207
    },
    {
     "storyId": null,
     "title": "Close",
-    "start": 152.241,
-    "end": 160.307
+    "start": 152.207,
+    "end": 160.272
    }
   ]
  },
  "video": {
-  "url": "/briefed/media/2026-12-23/Briefed-2026-12-23-web.mp4",
-  "durationSeconds": 160.307,
+  "url": "/briefed/media/2026-12-24/Briefed-2026-12-24-web.mp4",
+  "durationSeconds": 160.272,
   "aiVoices": true,
   "chapters": [
    {
     "storyId": null,
     "title": "Intro",
     "start": 0.0,
-    "end": 4.272
+    "end": 4.29
    },
    {
-    "storyId": "roblox-lawsuit",
-    "title": "Federal Trade Commission, Pennsylvania and Utah sue Roblox over child safety",
-    "start": 4.272,
-    "end": 28.558
+    "storyId": "snap-delay-order",
+    "title": "Farm bill delays state cost shift two years; same-day order tells Agriculture Department to recover mispayments",
+    "start": 4.29,
+    "end": 28.576
    },
    {
-    "storyId": "christmas-travel-storm",
-    "title": "Christmas week storm threatens travel for roughly 300 million Americans",
-    "start": 28.558,
-    "end": 51.751
+    "storyId": "core-inflation-pce",
+    "title": "Core inflation accelerated to 3.4% in November; overall inflation ran 3.8%, down from 3.9%",
+    "start": 28.576,
+    "end": 50.802
    },
    {
-    "storyId": "consumer-confidence",
-    "title": "U.S. consumer confidence drops 10.2 points in December to 92.2",
-    "start": 51.751,
-    "end": 77.19
+    "storyId": "ukraine-christmas-ceasefire",
+    "title": "48-hour holiday pause started Wednesday night after Russian strikes killed 17 to 20 people",
+    "start": 50.802,
+    "end": 76.568
    },
    {
-    "storyId": "kyiv-strikes",
-    "title": "Russian strikes hit Ukraine hours before Christmas ceasefire",
-    "start": 77.19,
-    "end": 102.329
+    "storyId": "china-trade-truce",
+    "title": "Tariff pause pushed from January 10 to July 10, 2027, confirmed by both governments",
+    "start": 76.568,
+    "end": 101.041
    },
    {
-    "storyId": "trump-eisenkot-iran",
-    "title": "Trump says no immediate plan for Iran after meeting new Israeli prime minister",
-    "start": 102.329,
-    "end": 126.488
+    "storyId": "cuba-military-activity",
+    "title": "Training drills expand near Guantanamo Bay as Trump says no immediate situation requires military action",
+    "start": 101.041,
+    "end": 126.141
    },
    {
-    "storyId": "pennsylvania-medicaid",
-    "title": "Federal watchdog estimates $35.5 million in unallowable Pennsylvania Medicaid payments",
-    "start": 126.488,
-    "end": 152.241
+    "storyId": "surveillance-court-fbi",
+    "title": "Declassified March ruling cites untracked queries and delayed fixes; affected count redacted",
+    "start": 126.141,
+    "end": 152.207
    },
    {
     "storyId": null,
     "title": "Close",
-    "start": 152.241,
-    "end": 160.307
+    "start": 152.207,
+    "end": 160.272
    }
   ],
-  "poster": "/briefed/media/2026-12-23/Briefed-2026-12-23-poster.jpg"
+  "poster": "/briefed/media/2026-12-24/Briefed-2026-12-24-poster.jpg"
  }
 }
