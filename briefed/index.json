@@ -2,6 +2,13 @@
  "schemaVersion": 1,
  "editions": [
   {
+   "date": "2026-12-25",
+   "lead": "Trump orders federal review of corporate white-collar job offshoring",
+   "url": "/briefed/2026-12-25/",
+   "json": "/briefed/2026-12-25.json",
+   "hasAudio": true
+  },
+  {
    "date": "2026-12-24",
    "lead": "Trump signs food stamp delay, then moves to bill states for negligent payments",
    "url": "/briefed/2026-12-24/",

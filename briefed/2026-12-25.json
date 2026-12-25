@@ -1,0 +1,280 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-12-25",
+ "generatedAt": "2026-12-25",
+ "stories": [
+  {
+   "id": "white-collar-offshoring",
+   "region": "us",
+   "location": "Washington",
+   "headline": "Trump orders federal review of corporate white-collar job offshoring",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "The Hill",
+     "url": "https://thehill.com/homenews/administration/6302055-administration-investigates-white-collar-offshoring/"
+    },
+    {
+     "name": "thestreet.com",
+     "url": "https://www.thestreet.com/retail/krogers-hiring-plan-doesnt-change-its-massive-india-move"
+    }
+   ],
+   "officialSources": [
+    "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/"
+   ],
+   "summary": "President Donald Trump signed a presidential memorandum on Christmas Eve ordering a federal review of corporate white-collar job offshoring, citing nearly 1,800 overseas corporate hubs employing an estimated 2 million workers \u2014 up about 27% over four years \u2014 alongside Kroger's plan to cut 3,000 U.S. corporate jobs, or 37% of its corporate workforce (White House, The Hill, TheStreet). The memorandum directs the Council of Economic Advisers, the Commerce Department, and the Labor Department to estimate U.S. job and wage losses within 45 days (White House, The Hill). It also directs domestic policy and budget officials to assess within 90 days how federal procurement powers could be used to discourage or prohibit offshoring by federal contractors (White House, The Hill).",
+   "briefing": {
+    "quickFacts": [
+     "Scale cited: nearly 1,800 overseas corporate hubs employing an estimated 2 million workers, up about 27% over four years (White House)",
+     "Corporate example: cites Kroger's plan to cut 3,000 U.S. corporate jobs, about 37% of its corporate workforce (White House, TheStreet)",
+     "Deadlines: 45 days for economic, Commerce, and Labor officials to measure U.S. job and wage losses; 90 days for policy and budget officials to weigh federal contractor limits (White House, The Hill)"
+    ],
+    "notYetConfirmed": [
+     "Which specific federal procurement rules or contract clauses officials will propose after the 90-day review, or whether legal challenges will emerge"
+    ],
+    "whatHappensNext": [
+     "Federal economic agencies deliver the 45-day job and wage impact estimate in early February 2027, followed by the 90-day federal contractor procurement review in March 2027 (White House)"
+    ]
+   }
+  },
+  {
+   "id": "hormuz-tanker-attacks",
+   "region": "world",
+   "location": "Gulf of Oman / Hormuz",
+   "headline": "Tanker attacks widen near Strait of Hormuz as U.S. and Iran clash over cause",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz"
+    },
+    {
+     "name": "thenationalnews.com",
+     "url": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/"
+    },
+    {
+     "name": "turkiyetoday.com",
+     "url": "https://www.turkiyetoday.com/region/us-says-iran-lying-about-tankers-hitting-mines-in-hormuz-3235209"
+    }
+   ],
+   "officialSources": [],
+   "summary": "India's Foreign Ministry said two Indian crew members are missing and three were injured after the Nicaragua-flagged oil tanker MT AL TARF was struck off the coast of Oman on December 24, as weekly Strait of Hormuz crossings fell 41.4% from 215 to 126 (AFP / Al Jazeera, The National). Iran's military claimed multiple tankers struck naval sea mines, and Foreign Minister Abbas Araghchi said December 25 that reopening the strait depends on the United States ending the war (Al Jazeera, T\u00fcrkiye Today). U.S. Treasury Secretary Scott Bessent said Iran's leadership is \"lying\" about mines, while shipping industry sources and an Agence France-Presse analysis pointed to drone and missile strikes (Al Jazeera, The National). Roughly a fifth of global oil and liquefied natural gas transits the Strait of Hormuz, where U.S. forces are directly engaged (Al Jazeera, The National).",
+   "briefing": {
+    "quickFacts": [
+     "Casualties: two Indian crew members missing and three injured after oil tanker MT AL TARF was struck off Oman on December 24 (India Foreign Ministry via Al Jazeera / AFP)",
+     "Traffic drop: Strait of Hormuz transits fell 41.4% last week, from 215 crossings down to 126 (The National, Al Jazeera)",
+     "Disputed cause: Iran claims sea mines and ties reopening to ending the war; U.S. Treasury Secretary Scott Bessent called Iran's claim a lie, while industry sources and AFP point to drone and missile strikes (Al Jazeera, T\u00fcrkiye Today)"
+    ],
+    "notYetConfirmed": [
+     "Independent forensic verification of the exact munitions that struck MT AL TARF and whether the two missing Indian crew members have been located"
+    ],
+    "whatHappensNext": [
+     "Search efforts continue off Oman as commercial shippers reassess Persian Gulf transits amid elevated global oil and liquefied natural gas supply risk (Al Jazeera, The National)"
+    ]
+   }
+  },
+  {
+   "id": "pentagon-cyber-strategy",
+   "region": "us",
+   "location": "Washington",
+   "headline": "Pentagon unveils 2026 cyber strategy using AI and private contractors",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "defenseone.com",
+     "url": "https://www.defenseone.com/policy/2026/12/pentagon-firms-cyber-operations-strategy/417984/"
+    },
+    {
+     "name": "defensescoop.com",
+     "url": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/"
+    }
+   ],
+   "officialSources": [
+    "https://www.war.gov/News/News-Stories/Article/Article/4685805/new-strategy-positions-cyber-as-tool-for-national-power"
+   ],
+   "summary": "The Pentagon published an unclassified summary of its 2026 Cyber Strategy on December 24, replacing a September 2023 framework written before recent rapid advances in generative artificial intelligence (Pentagon, Defense One, DefenseScoop). Signed by Defense Secretary Pete Hegseth, the strategy directs the military to integrate cyber operations across military campaigns and prioritize defending against AI-enabled adversary attacks (Pentagon, DefenseScoop). It also calls for hiring private-sector firms to help execute U.S. cyber operations as officials work to speed up deployment and keep pace with fast-moving technology (Defense One, DefenseScoop).",
+   "briefing": {
+    "quickFacts": [
+     "Leadership: unclassified 2026 Cyber Strategy summary signed by Defense Secretary Pete Hegseth, replacing the September 2023 framework (Pentagon, DefenseScoop)",
+     "Core priorities: integrating cyber across military campaigns and defending against AI-enabled adversary attacks (Pentagon, DefenseScoop)",
+     "Private-sector role: calls for hiring private firms to help execute U.S. cyber operations (Defense One, DefenseScoop)"
+    ],
+    "notYetConfirmed": [
+     "Details of the classified portions of the strategy, contract budgets, and legal guardrails governing private firms executing operational cyber missions"
+    ],
+    "whatHappensNext": [
+     "Defense acquisition and cyber command officials move to implement the new framework and outline contracting rules for commercial cyber partners in 2027 (Defense One, DefenseScoop)"
+    ]
+   }
+  },
+  {
+   "id": "christmas-storm",
+   "region": "us",
+   "location": "Northeast / Midwest",
+   "headline": "Christmas storm delays over 7,600 flights and puts 50 million under flood watches",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/winter-storm-brings-heavy-midwest-snow-threatens-holiday/story?id=139142805"
+    },
+    {
+     "name": "mainemorningstar.com",
+     "url": "https://mainemorningstar.com/2026/12/24/christmas-eve-storm-knocks-out-power-for-30000-mainers-with-more-rain-and-winds-to-come/"
+    }
+   ],
+   "officialSources": [],
+   "summary": "A cross-country storm system canceled more than 770 U.S. flights and delayed over 7,600 on Christmas Eve according to FlightAware, triggering ground stops across all three New York City-area airports (CBS News, ABC News). Central Park recorded at least 2.65 inches of rain on Christmas Eve \u2014 its wettest December day since 1941 \u2014 while more than 50 million people from Delaware to Maine remained under flood watches into Christmas morning (CBS News, ABC News). In Maine, heavy rain and gusty winds knocked out power to more than 30,000 utility customers (Maine Morning Star).",
+   "briefing": {
+    "quickFacts": [
+     "Air travel: 770+ U.S. flights canceled and 7,600+ delayed on Christmas Eve, with ground stops at all three New York City-area airports (FlightAware via CBS News, ABC News)",
+     "Record rainfall: Central Park recorded at least 2.65 inches of rain, its wettest December day since 1941 (CBS News)",
+     "Floods and outages: 50 million+ people under flood watches from Delaware to Maine into Christmas morning; 30,000+ Maine utility customers lost power (CBS News, Maine Morning Star)"
+    ],
+    "notYetConfirmed": [
+     "Final Christmas Day flight cancellation totals and full restoration timelines for remaining Maine power outages"
+    ],
+    "whatHappensNext": [
+     "Utility crews continue restoration work across New England as rain tapers off and post-holiday travelers face lingering flight backlogs through the weekend (CBS News, Maine Morning Star)"
+    ]
+   }
+  },
+  {
+   "id": "child-care-ownership",
+   "region": "us",
+   "location": "Nationwide",
+   "headline": "Watchdog finds investor-owned firms run 8 of 10 biggest child care chains",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "commondreams.org",
+     "url": "https://www.commondreams.org/news/private-equity-childcare-gao"
+    }
+   ],
+   "officialSources": [
+    "https://www.gao.gov/products/gao-27-108109"
+   ],
+   "summary": "A December 22 Government Accountability Office report (GAO-27-108109) found that private equity firms or publicly traded companies own eight of the 10 largest U.S. child care chains (Government Accountability Office, Common Dreams). Together, those chains account for more than 765,000 child care slots across over 5,200 centers in 46 states, a 22% capacity increase since 2016 (Government Accountability Office). The federal watchdog reported that those centers are concentrated in higher-income urban areas, leave acceptance of federal child care subsidies to individual centers, and drew mixed feedback from parents and staff over fees and operational control (Government Accountability Office, Common Dreams).",
+   "briefing": {
+    "quickFacts": [
+     "Ownership: private equity firms or publicly traded companies own 8 of the 10 largest U.S. child care chains (Government Accountability Office)",
+     "Scale and growth: over 765,000 slots across 5,200+ centers in 46 states, up 22% in capacity since 2016 (Government Accountability Office)",
+     "Access and feedback: centers cluster in higher-income urban areas, leave federal subsidy acceptance to individual sites, and drew mixed parent and staff feedback over fees and control (Government Accountability Office, Common Dreams)"
+    ],
+    "notYetConfirmed": [
+     "Whether federal lawmakers will introduce new disclosure or subsidy rules for investor-owned child care chains in the next Congress"
+    ],
+    "whatHappensNext": [
+     "Congressional committees and state child care regulators review the Government Accountability Office findings as states administer federal child care assistance programs in 2027 (Government Accountability Office)"
+    ]
+   }
+  }
+ ],
+ "audio": {
+  "url": "https://github.com/ljis-dot/ljiindustries-site/releases/download/briefed-2026-12-25/Briefed-2026-12-25-full-twohost.mp3",
+  "durationSeconds": 162.403,
+  "aiVoices": true,
+  "chapters": [
+   {
+    "storyId": null,
+    "title": null,
+    "start": 0.0,
+    "end": 4.29
+   },
+   {
+    "storyId": "white-collar-offshoring",
+    "title": "Memo cites 1,800 overseas hubs (2M workers) and Kroger's 3,000 corporate cuts; 45-day impact study and 90-day contractor review",
+    "start": 4.29,
+    "end": 34.01
+   },
+   {
+    "storyId": "hormuz-tanker-attacks",
+    "title": "Two Indian crew missing, three injured on Al Tarf off Oman; transits fell 41.4%; Iran claims mines while U.S. and industry cite strikes",
+    "start": 34.01,
+    "end": 67.769
+   },
+   {
+    "storyId": "pentagon-cyber-strategy",
+    "title": "Signed by Defense Secretary Pete Hegseth; integrates cyber across campaigns, counters AI threats, and hires private firms",
+    "start": 67.769,
+    "end": 97.362
+   },
+   {
+    "storyId": "christmas-storm",
+    "title": "770+ flights canceled, NYC airport ground stops, 2.65 in. Central Park rain (wettest Dec. day since 1941), 30,000+ Maine outages",
+    "start": 97.362,
+    "end": 125.022
+   },
+   {
+    "storyId": "child-care-ownership",
+    "title": "GAO report finds 765,000+ slots across 5,200+ centers in 46 states (+22% since 2016) owned by private equity or public firms",
+    "start": 125.022,
+    "end": 154.301
+   },
+   {
+    "storyId": null,
+    "title": "Close",
+    "start": 154.301,
+    "end": 162.366
+   }
+  ]
+ },
+ "video": {
+  "url": "/briefed/media/2026-12-25/Briefed-2026-12-25-web.mp4",
+  "durationSeconds": 162.366,
+  "aiVoices": true,
+  "chapters": [
+   {
+    "storyId": null,
+    "title": "Intro",
+    "start": 0.0,
+    "end": 4.29
+   },
+   {
+    "storyId": "white-collar-offshoring",
+    "title": "Memo cites 1,800 overseas hubs (2M workers) and Kroger's 3,000 corporate cuts; 45-day impact study and 90-day contractor review",
+    "start": 4.29,
+    "end": 34.01
+   },
+   {
+    "storyId": "hormuz-tanker-attacks",
+    "title": "Two Indian crew missing, three injured on Al Tarf off Oman; transits fell 41.4%; Iran claims mines while U.S. and industry cite strikes",
+    "start": 34.01,
+    "end": 67.769
+   },
+   {
+    "storyId": "pentagon-cyber-strategy",
+    "title": "Signed by Defense Secretary Pete Hegseth; integrates cyber across campaigns, counters AI threats, and hires private firms",
+    "start": 67.769,
+    "end": 97.362
+   },
+   {
+    "storyId": "christmas-storm",
+    "title": "770+ flights canceled, NYC airport ground stops, 2.65 in. Central Park rain (wettest Dec. day since 1941), 30,000+ Maine outages",
+    "start": 97.362,
+    "end": 125.022
+   },
+   {
+    "storyId": "child-care-ownership",
+    "title": "GAO report finds 765,000+ slots across 5,200+ centers in 46 states (+22% since 2016) owned by private equity or public firms",
+    "start": 125.022,
+    "end": 154.301
+   },
+   {
+    "storyId": null,
+    "title": "Close",
+    "start": 154.301,
+    "end": 162.366
+   }
+  ],
+  "poster": "/briefed/media/2026-12-25/Briefed-2026-12-25-poster.jpg"
+ }
+}

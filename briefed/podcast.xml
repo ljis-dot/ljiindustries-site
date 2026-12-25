@@ -6,7 +6,7 @@
     <language>en-us</language>
     <copyright>Briefed News</copyright>
     <description>The day's top US news in about two minutes, facts only, every story checked against at least two outlets. Full edition and sources at ljiindustries.com/briefed.</description>
-    <lastBuildDate>Thu, 24 Dec 2026 07:00:00 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 07:00:00 -0500</lastBuildDate>
     <atom:link href="https://ljiindustries.com/briefed/podcast.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://ljiindustries.com/briefed/podcast-cover.jpg</url>
@@ -25,6 +25,18 @@
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Briefed · Fri, Dec 25: Trump orders federal review of corporate white-collar job offshoring</title>
+      <description>President Trump ordered a federal review of white-collar job offshoring, citing 1,800 overseas hubs and 2 million workers. Also: Hormuz tanker attacks widen, the Pentagon unveils an AI cyber strategy using private firms, a Christmas storm delays 7,600+ flights, and a watchdog finds investor-owned firms run 8 of 10 top child care chains. Full edition and sources: ljiindustries.com/briefed/2026-12-25/</description>
+      <link>https://ljiindustries.com/briefed/2026-12-25/</link>
+      <guid isPermaLink="false">briefed-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 07:00:00 -0500</pubDate>
+      <enclosure url="https://ljiindustries.com/briefed/2026-12-25/Briefed-2026-12-25.mp3" length="3248631" type="audio/mpeg"/>
+      <itunes:title>Briefed · Fri, Dec 25: Trump orders federal review of corporate white-collar job offshoring</itunes:title>
+      <itunes:author>Briefed News</itunes:author>
+      <itunes:duration>2:42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Briefed · Thu, Dec 24: Trump signs food stamp delay, then moves to bill states for negligent payments</title>
       <description>President Trump signed a five-year farm bill delaying a food stamp cost shift to states, then ordered the Agriculture Department to recover negligent or fraudulent payments. Also: core inflation hitting a three-year high of 3.4%; a 48-hour Ukraine Christmas ceasefire; a six-month U.S.-China trade truce; U.S. military drills near Cuba; and a secret court faulting federal data searches. Sources: ljiindustries.com/briefed/2026-12-24/</description>

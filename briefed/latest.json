@@ -1,203 +1,186 @@
 {
  "schemaVersion": 1,
- "date": "2026-12-24",
- "generatedAt": "2026-12-24",
+ "date": "2026-12-25",
+ "generatedAt": "2026-12-25",
  "stories": [
   {
-   "id": "snap-delay-order",
+   "id": "white-collar-offshoring",
    "region": "us",
-   "location": "Florida / Washington",
-   "headline": "Trump signs food stamp delay, then moves to bill states for negligent payments",
+   "location": "Washington",
+   "headline": "Trump orders federal review of corporate white-collar job offshoring",
    "status": "sourced",
    "outlets": [
     {
-     "name": "stateline.org",
-     "url": "https://stateline.org/2026/12/23/repub/trump-signs-farm-bill-along-with-order-weakening-food-assistance-provision/"
+     "name": "The Hill",
+     "url": "https://thehill.com/homenews/administration/6302055-administration-investigates-white-collar-offshoring/"
+    },
+    {
+     "name": "thestreet.com",
+     "url": "https://www.thestreet.com/retail/krogers-hiring-plan-doesnt-change-its-massive-india-move"
     }
    ],
    "officialSources": [
-    "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program/"
+    "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/"
    ],
-   "summary": "President Donald Trump signed a five-year bipartisan farm bill Wednesday in Palm Beach, Florida, that revamps agricultural programs for the first time since 2018, allows year-round sales of 15% ethanol fuel, and delays for two years a provision shifting more food stamp costs onto states (Stateline). The same day, Trump signed an executive order directing the Agriculture Department to immediately use existing statutory authority to recover from states the full value of food stamp benefits improperly issued because of state negligence or fraud, and to propose an updated negligence standard within 90 days (White House, Stateline). Trump praised the bipartisan farm bill while calling the two-year food stamp delay \"a weakness,\" drawing sharp criticism from Democrats whose support for the law depended in part on that reprieve (Stateline).",
+   "summary": "President Donald Trump signed a presidential memorandum on Christmas Eve ordering a federal review of corporate white-collar job offshoring, citing nearly 1,800 overseas corporate hubs employing an estimated 2 million workers \u2014 up about 27% over four years \u2014 alongside Kroger's plan to cut 3,000 U.S. corporate jobs, or 37% of its corporate workforce (White House, The Hill, TheStreet). The memorandum directs the Council of Economic Advisers, the Commerce Department, and the Labor Department to estimate U.S. job and wage losses within 45 days (White House, The Hill). It also directs domestic policy and budget officials to assess within 90 days how federal procurement powers could be used to discourage or prohibit offshoring by federal contractors (White House, The Hill).",
    "briefing": {
     "quickFacts": [
-     "Farm bill: five-year bipartisan law delays shifting food stamp costs to states for two years and allows year-round 15% ethanol sales (Stateline)",
-     "Executive order: directs Agriculture Secretary Brooke Rollins to immediately recover improperly paid benefits tied to state negligence or fraud (White House)",
-     "Rulemaking deadline: Agriculture Department must propose an updated state negligence standard within 90 days (White House)"
+     "Scale cited: nearly 1,800 overseas corporate hubs employing an estimated 2 million workers, up about 27% over four years (White House)",
+     "Corporate example: cites Kroger's plan to cut 3,000 U.S. corporate jobs, about 37% of its corporate workforce (White House, TheStreet)",
+     "Deadlines: 45 days for economic, Commerce, and Labor officials to measure U.S. job and wage losses; 90 days for policy and budget officials to weigh federal contractor limits (White House, The Hill)"
     ],
     "notYetConfirmed": [
-     "How much states would owe under the Agriculture Department's forthcoming negligence standard or how courts would view challenges to the executive order"
+     "Which specific federal procurement rules or contract clauses officials will propose after the 90-day review, or whether legal challenges will emerge"
     ],
     "whatHappensNext": [
-     "The Agriculture Department begins recovery actions under existing law and prepares a proposed rule within 90 days as incoming Democratic majorities take office in Congress in January (White House, Stateline)"
+     "Federal economic agencies deliver the 45-day job and wage impact estimate in early February 2027, followed by the 90-day federal contractor procurement review in March 2027 (White House)"
     ]
    }
   },
   {
-   "id": "core-inflation-pce",
-   "region": "us",
-   "location": "Nationwide",
-   "headline": "Core inflation hits a three-year high of 3.4%",
+   "id": "hormuz-tanker-attacks",
+   "region": "world",
+   "location": "Gulf of Oman / Hormuz",
+   "headline": "Tanker attacks widen near Strait of Hormuz as U.S. and Iran clash over cause",
    "status": "sourced",
    "outlets": [
     {
-     "name": "latimes.com",
-     "url": "https://www.latimes.com/business/story/2026-12-23/feds-favored-inflation-measure-shows-prices-climbed-3-8-last-month-above-central-banks-target"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast"
     },
     {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz"
+    },
+    {
+     "name": "thenationalnews.com",
+     "url": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/"
+    },
+    {
+     "name": "turkiyetoday.com",
+     "url": "https://www.turkiyetoday.com/region/us-says-iran-lying-about-tankers-hitting-mines-in-hormuz-3235209"
+    }
+   ],
+   "officialSources": [],
+   "summary": "India's Foreign Ministry said two Indian crew members are missing and three were injured after the Nicaragua-flagged oil tanker MT AL TARF was struck off the coast of Oman on December 24, as weekly Strait of Hormuz crossings fell 41.4% from 215 to 126 (AFP / Al Jazeera, The National). Iran's military claimed multiple tankers struck naval sea mines, and Foreign Minister Abbas Araghchi said December 25 that reopening the strait depends on the United States ending the war (Al Jazeera, T\u00fcrkiye Today). U.S. Treasury Secretary Scott Bessent said Iran's leadership is \"lying\" about mines, while shipping industry sources and an Agence France-Presse analysis pointed to drone and missile strikes (Al Jazeera, The National). Roughly a fifth of global oil and liquefied natural gas transits the Strait of Hormuz, where U.S. forces are directly engaged (Al Jazeera, The National).",
+   "briefing": {
+    "quickFacts": [
+     "Casualties: two Indian crew members missing and three injured after oil tanker MT AL TARF was struck off Oman on December 24 (India Foreign Ministry via Al Jazeera / AFP)",
+     "Traffic drop: Strait of Hormuz transits fell 41.4% last week, from 215 crossings down to 126 (The National, Al Jazeera)",
+     "Disputed cause: Iran claims sea mines and ties reopening to ending the war; U.S. Treasury Secretary Scott Bessent called Iran's claim a lie, while industry sources and AFP point to drone and missile strikes (Al Jazeera, T\u00fcrkiye Today)"
+    ],
+    "notYetConfirmed": [
+     "Independent forensic verification of the exact munitions that struck MT AL TARF and whether the two missing Indian crew members have been located"
+    ],
+    "whatHappensNext": [
+     "Search efforts continue off Oman as commercial shippers reassess Persian Gulf transits amid elevated global oil and liquefied natural gas supply risk (Al Jazeera, The National)"
+    ]
+   }
+  },
+  {
+   "id": "pentagon-cyber-strategy",
+   "region": "us",
+   "location": "Washington",
+   "headline": "Pentagon unveils 2026 cyber strategy using AI and private contractors",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "defenseone.com",
+     "url": "https://www.defenseone.com/policy/2026/12/pentagon-firms-cyber-operations-strategy/417984/"
+    },
+    {
+     "name": "defensescoop.com",
+     "url": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/"
     }
    ],
    "officialSources": [
-    "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+    "https://www.war.gov/News/News-Stories/Article/Article/4685805/new-strategy-positions-cyber-as-tool-for-national-power"
    ],
-   "summary": "The Federal Reserve's preferred inflation gauge showed core inflation accelerating to a three-year high of 3.4% year over year in November, excluding volatile food and energy costs, according to Commerce Department data released Wednesday (Bureau of Economic Analysis, CNBC, Los Angeles Times). Overall inflation on the personal consumption expenditures index ran 3.8% from a year earlier, down slightly from a revised 3.9% in October, but above the 3.7% economist consensus and well above the central bank's 2% target (CNBC, Los Angeles Times). On a monthly basis, overall consumer costs rose 0.1% as gasoline fell, core costs rose 0.2%, personal income increased 0.3% ($94.3 billion), and consumer spending rose 0.4% ($89.2 billion) (Bureau of Economic Analysis, Los Angeles Times).",
+   "summary": "The Pentagon published an unclassified summary of its 2026 Cyber Strategy on December 24, replacing a September 2023 framework written before recent rapid advances in generative artificial intelligence (Pentagon, Defense One, DefenseScoop). Signed by Defense Secretary Pete Hegseth, the strategy directs the military to integrate cyber operations across military campaigns and prioritize defending against AI-enabled adversary attacks (Pentagon, DefenseScoop). It also calls for hiring private-sector firms to help execute U.S. cyber operations as officials work to speed up deployment and keep pace with fast-moving technology (Defense One, DefenseScoop).",
    "briefing": {
     "quickFacts": [
-     "Core inflation: 3.4% year over year in November, the highest since November 2023, and up 0.2% from October (Bureau of Economic Analysis, Los Angeles Times, CNBC)",
-     "Overall inflation: 3.8% year over year, down from a revised 3.9% in October, versus the Federal Reserve's 2% target (CNBC, Los Angeles Times)",
-     "Spending and income: personal consumption expenditures rose 0.4% ($89.2 billion) and personal income rose 0.3% ($94.3 billion), with a 4.2% saving rate (Bureau of Economic Analysis)"
+     "Leadership: unclassified 2026 Cyber Strategy summary signed by Defense Secretary Pete Hegseth, replacing the September 2023 framework (Pentagon, DefenseScoop)",
+     "Core priorities: integrating cyber across military campaigns and defending against AI-enabled adversary attacks (Pentagon, DefenseScoop)",
+     "Private-sector role: calls for hiring private firms to help execute U.S. cyber operations (Defense One, DefenseScoop)"
     ],
     "notYetConfirmed": [
-     "Whether the Federal Reserve will raise interest rates again in early 2027 after raising its benchmark rate twice already"
+     "Details of the classified portions of the strategy, contract budgets, and legal guardrails governing private firms executing operational cyber missions"
     ],
     "whatHappensNext": [
-     "Federal Reserve policymakers weigh the elevated November inflation reading ahead of their first rate decision of 2027 (CNBC, Los Angeles Times)"
+     "Defense acquisition and cyber command officials move to implement the new framework and outline contracting rules for commercial cyber partners in 2027 (Defense One, DefenseScoop)"
     ]
    }
   },
   {
-   "id": "ukraine-christmas-ceasefire",
-   "region": "foreign",
-   "location": "Nationwide",
-   "headline": "Russia and Ukraine begin Christmas ceasefire after deadly barrage",
-   "status": "sourced",
-   "outlets": [
-    {
-     "name": "pbs.org",
-     "url": "https://www.pbs.org/newshour/world/an-hourslong-russian-barrage-ahead-of-a-christmas-ceasefire-kills-17-people-in-ukraine"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
-    }
-   ],
-   "officialSources": [],
-   "summary": "Russia and Ukraine began the first of three U.S.-brokered 48-hour holiday ceasefires Wednesday night, running through Friday, December 25 (Associated Press / PBS News, Al Jazeera). Hours before the truce took effect, an hourslong Russian missile and drone barrage killed 17 people across Ukraine according to the Associated Press \u2014 with Al Jazeera later reporting at least 20 killed, including strikes in Kyiv and Zaporizhzhia \u2014 and forced authorities to close a damaged bridge in Kyiv (Associated Press / PBS News, Al Jazeera). On Thursday, Ukrainian President Volodymyr Zelenskyy proposed extending the three scheduled holiday truces into a continuous two-week pause through January 7, while Kremlin spokesman Dmitry Peskov said there had been no talk of an extension and Russia's Defense Ministry accused Ukraine of truce violations (Al Jazeera).",
-   "briefing": {
-    "quickFacts": [
-     "Ceasefire schedule: first 48-hour U.S.-brokered truce began Wednesday night through December 25, with two more planned for New Year's and Orthodox Christmas (Associated Press / PBS News, Al Jazeera)",
-     "Pre-truce toll: 17 killed and dozens wounded in a barrage of missiles and drones (Associated Press / PBS News); Al Jazeera later reported at least 20 killed (Al Jazeera)",
-     "Extension dispute: Zelenskyy proposed a full two-week pause through January 7; the Kremlin said no extension talks have occurred and Russia alleged Ukrainian violations (Al Jazeera)"
-    ],
-    "notYetConfirmed": [
-     "Russia's allegations of hundreds of Ukrainian drone and artillery violations during the ceasefire, which Ukraine had not immediately commented on (Al Jazeera)"
-    ],
-    "whatHappensNext": [
-     "Whether the Christmas pause holds through Friday and leads into the second scheduled 48-hour ceasefire around New Year's (Associated Press / PBS News, Al Jazeera)"
-    ]
-   },
-   "whyItMattersToUS": "The three 48-hour holiday ceasefires were brokered by the United States after President Trump held separate calls with Ukrainian President Volodymyr Zelenskyy and Russian President Vladimir Putin."
-  },
-  {
-   "id": "china-trade-truce",
+   "id": "christmas-storm",
    "region": "us",
-   "location": "USA / China",
-   "headline": "U.S. and China extend trade truce by six months",
-   "status": "sourced",
-   "outlets": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
-    }
-   ],
-   "officialSources": [],
-   "summary": "The United States and China agreed to extend their October 2025 trade truce by six months, pushing the expiration date from January 10 to July 10, 2027 (BBC News, Al Jazeera). Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced the extension Wednesday, saying it avoids unnecessary disruption to the economy while Washington intensifies efforts to restore critical industries (BBC News, Al Jazeera). China's Commerce Ministry confirmed the agreement, citing consensus reached during the two leaders' meeting in Miami this month, while President Trump praised the extension as a boost for American farmers even as he weighs a bipartisan bill tightening advanced semiconductor export restrictions (BBC News, Al Jazeera).",
-   "briefing": {
-    "quickFacts": [
-     "New deadline: trade truce extended six months from January 10 to July 10, 2027 (BBC News, Al Jazeera)",
-     "U.S. rationale: Bessent and Greer said the pause avoids economic disruption while restoring critical industries; Trump highlighted agricultural exports (BBC News, Al Jazeera)",
-     "Confirmation: China's Commerce Ministry confirmed the deal following leaders' talks in Miami this month (BBC News)"
-    ],
-    "notYetConfirmed": [
-     "Whether President Trump will sign or modify the bipartisan bill tightening advanced American semiconductor export curbs to China (BBC News)"
-    ],
-    "whatHappensNext": [
-     "Negotiators continue trade and supply-chain talks under the extended pause through July 10, 2027, while the White House decides on the semiconductor export legislation (BBC News, Al Jazeera)"
-    ]
-   }
-  },
-  {
-   "id": "cuba-military-activity",
-   "region": "us",
-   "location": "Near Cuba",
-   "headline": "U.S. ramps up military activity near Cuba",
+   "location": "Northeast / Midwest",
+   "headline": "Christmas storm delays over 7,600 flights and puts 50 million under flood watches",
    "status": "sourced",
    "outlets": [
     {
      "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/united-states-cuba-military-activity-havana/"
+     "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/"
     },
     {
-     "name": "New York Post",
-     "url": "https://nypost.com/2026/12/23/us-news/trump-says-no-immediate-situation-requires-military-action-in-cuba/"
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/winter-storm-brings-heavy-midwest-snow-threatens-holiday/story?id=139142805"
+    },
+    {
+     "name": "mainemorningstar.com",
+     "url": "https://mainemorningstar.com/2026/12/24/christmas-eve-storm-knocks-out-power-for-30000-mainers-with-more-rain-and-winds-to-come/"
     }
    ],
    "officialSources": [],
-   "summary": "U.S. military forces are expanding training exercises near Guantanamo Bay amid heightened tensions with Havana, with military sources confirming to CBS News that hundreds of troops \u2014 including Marines and Special Operations forces \u2014 are conducting maritime interdictions, vessel seizures, personnel recovery, and casualty evacuation drills while a U.S. naval hospital ship heads toward Latin America (CBS News). President Trump lowered the temperature Tuesday, telling Politico that \"no immediate situation\" requires military action in Cuba, though he added the U.S. would probably act if weapons turned up on the island (New York Post). Cuban President Miguel Diaz-Canel warned Saturday that any attacker would face \"hell on Earth,\" while Mexican President Claudia Sheinbaum and China urged against U.S. military action (CBS News).",
+   "summary": "A cross-country storm system canceled more than 770 U.S. flights and delayed over 7,600 on Christmas Eve according to FlightAware, triggering ground stops across all three New York City-area airports (CBS News, ABC News). Central Park recorded at least 2.65 inches of rain on Christmas Eve \u2014 its wettest December day since 1941 \u2014 while more than 50 million people from Delaware to Maine remained under flood watches into Christmas morning (CBS News, ABC News). In Maine, heavy rain and gusty winds knocked out power to more than 30,000 utility customers (Maine Morning Star).",
    "briefing": {
     "quickFacts": [
-     "Military activity: Marines and Special Operations forces conducting vessel-seizure and recovery exercises near Guantanamo Bay, with a naval hospital ship passing through the region (CBS News)",
-     "White House tone: Trump said Tuesday \"no immediate situation\" requires military action unless weapons turn up on the island (New York Post)",
-     "Regional reaction: Cuban President Miguel Diaz-Canel warned against any attack; Mexico and China spoke out against military action (CBS News)"
+     "Air travel: 770+ U.S. flights canceled and 7,600+ delayed on Christmas Eve, with ground stops at all three New York City-area airports (FlightAware via CBS News, ABC News)",
+     "Record rainfall: Central Park recorded at least 2.65 inches of rain, its wettest December day since 1941 (CBS News)",
+     "Floods and outages: 50 million+ people under flood watches from Delaware to Maine into Christmas morning; 30,000+ Maine utility customers lost power (CBS News, Maine Morning Star)"
     ],
     "notYetConfirmed": [
-     "Whether Cuba has an active weapons program of the kind Trump cited; no public proof has been released and Trump said officials do not know that for a fact (New York Post)"
+     "Final Christmas Day flight cancellation totals and full restoration timelines for remaining Maine power outages"
     ],
     "whatHappensNext": [
-     "U.S. training exercises continue near Guantanamo Bay as Washington maintains diplomatic and economic pressure on Havana (CBS News, New York Post)"
+     "Utility crews continue restoration work across New England as rain tapers off and post-holiday travelers face lingering flight backlogs through the weekend (CBS News, Maine Morning Star)"
     ]
    }
   },
   {
-   "id": "surveillance-court-fbi",
+   "id": "child-care-ownership",
    "region": "us",
-   "location": "Washington",
-   "headline": "Secret court faults federal agents over searches of Americans' data",
+   "location": "Nationwide",
+   "headline": "Watchdog finds investor-owned firms run 8 of 10 biggest child care chains",
    "status": "sourced",
    "outlets": [
     {
-     "name": "govexec.com",
-     "url": "https://www.govexec.com/technology/2026/12/fbi-failed-track-some-searches-americans-data-under-contentious-surveillance-program-court-says/417981/"
+     "name": "commondreams.org",
+     "url": "https://www.commondreams.org/news/private-equity-childcare-gao"
     }
    ],
    "officialSources": [
-    "https://www.intelligence.gov/ic-on-the-record-database/declassified/odni-releases-declassified-december-2026-foreign-intelligence-surveillance-court-of-review-opinion-foreign-intelligence-surveillance-court-march-2026-fisa-section-702-certification-opinion-and-related-procedures"
+    "https://www.gao.gov/products/gao-27-108109"
    ],
-   "summary": "A newly declassified March 17, 2026 opinion from the Foreign Intelligence Surveillance Court \u2014 released Monday by the Office of the Director of National Intelligence \u2014 found that the Federal Bureau of Investigation failed to properly record certain searches of Americans' data under Section 702 of the Foreign Intelligence Surveillance Act (Office of the Director of National Intelligence, Government Executive). Filtering tools allowed personnel to run additional queries without triggering required privacy safeguards, and officials initially underestimated the violations while allowing continued use of the features during review (Government Executive). The court wrote that government reporting on agencies' querying practices has been \"significantly incomplete,\" though the exact number of affected searches remains redacted days after Congress extended Section 702 through June 17, 2027, without adding a warrant requirement for U.S. person searches (Government Executive).",
+   "summary": "A December 22 Government Accountability Office report (GAO-27-108109) found that private equity firms or publicly traded companies own eight of the 10 largest U.S. child care chains (Government Accountability Office, Common Dreams). Together, those chains account for more than 765,000 child care slots across over 5,200 centers in 46 states, a 22% capacity increase since 2016 (Government Accountability Office). The federal watchdog reported that those centers are concentrated in higher-income urban areas, leave acceptance of federal child care subsidies to individual centers, and drew mixed feedback from parents and staff over fees and operational control (Government Accountability Office, Common Dreams).",
    "briefing": {
     "quickFacts": [
-     "Ruling: March 17 Foreign Intelligence Surveillance Court opinion declassified December 21 alongside a December 16 appellate ruling (Office of the Director of National Intelligence, Government Executive)",
-     "Findings: filtering tools allowed extra searches without triggering privacy safeguards; government reporting was \"significantly incomplete\" (Government Executive)",
-     "Redaction and timing: number of affected searches is redacted; release came days after Congress extended Section 702 through June 17, 2027, without a warrant rule (Government Executive)"
+     "Ownership: private equity firms or publicly traded companies own 8 of the 10 largest U.S. child care chains (Government Accountability Office)",
+     "Scale and growth: over 765,000 slots across 5,200+ centers in 46 states, up 22% in capacity since 2016 (Government Accountability Office)",
+     "Access and feedback: centers cluster in higher-income urban areas, leave federal subsidy acceptance to individual sites, and drew mixed parent and staff feedback over fees and control (Government Accountability Office, Common Dreams)"
     ],
     "notYetConfirmed": [
-     "The total number of affected queries involving Americans' communications, which remains classified in the public version of the opinion (Government Executive)"
+     "Whether federal lawmakers will introduce new disclosure or subsidy rules for investor-owned child care chains in the next Congress"
     ],
     "whatHappensNext": [
-     "Lawmakers pushing for stricter privacy rules and warrant requirements are expected to press the Federal Bureau of Investigation ahead of the next Section 702 expiration in June 2027 (Government Executive)"
+     "Congressional committees and state child care regulators review the Government Accountability Office findings as states administer federal child care assistance programs in 2027 (Government Accountability Office)"
     ]
    }
   }
  ],
  "audio": {
-  "url": "https://github.com/ljis-dot/ljiindustries-site/releases/download/briefed-2026-12-24/Briefed-2026-12-24-full-twohost.mp3",
-  "durationSeconds": 160.313,
+  "url": "https://github.com/ljis-dot/ljiindustries-site/releases/download/briefed-2026-12-25/Briefed-2026-12-25-full-twohost.mp3",
+  "durationSeconds": 162.403,
   "aiVoices": true,
   "chapters": [
    {
@@ -207,52 +190,46 @@
     "end": 4.29
    },
    {
-    "storyId": "snap-delay-order",
-    "title": "Farm bill delays state cost shift two years; same-day order tells Agriculture Department to recover mispayments",
+    "storyId": "white-collar-offshoring",
+    "title": "Memo cites 1,800 overseas hubs (2M workers) and Kroger's 3,000 corporate cuts; 45-day impact study and 90-day contractor review",
     "start": 4.29,
-    "end": 28.576
+    "end": 34.01
    },
    {
-    "storyId": "core-inflation-pce",
-    "title": "Core inflation accelerated to 3.4% in November; overall inflation ran 3.8%, down from 3.9%",
-    "start": 28.576,
-    "end": 50.802
+    "storyId": "hormuz-tanker-attacks",
+    "title": "Two Indian crew missing, three injured on Al Tarf off Oman; transits fell 41.4%; Iran claims mines while U.S. and industry cite strikes",
+    "start": 34.01,
+    "end": 67.769
    },
    {
-    "storyId": "ukraine-christmas-ceasefire",
-    "title": "48-hour holiday pause started Wednesday night after Russian strikes killed 17 to 20 people",
-    "start": 50.802,
-    "end": 76.568
+    "storyId": "pentagon-cyber-strategy",
+    "title": "Signed by Defense Secretary Pete Hegseth; integrates cyber across campaigns, counters AI threats, and hires private firms",
+    "start": 67.769,
+    "end": 97.362
    },
    {
-    "storyId": "china-trade-truce",
-    "title": "Tariff pause pushed from January 10 to July 10, 2027, confirmed by both governments",
-    "start": 76.568,
-    "end": 101.041
+    "storyId": "christmas-storm",
+    "title": "770+ flights canceled, NYC airport ground stops, 2.65 in. Central Park rain (wettest Dec. day since 1941), 30,000+ Maine outages",
+    "start": 97.362,
+    "end": 125.022
    },
    {
-    "storyId": "cuba-military-activity",
-    "title": "Training drills expand near Guantanamo Bay as Trump says no immediate situation requires military action",
-    "start": 101.041,
-    "end": 126.141
-   },
-   {
-    "storyId": "surveillance-court-fbi",
-    "title": "Declassified March ruling cites untracked queries and delayed fixes; affected count redacted",
-    "start": 126.141,
-    "end": 152.207
+    "storyId": "child-care-ownership",
+    "title": "GAO report finds 765,000+ slots across 5,200+ centers in 46 states (+22% since 2016) owned by private equity or public firms",
+    "start": 125.022,
+    "end": 154.301
    },
    {
     "storyId": null,
     "title": "Close",
-    "start": 152.207,
-    "end": 160.272
+    "start": 154.301,
+    "end": 162.366
    }
   ]
  },
  "video": {
-  "url": "/briefed/media/2026-12-24/Briefed-2026-12-24-web.mp4",
-  "durationSeconds": 160.272,
+  "url": "/briefed/media/2026-12-25/Briefed-2026-12-25-web.mp4",
+  "durationSeconds": 162.366,
   "aiVoices": true,
   "chapters": [
    {
@@ -262,48 +239,42 @@
     "end": 4.29
    },
    {
-    "storyId": "snap-delay-order",
-    "title": "Farm bill delays state cost shift two years; same-day order tells Agriculture Department to recover mispayments",
+    "storyId": "white-collar-offshoring",
+    "title": "Memo cites 1,800 overseas hubs (2M workers) and Kroger's 3,000 corporate cuts; 45-day impact study and 90-day contractor review",
     "start": 4.29,
-    "end": 28.576
+    "end": 34.01
    },
    {
-    "storyId": "core-inflation-pce",
-    "title": "Core inflation accelerated to 3.4% in November; overall inflation ran 3.8%, down from 3.9%",
-    "start": 28.576,
-    "end": 50.802
+    "storyId": "hormuz-tanker-attacks",
+    "title": "Two Indian crew missing, three injured on Al Tarf off Oman; transits fell 41.4%; Iran claims mines while U.S. and industry cite strikes",
+    "start": 34.01,
+    "end": 67.769
    },
    {
-    "storyId": "ukraine-christmas-ceasefire",
-    "title": "48-hour holiday pause started Wednesday night after Russian strikes killed 17 to 20 people",
-    "start": 50.802,
-    "end": 76.568
+    "storyId": "pentagon-cyber-strategy",
+    "title": "Signed by Defense Secretary Pete Hegseth; integrates cyber across campaigns, counters AI threats, and hires private firms",
+    "start": 67.769,
+    "end": 97.362
    },
    {
-    "storyId": "china-trade-truce",
-    "title": "Tariff pause pushed from January 10 to July 10, 2027, confirmed by both governments",
-    "start": 76.568,
-    "end": 101.041
+    "storyId": "christmas-storm",
+    "title": "770+ flights canceled, NYC airport ground stops, 2.65 in. Central Park rain (wettest Dec. day since 1941), 30,000+ Maine outages",
+    "start": 97.362,
+    "end": 125.022
    },
    {
-    "storyId": "cuba-military-activity",
-    "title": "Training drills expand near Guantanamo Bay as Trump says no immediate situation requires military action",
-    "start": 101.041,
-    "end": 126.141
-   },
-   {
-    "storyId": "surveillance-court-fbi",
-    "title": "Declassified March ruling cites untracked queries and delayed fixes; affected count redacted",
-    "start": 126.141,
-    "end": 152.207
+    "storyId": "child-care-ownership",
+    "title": "GAO report finds 765,000+ slots across 5,200+ centers in 46 states (+22% since 2016) owned by private equity or public firms",
+    "start": 125.022,
+    "end": 154.301
    },
    {
     "storyId": null,
     "title": "Close",
-    "start": 152.207,
-    "end": 160.272
+    "start": 154.301,
+    "end": 162.366
    }
   ],
-  "poster": "/briefed/media/2026-12-24/Briefed-2026-12-24-poster.jpg"
+  "poster": "/briefed/media/2026-12-25/Briefed-2026-12-25-poster.jpg"
  }
 }
