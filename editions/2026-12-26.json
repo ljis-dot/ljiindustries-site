@@ -1,0 +1,299 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-12-26",
+ "generatedAt": "2026-12-26",
+ "stories": [
+  {
+   "id": "diesel-prices",
+   "region": "us",
+   "location": "Nationwide",
+   "headline": "Diesel prices fall below $5 a gallon for first time since July",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/diesel-prices-below-5-us-aaa-inflation/"
+    }
+   ],
+   "officialSources": [],
+   "summary": "National average diesel prices in the United States fell to $4.99 a gallon on Thursday, dropping below $5 for the first time since July 15 (CBS News, AAA). The price is down from $5.80 a month ago and a record $6.53 in September during supply constraints tied to the Iran war (CBS News, AAA). Regular gasoline averaged $3.50 a gallon after topping $4.50 in May, while U.S. benchmark crude traded at $80.63 a barrel (CBS News). Lower diesel costs ease expenses in trucking, agriculture, and construction, though overall U.S. consumer inflation remained elevated at a 3.7% annual pace in November (CBS News).",
+   "briefing": {
+    "quickFacts": [
+     "Diesel average: $4.99 per gallon on December 24, down from $5.80 a month earlier and a record $6.53 in September (CBS News, AAA)",
+     "Regular gas & crude: regular gasoline averaged $3.50 a gallon; West Texas Intermediate crude fell to $80.63 a barrel (CBS News)",
+     "Inflation context: U.S. consumer prices rose 3.7% year over year in November, above the Federal Reserve's 2% target (CBS News)"
+    ],
+    "notYetConfirmed": [
+     "Whether lower wholesale fuel prices will translate into lower retail grocery and freight costs in early 2027"
+    ],
+    "whatHappensNext": [
+     "Economists and Federal Reserve officials track December inflation data and global oil shipping flows heading into January (CBS News)"
+    ]
+   }
+  },
+  {
+   "id": "medicaid-work-rules",
+   "region": "us",
+   "location": "Nationwide",
+   "headline": "Medicaid work rules start January 1 as 31 states delay enforcement",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "kff.org",
+     "url": "https://www.kff.org/medicaid/medicaid-work-requirements-tracker-overview/"
+    },
+    {
+     "name": "kcur.org",
+     "url": "https://www.kcur.org/health/2026-12-16/every-day-im-applying-for-something-missouri-medicaid-users-wade-through-new-job-rules"
+    }
+   ],
+   "officialSources": [],
+   "summary": "Federal Medicaid work requirements enacted under the 2025 reconciliation law take effect January 1, 2027 across 44 states including Washington, D.C. (KFF). The rules require able-bodied expansion adults ages 19 to 64 to log at least 80 hours a month of work, education, or volunteering, or earn at least $580 in monthly income, while exempting pregnant people, medically frail adults, and caregivers of children under 14 (KCUR). Thirty-one states including Washington, D.C. elected a federal hold-harmless option to delay application denials and disenrollments for up to six months through June 30, 2027, while states including Missouri, Iowa, and Nebraska are moving ahead with enforcement (KFF, KCUR).",
+   "briefing": {
+    "quickFacts": [
+     "Monthly threshold: 80 hours of work, school, or volunteering, or $580 in monthly earnings for able-bodied adults ages 19–64 (KCUR)",
+     "State split: 31 of 44 covered states (including Washington, D.C.) adopted the six-month federal enforcement delay through June 30, 2027 (KFF)",
+     "Early rollout: Missouri, Iowa, and Nebraska are among states implementing job rules now, with advocates warning paperwork barriers could cause eligible people to lose coverage (KCUR)"
+    ],
+    "notYetConfirmed": [
+     "How many enrollees in non-delaying states will lose coverage due to verification and paperwork gaps in the first quarter of 2027"
+    ],
+    "whatHappensNext": [
+     "Enforcement begins January 1 in states that did not take the federal delay, while delaying states prepare for full enforcement by July 1, 2027 (KFF, KCUR)"
+    ]
+   }
+  },
+  {
+   "id": "disability-hearings",
+   "region": "us",
+   "location": "Washington",
+   "headline": "Social Security proposes new rules for disability hearing requests",
+   "status": "sourced",
+   "outlets": [],
+   "officialSources": [
+    "https://www.federalregister.gov/documents/2026/12/28/2026-26365/standardizing-requesting-and-scheduling-hearings-before-an-administrative-law-judge"
+   ],
+   "summary": "A proposed Social Security Administration rule scheduled for publication in the Federal Register on Monday, December 28 would require claimants requesting a hearing before an administrative law judge to use a prescribed paper form or the agency's online service portal (Federal Register). Under the proposal, claimants would also have to state any objection to appearing by phone or agency video — or agree to online video — at the time they submit the initial hearing request (Federal Register). Social Security received 413,778 hearing requests in fiscal 2025, with 318,934 (77%) filed electronically through its online portal (Federal Register). Public comments close February 26, 2027 (Federal Register).",
+   "briefing": {
+    "quickFacts": [
+     "Filing volume: 413,778 hearing requests in fiscal 2025, including 318,934 (77%) filed online (Federal Register)",
+     "Proposed changes: mandatory use of the prescribed form (HA-501) or online portal, plus upfront phone or video hearing objections (Federal Register)",
+     "Comment window: rule publishes Monday, December 28, 2026; public comments close February 26, 2027 (Federal Register)"
+    ],
+    "notYetConfirmed": [
+     "Whether Social Security will modify the upfront objection requirement after reviewing comments from disability advocates and legal representatives"
+    ],
+    "whatHappensNext": [
+     "The 60-day public comment period runs through February 26, 2027 before the agency decides whether to issue a final rule (Federal Register)"
+    ]
+   }
+  },
+  {
+   "id": "cuba-warship-diplomats",
+   "region": "world",
+   "location": "Cuba",
+   "headline": "U.S. warship seen off Cuba as Trinidad and Tobago recalls diplomats",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/trinidad-tobago-recalls-diplomats-cuba/"
+    }
+   ],
+   "officialSources": [],
+   "summary": "Passengers aboard a cruise ship filmed the U.S. Navy expeditionary sea base USS Hershel \"Woody\" Williams with helicopters on deck near the north coast of eastern Cuba on Thursday (Al Jazeera). The sighting came as President Donald Trump said he will decide within the \"next couple of weeks\" whether military operations against Cuba are necessary (Al Jazeera, CBS News). Separately, Trinidad and Tobago's government announced the immediate withdrawal of its diplomatic personnel from Havana, downgrading relations dating back to 1972 (CBS News / AP). The U.S. Embassy in Trinidad welcomed the move, while Cuba's Foreign Ministry called it an unwarranted decision resulting from submission to U.S. policy (CBS News / AP).",
+   "briefing": {
+    "quickFacts": [
+     "Naval sighting: USS Hershel \"Woody\" Williams filmed Thursday off Playa Covarrubias on eastern Cuba's north coast (Al Jazeera)",
+     "White House timeline: President Trump said he will decide in the \"next couple of weeks\" whether military action is needed (Al Jazeera)",
+     "Diplomatic break: Trinidad and Tobago recalled its diplomats from Havana, downgrading ties established in 1972 (CBS News / AP)"
+    ],
+    "notYetConfirmed": [
+     "Whether the United States will authorize military operations against Cuba or whether other Caribbean nations will follow Trinidad and Tobago's diplomatic pullback"
+    ],
+    "whatHappensNext": [
+     "Regional governments and shipping monitors watch U.S. naval movements near Cuba and White House statements over the coming weeks (Al Jazeera, CBS News)"
+    ]
+   }
+  },
+  {
+   "id": "kyiv-missile-strikes",
+   "region": "world",
+   "location": "Kyiv",
+   "headline": "Russian missiles hit Kyiv right after Christmas truce ends",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "Associated Press",
+     "url": "https://apnews.com/article/russia-ukraine-war-christmas-ceasefire-truce-missiles-08ca5e9d0296462084e720b09efafcf0"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/"
+    }
+   ],
+   "officialSources": [],
+   "summary": "Russian forces launched ballistic missiles and 73 drones at Ukraine overnight shortly after a 48-hour U.S.-backed Christmas ceasefire expired Friday night, with Ukrainian air defenses downing 56 drones (AP, CBS News / AFP). Kyiv Mayor Vitali Klitschko reported infrastructure strikes that cut water supplies on the left bank of the Dnipro River and parts of the right bank, while Ukrainian emergency services said one person was killed and 13 were hospitalized in the capital (AP, CBS News / AFP). Russia's Defense Ministry claimed it struck a combined heat and power plant supplying the Ukrainian military (CBS News / AFP). Separately, Finland said a Russian military aircraft may have violated its airspace, days after downing a missile believed to be Russian (AP).",
+   "briefing": {
+    "quickFacts": [
+     "Casualties & damage: 1 person killed, 13 hospitalized in Kyiv, and water supplies cut across the Dnipro's left bank and parts of the right (AP, CBS News / AFP)",
+     "Scale of attack: ballistic missiles and 73 drones launched overnight (56 drones shot down), beginning about an hour after the 48-hour truce ended (AP, CBS News / AFP)",
+     "Regional note: Finland reported a possible Russian aircraft incursion days after downing a likely Russian missile (AP)"
+    ],
+    "notYetConfirmed": [
+     "Total number of ballistic missiles launched or full restoration timelines for Kyiv's damaged water and power infrastructure"
+    ],
+    "whatHappensNext": [
+     "Ukrainian utility crews work to restore water and heat in Kyiv while negotiators weigh whether two additional planned holiday truces will hold (AP, CBS News)"
+    ]
+   }
+  },
+  {
+   "id": "congo-ebola-deaths",
+   "region": "world",
+   "location": "Eastern Provinces",
+   "headline": "Congo's Ebola outbreak deaths pass 7,000",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/wireStory/death-toll-congos-ebola-outbreak-surpasses-7000-people-139184347"
+    },
+    {
+     "name": "straitstimes.com",
+     "url": "https://www.straitstimes.com/world/congo-says-ebola-outbreak-death-toll-tops-7000"
+    }
+   ],
+   "officialSources": [],
+   "summary": "The Democratic Republic of Congo's Health Ministry reported Saturday that 7,021 people have died out of 13,946 confirmed cases since its Ebola outbreak was declared on May 15, making it the second-deadliest Ebola outbreak on record (ABC News / AP, Straits Times / Reuters). Another 3,921 people have recovered, while the case fatality ratio has exceeded 50% (ABC News / AP, Straits Times / Reuters). The outbreak is caused by the rare Bundibugyo virus, for which there is no approved vaccine or specific treatment, though trials are underway (ABC News / AP). Containment in eastern Congo has been hampered by armed violence and more than 130 attacks on health facilities, though four of the eight affected provinces have gone 42 days without new confirmed cases (ABC News / AP).",
+   "briefing": {
+    "quickFacts": [
+     "Official toll: 7,021 deaths and 3,921 recoveries out of 13,946 confirmed cases across eight provinces since May 15 (ABC News / AP, Straits Times / Reuters)",
+     "Virus & barriers: caused by the rare Bundibugyo strain with no approved vaccine or specific treatment; more than 130 attacks on health facilities reported (ABC News / AP)",
+     "Signs of progress: four provinces reached 42 days without new confirmed cases, and Kenya, Nigeria, and Uganda have been declared Ebola-free (ABC News / AP)"
+    ],
+    "notYetConfirmed": [
+     "Whether the true death toll in conflict-hit areas exceeds official counts, as a Reuters satellite analysis suggested may be the case"
+    ],
+    "whatHappensNext": [
+     "World Health Organization Director-General Tedros Adhanom Ghebreyesus is pressing for a ceasefire in eastern Congo so health workers can reach communities safely and continue treatment trials (ABC News / AP)"
+    ]
+   }
+  }
+ ],
+ "audio": {
+  "url": "https://github.com/ljis-dot/ljiindustries-site/releases/download/briefed-2026-12-26/Briefed-2026-12-26-full-twohost.mp3",
+  "durationSeconds": 153.913,
+  "aiVoices": true,
+  "chapters": [
+   {
+    "storyId": null,
+    "title": null,
+    "start": 0.0,
+    "end": 4.29
+   },
+   {
+    "storyId": "diesel-prices",
+    "title": "National diesel averaged $4.99 Thursday, down from $5.80 a month ago and a $6.53 record in September; regular gas averaged $3.50",
+    "start": 4.29,
+    "end": 27.61
+   },
+   {
+    "storyId": "medicaid-work-rules",
+    "title": "Federal 80-hour monthly rule covers 44 states; 31 chose a 6-month enforcement pause through June 30 while Missouri, Iowa & Nebraska enforce now",
+    "start": 27.61,
+    "end": 49.836
+   },
+   {
+    "storyId": "disability-hearings",
+    "title": "Proposed rule publishing Monday requires set form or online portal and upfront phone/video hearing objections; 413,778 requests in fiscal 2025",
+    "start": 49.836,
+    "end": 73.342
+   },
+   {
+    "storyId": "cuba-warship-diplomats",
+    "title": "U.S. Navy ship filmed off eastern Cuba as Trump says he will decide on military action in a couple of weeks; Trinidad & Tobago ends 1972 ties",
+    "start": 73.342,
+    "end": 98.781
+   },
+   {
+    "storyId": "kyiv-missile-strikes",
+    "title": "Ballistic missiles and 73 drones hit Ukraine after 48-hour ceasefire expired; 1 dead, 13 hospitalized, water cut across parts of Kyiv",
+    "start": 98.781,
+    "end": 121.021
+   },
+   {
+    "storyId": "congo-ebola-deaths",
+    "title": "7,021 dead among 13,946 confirmed cases since May — second-deadliest on record; 130+ facility attacks, though 4 provinces hit 42 days case-free",
+    "start": 121.021,
+    "end": 145.82
+   },
+   {
+    "storyId": null,
+    "title": "Close",
+    "start": 145.82,
+    "end": 153.886
+   }
+  ]
+ },
+ "video": {
+  "url": "/briefed/media/2026-12-26/Briefed-2026-12-26-web.mp4",
+  "durationSeconds": 153.886,
+  "aiVoices": true,
+  "chapters": [
+   {
+    "storyId": null,
+    "title": "Intro",
+    "start": 0.0,
+    "end": 4.29
+   },
+   {
+    "storyId": "diesel-prices",
+    "title": "National diesel averaged $4.99 Thursday, down from $5.80 a month ago and a $6.53 record in September; regular gas averaged $3.50",
+    "start": 4.29,
+    "end": 27.61
+   },
+   {
+    "storyId": "medicaid-work-rules",
+    "title": "Federal 80-hour monthly rule covers 44 states; 31 chose a 6-month enforcement pause through June 30 while Missouri, Iowa & Nebraska enforce now",
+    "start": 27.61,
+    "end": 49.836
+   },
+   {
+    "storyId": "disability-hearings",
+    "title": "Proposed rule publishing Monday requires set form or online portal and upfront phone/video hearing objections; 413,778 requests in fiscal 2025",
+    "start": 49.836,
+    "end": 73.342
+   },
+   {
+    "storyId": "cuba-warship-diplomats",
+    "title": "U.S. Navy ship filmed off eastern Cuba as Trump says he will decide on military action in a couple of weeks; Trinidad & Tobago ends 1972 ties",
+    "start": 73.342,
+    "end": 98.781
+   },
+   {
+    "storyId": "kyiv-missile-strikes",
+    "title": "Ballistic missiles and 73 drones hit Ukraine after 48-hour ceasefire expired; 1 dead, 13 hospitalized, water cut across parts of Kyiv",
+    "start": 98.781,
+    "end": 121.021
+   },
+   {
+    "storyId": "congo-ebola-deaths",
+    "title": "7,021 dead among 13,946 confirmed cases since May — second-deadliest on record; 130+ facility attacks, though 4 provinces hit 42 days case-free",
+    "start": 121.021,
+    "end": 145.82
+   },
+   {
+    "storyId": null,
+    "title": "Close",
+    "start": 145.82,
+    "end": 153.886
+   }
+  ],
+  "poster": "/briefed/media/2026-12-26/Briefed-2026-12-26-poster.jpg"
+ }
+}
