@@ -6,7 +6,7 @@
     <language>en-us</language>
     <copyright>Briefed News</copyright>
     <description>The day's top US news in about two minutes, facts only, every story checked against at least two outlets. Full edition and sources at ljiindustries.com/briefed.</description>
-    <lastBuildDate>Sat, 26 Dec 2026 07:00:00 -0500</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 07:00:00 -0500</lastBuildDate>
     <atom:link href="https://ljiindustries.com/briefed/podcast.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://ljiindustries.com/briefed/podcast-cover.jpg</url>
@@ -25,6 +25,18 @@
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Briefed · Sun, Dec 27: At least 22 U.S. Air Force tanker planes move to Florida as pressure on Cuba grows</title>
+      <description>At least 22 U.S. Air Force tanker planes moved to Florida as pressure on Cuba grows and the Dominican Republic seized 70,200 gallons of Cuba-bound diesel. Also: the Justice Department declines a House Democrat's request for copies of more Epstein records, an Israeli strike near Beirut kills Hezbollah's military chief of staff, and a federal hemp ban puts an estimated 225,000 jobs at risk. Full edition and sources: ljiindustries.com/briefed/2026-12-27/</description>
+      <link>https://ljiindustries.com/briefed/2026-12-27/</link>
+      <guid isPermaLink="false">briefed-2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 07:00:00 -0500</pubDate>
+      <enclosure url="https://ljiindustries.com/briefed/2026-12-27/Briefed-2026-12-27.mp3" length="2887097" type="audio/mpeg"/>
+      <itunes:title>Briefed · Sun, Dec 27: At least 22 U.S. Air Force tanker planes move to Florida as pressure on Cuba grows</itunes:title>
+      <itunes:author>Briefed News</itunes:author>
+      <itunes:duration>2:24</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Briefed · Sat, Dec 26: Diesel prices fall below $5 a gallon for first time since July</title>
       <description>U.S. diesel prices fell to $4.99 a gallon, dropping below $5 for the first time since July. Also: Medicaid work rules start January 1 as 31 states delay enforcement, Social Security proposes new disability hearing filing rules, a U.S. warship is spotted off Cuba, Russian missiles hit Kyiv after the Christmas truce ends, and Congo's Ebola deaths pass 7,000. Full edition and sources: ljiindustries.com/briefed/2026-12-26/</description>

@@ -1,0 +1,240 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-12-27",
+ "generatedAt": "2026-12-27",
+ "stories": [
+  {
+   "id": "cuba-military-buildup",
+   "region": "us",
+   "location": "Florida / Cuba / Caribbean",
+   "headline": "At least 22 U.S. Air Force tanker planes move to Florida as pressure on Cuba grows",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "afp.com",
+     "url": "https://www.afp.com/en/wave-us-military-aircraft-positioning-near-cuba-afp-analysis"
+    },
+    {
+     "name": "The Hill",
+     "url": "https://thehill.com/policy/defense/6302868-trump-signals-cuba-military-action/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba"
+    }
+   ],
+   "officialSources": [],
+   "summary": "An Agence France-Presse review of flight data found that at least 22 U.S. Air Force refueling tanker planes flew from bases around the country to MacDill Air Force Base in Tampa and Cecil Airport in Jacksonville over roughly a day (Agence France-Presse). Three Air Force search-and-rescue aircraft also flew to the Florida Keys, while the U.S. Navy ship Hershel \"Woody\" Williams operated about 20 miles off southeast Cuba (Agence France-Presse, The Hill). On Saturday, the Dominican Republic, working with U.S. authorities, seized about 70,200 gallons of diesel from a vessel bound for Cuba (Al Jazeera). Senators from both parties, including Republican Bill Cassidy, warned against military action without congressional authorization after President Donald Trump said Thursday he would decide within \"the next couple of weeks\" (Al Jazeera, The Hill).",
+   "briefing": {
+    "quickFacts": [
+     "Aircraft movements: At least 22 U.S. Air Force tankers moved to Tampa and Jacksonville over about a day, plus three search-and-rescue planes to the Florida Keys (Agence France-Presse)",
+     "Maritime activity: Navy ship Hershel \"Woody\" Williams positioned about 20 miles off southeast Cuba; Dominican Republic seized about 70,200 gallons of Cuba-bound diesel with U.S. assistance (Agence France-Presse, Al Jazeera)",
+     "Congressional response: Bipartisan senators warned against military action without authorization from Congress (Al Jazeera)"
+    ],
+    "notYetConfirmed": [
+     "Whether the aircraft positioning reflects an operational deployment order or a contingency buildup; Southern Command declined to comment"
+    ],
+    "whatHappensNext": [
+     "President Trump said he will decide within \"the next couple of weeks\" whether military action against Cuba is necessary (The Hill)"
+    ]
+   }
+  },
+  {
+   "id": "epstein-files-dispute",
+   "region": "us",
+   "location": "Washington, D.C.",
+   "headline": "Justice Department declines House Democrat's request for more Epstein records",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "newsweek.com",
+     "url": "https://www.newsweek.com/top-democrat-accuses-trumps-doj-of-defying-new-epstein-files-law-12874347"
+    },
+    {
+     "name": "New York Post",
+     "url": "https://nypost.com/2026/12/25/us-news/doj-rebuffs-incoming-dem-oversight-chairmans-performative-epstein-files-request-in-pointed-response/"
+    }
+   ],
+   "officialSources": [
+    "https://oversightdemocrats.house.gov/news/press-releases/garcia-statement-doj-efta-ii-compliance"
+   ],
+   "summary": "Associate Attorney General Stanley Woodward declined Representative Robert Garcia's request for copies of additional Jeffrey Epstein records, including interview reports, charging memos, and files mentioning President Donald Trump (Newsweek, New York Post). Woodward said the law Congress enacted on December 17 by overriding Trump's veto requires unredacted reading-room access for members of Congress rather than copies for committee staff, and called Garcia's push \"performative political theatre\" (New York Post). Garcia, the incoming House Oversight Committee chairman, accused the Justice Department of a \"cover-up\" and alleged 2.5 million pages are being withheld, a claim the department called \"categorically and unequivocally false\" (House Oversight Democrats, Newsweek).",
+   "briefing": {
+    "quickFacts": [
+     "Legal backdrop: Congress enacted the Epstein Files Transparency Act II on December 17 by overriding President Trump's veto (Newsweek)",
+     "Justice Department position: Says the law requires reading-room access for lawmakers, not copies for staff, and notes Garcia viewed files twice in 11 months (New York Post)",
+     "Oversight Democrats' position: Garcia alleges 2.5 million pages remain withheld and calls the refusal a \"cover-up\" (House Oversight Democrats)"
+    ],
+    "notYetConfirmed": [
+     "The exact volume of records still under review or unreviewed in the Justice Department reading room"
+    ],
+    "whatHappensNext": [
+     "House Oversight Democrats are set to take the gavel in the new Congress and could pursue subpoenas or further compliance disputes (Newsweek)"
+    ]
+   }
+  },
+  {
+   "id": "hezbollah-commander-killed",
+   "region": "world",
+   "location": "Mount Lebanon, Lebanon",
+   "headline": "Israeli strike kills Hezbollah's military chief of staff near Beirut",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/26/israel-targets-hezbollah-commander"
+    }
+   ],
+   "officialSources": [],
+   "summary": "Hezbollah confirmed early Sunday that its military chief of staff, Bilal Abu Issa, also known as Hajj Abu Issa, was killed in an Israeli strike on an apartment building south of Beirut on Saturday (Al Jazeera, BBC). The strike in Dohet al-Hoss, Mount Lebanon, was the closest Israeli strike to the Lebanese capital in months and the first targeting a senior Hezbollah leader since Israeli Prime Minister Gadi Eisenkot took office on December 10 (BBC, Axios). Israeli officials said the United States was notified beforehand, and the strike tests the U.S.-brokered June framework tying Israel's withdrawal from Lebanon to Hezbollah's disarmament (Axios, Al Jazeera).",
+   "briefing": {
+    "quickFacts": [
+     "Target killed: Bilal Abu Issa, the third Hezbollah military chief Israel has killed since 2024 (BBC)",
+     "U.S. connection: Israel notified the U.S. ahead of the strike, which strains the U.S.-brokered June withdrawal and disarmament framework (Axios)",
+     "Further warnings: Israel signaled potential follow-up strikes on Hezbollah targets in the Bekaa Valley (Al Jazeera)"
+    ],
+    "notYetConfirmed": [
+     "How Hezbollah will respond militarily or whether the strike halts negotiations under the June framework"
+    ],
+    "whatHappensNext": [
+     "Regional diplomats and U.S. officials monitor for Hezbollah retaliation and further Israeli strikes in the Bekaa Valley (Axios, BBC)"
+    ]
+   }
+  },
+  {
+   "id": "hemp-ban-job-losses",
+   "region": "us",
+   "location": "Nationwide",
+   "headline": "Federal hemp ban puts an estimated 225,000 jobs at risk, industry says",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "CNN",
+     "url": "https://www.cnn.com/2026/12/27/economy/hemp-ban-laid-off-at-xmas"
+    },
+    {
+     "name": "stateline.org",
+     "url": "https://stateline.org/2026/12/22/confusion-reigns-as-some-states-try-to-protect-hemp-following-federal-ban/"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/18/nx-s1-6079811/hemp-ban-states-enforce"
+    }
+   ],
+   "officialSources": [],
+   "summary": "A stricter federal definition of hemp took effect at midnight on December 11, making most intoxicating hemp-derived products federally illegal (CNN, NPR). An industry estimate from Whitney Economics, reported by CNN on Sunday, projects the ban could shutter about 30,000 businesses and put roughly 225,000 jobs at risk across an estimated $38.7 billion market (CNN, Stateline). At least 10 states, including Kentucky, Georgia, Texas, and New York, have moved to protect local hemp businesses or signaled they will not enforce the federal ban, though interstate sales remain federally illegal (Stateline, NPR).",
+   "briefing": {
+    "quickFacts": [
+     "Industry impact estimate: Roughly 225,000 jobs and 30,000 businesses at risk in an estimated $38.7 billion market, according to Whitney Economics (CNN, Stateline)",
+     "Effective date: Stricter federal hemp definition took effect December 11, 2026 (NPR)",
+     "State pushback: At least 10 states \u2014 including Kentucky, Georgia, Texas, and New York \u2014 are pushing back or declining to enforce (Stateline, NPR)"
+    ],
+    "notYetConfirmed": [
+     "How aggressively federal agencies will enforce the ban inside states that decline to enforce it"
+    ],
+    "whatHappensNext": [
+     "State legislatures and industry groups weigh legal challenges and regulatory carve-outs as layoffs spread among hemp retailers and processors (CNN, Stateline)"
+    ]
+   }
+  }
+ ],
+ "audio": {
+  "url": "https://github.com/ljis-dot/ljiindustries-site/releases/download/briefed-2026-12-27/Briefed-2026-12-27-full-twohost.mp3",
+  "durationSeconds": 144.327,
+  "aiVoices": true,
+  "chapters": [
+   {
+    "storyId": null,
+    "title": null,
+    "start": 0.0,
+    "end": 4.252
+   },
+   {
+    "storyId": "cuba-military-buildup",
+    "title": "Flight data shows 22+ tankers moved to Tampa and Jacksonville, a Navy ship 20 miles off southeast Cuba, and 70,200 gallons of Cuba-bound diesel seized",
+    "start": 4.252,
+    "end": 38.791
+   },
+   {
+    "storyId": "epstein-files-dispute",
+    "title": "Associate Attorney General Stanley Woodward says the new law requires reading-room access, not staff copies; Representative Robert Garcia calls it a cover-up",
+    "start": 38.791,
+    "end": 74.784
+   },
+   {
+    "storyId": "hezbollah-commander-killed",
+    "title": "Hezbollah confirmed Bilal Abu Issa's death Sunday after a strike south of Beirut; Israel notified the U.S. beforehand as the June framework faces strain",
+    "start": 74.784,
+    "end": 104.39
+   },
+   {
+    "storyId": "hemp-ban-job-losses",
+    "title": "Stricter federal hemp definition took effect December 11 across an estimated $38.7 billion market; at least 10 states push back or decline to enforce",
+    "start": 104.39,
+    "end": 136.229
+   },
+   {
+    "storyId": null,
+    "title": "Close",
+    "start": 136.229,
+    "end": 144.295
+   }
+  ]
+ },
+ "video": {
+  "url": "/briefed/media/2026-12-27/Briefed-2026-12-27-web.mp4",
+  "durationSeconds": 144.295,
+  "aiVoices": true,
+  "chapters": [
+   {
+    "storyId": null,
+    "title": "Intro",
+    "start": 0.0,
+    "end": 4.252
+   },
+   {
+    "storyId": "cuba-military-buildup",
+    "title": "Flight data shows 22+ tankers moved to Tampa and Jacksonville, a Navy ship 20 miles off southeast Cuba, and 70,200 gallons of Cuba-bound diesel seized",
+    "start": 4.252,
+    "end": 38.791
+   },
+   {
+    "storyId": "epstein-files-dispute",
+    "title": "Associate Attorney General Stanley Woodward says the new law requires reading-room access, not staff copies; Representative Robert Garcia calls it a cover-up",
+    "start": 38.791,
+    "end": 74.784
+   },
+   {
+    "storyId": "hezbollah-commander-killed",
+    "title": "Hezbollah confirmed Bilal Abu Issa's death Sunday after a strike south of Beirut; Israel notified the U.S. beforehand as the June framework faces strain",
+    "start": 74.784,
+    "end": 104.39
+   },
+   {
+    "storyId": "hemp-ban-job-losses",
+    "title": "Stricter federal hemp definition took effect December 11 across an estimated $38.7 billion market; at least 10 states push back or decline to enforce",
+    "start": 104.39,
+    "end": 136.229
+   },
+   {
+    "storyId": null,
+    "title": "Close",
+    "start": 136.229,
+    "end": 144.295
+   }
+  ],
+  "poster": "/briefed/media/2026-12-27/Briefed-2026-12-27-poster.jpg"
+ }
+}
