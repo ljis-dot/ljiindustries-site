@@ -1,0 +1,284 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-12-28",
+ "generatedAt": "2026-12-28",
+ "stories": [
+  {
+   "id": "cuba-strike",
+   "region": "world",
+   "location": "Havana",
+   "headline": "U.S. strikes Havana naval shipyard, Trump says, targeting Cuba's drone program",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "CNN",
+     "url": "https://www.cnn.com/2026/12/28/politics/us-strike-cuba-trump-hnk"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/"
+    },
+    {
+     "name": "Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/12/28/us-strikes-cuban-drone-missile-sites-trump-says/"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces"
+    }
+   ],
+   "officialSources": [],
+   "summary": "President Donald Trump announced on Truth Social that U.S. forces carried out a \"precision strike\" on a military facility and naval shipyard in the Port of Havana to \"eliminate\" what he described as Cuba's \"offensive drone and missile program,\" calling the operation \"completely successful\" (CNN, Reuters, Washington Post). Defense Secretary Pete Hegseth said F-35 fighter jets destroyed air and sea attack drones, and a senior U.S. official told CNN the strikes were launched from outside Cuban airspace with no further strikes planned unless Cuba retaliates (CNN, Washington Post). Cuba's government said the strike \"violated international law,\" no casualty figures have been released, and lawmakers from both parties — including Republican Senator Jerry Moran and Democratic Senators Raphael Warnock and Bernie Sanders — questioned the action (France 24, The Guardian, Reuters).",
+   "briefing": {
+    "quickFacts": [
+     "Target and weapons: U.S. Southern Command targeted a military facility and naval shipyard in the Port of Havana; Hegseth said F-35 jets destroyed air and sea attack drones (CNN, Washington Post)",
+     "Operational posture: A senior U.S. official told CNN the strikes were launched from outside Cuban airspace and no further strikes are planned unless Cuba retaliates (CNN)",
+     "Reactions: Cuba said the strike violated international law, and bipartisan lawmakers objected, with Senator Jerry Moran saying there was no \"imminent threat\" (France 24, Reuters, The Guardian)"
+    ],
+    "notYetConfirmed": [
+     "Whether any casualties occurred, the full extent of damage at the Port of Havana shipyard, and independent verification of the scope of Cuba's drone or missile program"
+    ],
+    "whatHappensNext": [
+     "Regional officials monitor for any Cuban response as Democrats prepare to take control of Congress in less than a week (CNN, Reuters)"
+    ]
+   }
+  },
+  {
+   "id": "chip-bill",
+   "region": "us",
+   "location": "Washington, D.C.",
+   "headline": "Trump lets unanimous AI chip export bill become law January 1 without signing",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "pbs.org",
+     "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/china/trump-calls-taiwan-part-china-social-media-post-2026-12-28/"
+    }
+   ],
+   "officialSources": [],
+   "summary": "President Donald Trump said he will allow the Export Controls Modernization Act of 2026 — passed unanimously by Congress — to become law on January 1 without his signature, marking the third law enacted without his signature across his two terms (PBS NewsHour, NBC News). Calling the measure \"not necessary,\" Trump said it causes \"serious damage to our relationship with China\" and asserted Beijing ended pledged U.S. wheat and soybean purchases, writing \"all of that is DEAD\" (PBS NewsHour, NBC News). Taiwan protested after Trump wrote that \"almost all Chips are made in China (Taiwan!),\" while global stocks slid Monday on chip-trade concerns, Seoul stocks neared a two-week low, and the Japanese yen fell to a five-month low (Reuters).",
+   "briefing": {
+    "quickFacts": [
+     "Legislative status: The Export Controls Modernization Act of 2026 passed Congress unanimously and takes effect January 1 without Trump's signature (PBS NewsHour, NBC News)",
+     "Trade fallout: Trump says China halted pledged U.S. wheat and soybean purchases; Taiwan protested his social media post calling Taiwan part of China (NBC News, Reuters)",
+     "Market reaction: Global equities fell Monday on semiconductor worries and the yen hit a five-month low (Reuters)"
+    ],
+    "notYetConfirmed": [
+     "How federal agencies will enforce the new export controls starting January 1 and whether Beijing will formally announce retaliatory agricultural or semiconductor measures"
+    ],
+    "whatHappensNext": [
+     "The Export Controls Modernization Act of 2026 enters into force on January 1 as semiconductor firms and agricultural exporters gauge Chinese responses (PBS NewsHour, Reuters)"
+    ]
+   }
+  },
+  {
+   "id": "noreaster-flood-watches",
+   "region": "us",
+   "location": "East Coast",
+   "headline": "Nor'easter puts 65 million under flood watches with nearly 400,000 outages",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "weather.com",
+     "url": "https://weather.com/2026/12/28/sports-recreation/ski/noreaster-bomb-cyclone-winds-flooding-northeast"
+    },
+    {
+     "name": "CNN",
+     "url": "https://www.cnn.com/2026/12/26/weather/developing-noreaster-after-christmas-climate"
+    }
+   ],
+   "officialSources": [],
+   "summary": "A rapidly strengthening nor'easter has placed 65 million people under National Weather Service flood watches from North Carolina to New England — including Boston, New York City, Philadelphia, and Washington, D.C. — with high-wind warnings along Interstate 95 from Maryland to coastal Maine and winter storm warnings from the Appalachians to the Adirondacks and Catskills through Tuesday (Weather.com, CNN). The storm arrives on top of 3 to 7 inches of pre-Christmas rain that left rivers such as the Passaic and Pawtuxet above flood stage (Weather.com). Early Monday, PowerOutage.us reported 395,602 U.S. customers without power — mostly in Virginia and West Virginia — FlightAware tracked 780 U.S. flight cancellations and 925 delays, and New Jersey declared a statewide state of emergency (Weather.com, CNN).",
+   "briefing": {
+    "quickFacts": [
+     "Alerts: 65 million under flood watches from North Carolina to New England; high-wind warnings along Interstate 95 from Maryland to coastal Maine through Tuesday (Weather.com, CNN)",
+     "Outages and travel: 395,602 U.S. power outages early Monday, 780 U.S. flights canceled, and 925 delayed, with New Jersey under a statewide emergency (Weather.com)",
+     "Compounding flood risk: Follows 3 to 7 inches of pre-Christmas rainfall with several Northeast rivers still elevated (Weather.com)"
+    ],
+    "notYetConfirmed": [
+     "Peak river crests, total snowfall accumulations in higher elevations, and final outage restoration timelines across the Mid-Atlantic and Northeast"
+    ],
+    "whatHappensNext": [
+     "Heavy rain, coastal winds, and inland snow continue moving up the East Coast through Tuesday before conditions gradually ease (Weather.com, CNN)"
+    ]
+   }
+  },
+  {
+   "id": "air-force-study",
+   "region": "us",
+   "location": "Pentagon",
+   "headline": "Secret Air Force study warns Iran war exposed munitions gaps for China fight",
+   "status": "reported-only",
+   "outlets": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html"
+    },
+    {
+     "name": "The Hill",
+     "url": "https://thehill.com/policy/defense/6303096-secret-air-force-study-iran-war-vulnerability/"
+    }
+   ],
+   "officialSources": [],
+   "summary": "The New York Times reported that a secret RAND Corporation study prepared for U.S. Air Force Air Combat Command, titled \"Lessons Learned from Operation Epic Fury,\" concluded the 10-month-old war with Iran exposed U.S. vulnerabilities for any potential conflict with China (The New York Times, The Hill). According to the report, the study found U.S. munitions requirements were badly underestimated and estimated rebuilding depleted stockpiles for a China contingency could take five to ten years (The New York Times, The Hill). Pentagon spokesperson Sean Parnell pushed back, saying U.S. forces achieved a \"historic success,\" while RAND said it could not confirm the authenticity of material it did not provide (The Hill, The New York Times).",
+   "briefing": {
+    "quickFacts": [
+     "Study findings: Reportedly titled \"Lessons Learned from Operation Epic Fury\" and prepared by RAND for Air Combat Command as the Iran war hits 10 months Monday (The New York Times, The Hill)",
+     "Munitions estimate: Reportedly warns munitions needs were underestimated and resupply for a China conflict could take 5 to 10 years (The New York Times, The Hill)",
+     "Official responses: Pentagon called the campaign a \"historic success\"; RAND said it cannot confirm the authenticity of material it did not provide (The Hill)"
+    ],
+    "notYetConfirmed": [
+     "The full classified contents of the study and whether Air Combat Command or the Pentagon have formally adopted its recommendations"
+    ],
+    "whatHappensNext": [
+     "Defense committees and Pentagon planners face renewed scrutiny over munitions production capacity and industrial-base timelines heading into the new Congress (The Hill)"
+    ]
+   }
+  },
+  {
+   "id": "crop-insurance-errors",
+   "region": "us",
+   "location": "Washington, D.C.",
+   "headline": "Auditors find $755 million in federal crop insurance payment errors",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "dtnpf.com",
+     "url": "https://www.dtnpf.com/agriculture/web/ag/columns/washington-insider/article/2026/12/21/755-million-improper-payments-found"
+    }
+   ],
+   "officialSources": [
+    "https://www.gao.gov/products/gao-27-108614"
+   ],
+   "summary": "A Government Accountability Office report released December 14 (GAO-27-108614) found the U.S. Department of Agriculture estimated $755 million in improper payments in the federal crop insurance program for fiscal year 2025, representing 3.29% of program outlays (Government Accountability Office, DTN Progressive Farmer). Auditors also cited $77 million in estimated improper payments in the Livestock Forage Disaster Program, or 6.41% of outlays (Government Accountability Office). The report concluded the Agriculture Department lacks a comprehensive fraud risk assessment for either program and that its payment-error sampling does not align with actual risk (Government Accountability Office, DTN Progressive Farmer).",
+   "briefing": {
+    "quickFacts": [
+     "Crop insurance errors: $755 million estimated improper payments in fiscal year 2025, or 3.29% of outlays (Government Accountability Office)",
+     "Livestock disaster errors: $77 million estimated improper payments in the Livestock Forage Disaster Program, or 6.41% of outlays (Government Accountability Office)",
+     "Oversight gaps: Auditors say the Agriculture Department has no comprehensive fraud risk assessment for either program and its sampling does not match risk (Government Accountability Office, DTN Progressive Farmer)"
+    ],
+    "notYetConfirmed": [
+     "How much of the $755 million in estimated improper payments reflects overpayments, documentation errors, or recoverable funds"
+    ],
+    "whatHappensNext": [
+     "Agriculture Department officials face Government Accountability Office recommendations to build comprehensive fraud risk assessments and align sampling with program risk (Government Accountability Office, DTN Progressive Farmer)"
+    ]
+   }
+  }
+ ],
+ "audio": {
+  "url": "https://github.com/ljis-dot/ljiindustries-site/releases/download/briefed-2026-12-28/Briefed-2026-12-28-full-twohost.mp3",
+  "durationSeconds": 147.409,
+  "aiVoices": true,
+  "chapters": [
+   {
+    "storyId": null,
+    "title": null,
+    "start": 0.0,
+    "end": 4.272
+   },
+   {
+    "storyId": "cuba-strike",
+    "title": "President Trump says U.S. forces hit a military facility and naval shipyard in the Port of Havana; Cuba says the strike violated international law and bipartisan lawmakers objected",
+    "start": 4.272,
+    "end": 33.378
+   },
+   {
+    "storyId": "chip-bill",
+    "title": "Export Controls Modernization Act of 2026 takes effect Jan. 1; Trump says China ended pledged U.S. grain buys, Taiwan protests social post, and global stocks slide",
+    "start": 33.378,
+    "end": 60.097
+   },
+   {
+    "storyId": "noreaster-flood-watches",
+    "title": "Flood watches stretch from North Carolina to New England with high-wind warnings along Interstate 95, 780 U.S. flights canceled, and a New Jersey statewide emergency",
+    "start": 60.097,
+    "end": 86.817
+   },
+   {
+    "storyId": "air-force-study",
+    "title": "New York Times reports a RAND study for Air Combat Command estimates rebuilding U.S. munitions could take 5 to 10 years; Pentagon calls the campaign a historic success",
+    "start": 86.817,
+    "end": 110.989
+   },
+   {
+    "storyId": "crop-insurance-errors",
+    "title": "Government Accountability Office report cites 3.29% improper payment rate in FY2025 crop insurance plus $77 million in livestock disaster errors and no full fraud risk assessment",
+    "start": 110.989,
+    "end": 139.302
+   },
+   {
+    "storyId": null,
+    "title": "Close",
+    "start": 139.302,
+    "end": 147.367
+   }
+  ]
+ },
+ "video": {
+  "url": "/briefed/media/2026-12-28/Briefed-2026-12-28-web.mp4",
+  "durationSeconds": 147.367,
+  "aiVoices": true,
+  "chapters": [
+   {
+    "storyId": null,
+    "title": "Intro",
+    "start": 0.0,
+    "end": 4.272
+   },
+   {
+    "storyId": "cuba-strike",
+    "title": "President Trump says U.S. forces hit a military facility and naval shipyard in the Port of Havana; Cuba says the strike violated international law and bipartisan lawmakers objected",
+    "start": 4.272,
+    "end": 33.378
+   },
+   {
+    "storyId": "chip-bill",
+    "title": "Export Controls Modernization Act of 2026 takes effect Jan. 1; Trump says China ended pledged U.S. grain buys, Taiwan protests social post, and global stocks slide",
+    "start": 33.378,
+    "end": 60.097
+   },
+   {
+    "storyId": "noreaster-flood-watches",
+    "title": "Flood watches stretch from North Carolina to New England with high-wind warnings along Interstate 95, 780 U.S. flights canceled, and a New Jersey statewide emergency",
+    "start": 60.097,
+    "end": 86.817
+   },
+   {
+    "storyId": "air-force-study",
+    "title": "New York Times reports a RAND study for Air Combat Command estimates rebuilding U.S. munitions could take 5 to 10 years; Pentagon calls the campaign a historic success",
+    "start": 86.817,
+    "end": 110.989
+   },
+   {
+    "storyId": "crop-insurance-errors",
+    "title": "Government Accountability Office report cites 3.29% improper payment rate in FY2025 crop insurance plus $77 million in livestock disaster errors and no full fraud risk assessment",
+    "start": 110.989,
+    "end": 139.302
+   },
+   {
+    "storyId": null,
+    "title": "Close",
+    "start": 139.302,
+    "end": 147.367
+   }
+  ],
+  "poster": "/briefed/media/2026-12-28/Briefed-2026-12-28-poster.jpg"
+ }
+}

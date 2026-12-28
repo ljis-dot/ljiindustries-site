@@ -6,7 +6,7 @@
     <language>en-us</language>
     <copyright>Briefed News</copyright>
     <description>The day's top US news in about two minutes, facts only, every story checked against at least two outlets. Full edition and sources at ljiindustries.com/briefed.</description>
-    <lastBuildDate>Sun, 27 Dec 2026 07:00:00 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 07:00:00 -0500</lastBuildDate>
     <atom:link href="https://ljiindustries.com/briefed/podcast.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://ljiindustries.com/briefed/podcast-cover.jpg</url>
@@ -25,6 +25,18 @@
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Briefed · Mon, Dec 28: U.S. strikes Havana naval shipyard, Trump says, targeting Cuba's drone program</title>
+      <description>U.S. forces struck a military facility and naval shipyard in the Port of Havana to target Cuba's drone program, President Trump says. Also: Trump lets the unanimous AI chip export bill become law Jan. 1 without signing it, a nor'easter puts 65 million under flood watches, a secret Air Force study warns of munitions gaps, and auditors flag $755M in crop insurance errors. Full edition and sources: ljiindustries.com/briefed/2026-12-28/</description>
+      <link>https://ljiindustries.com/briefed/2026-12-28/</link>
+      <guid isPermaLink="false">briefed-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 07:00:00 -0500</pubDate>
+      <enclosure url="https://ljiindustries.com/briefed/2026-12-28/Briefed-2026-12-28.mp3" length="2948746" type="audio/mpeg"/>
+      <itunes:title>Briefed · Mon, Dec 28: U.S. strikes Havana naval shipyard, Trump says, targeting Cuba's drone program</itunes:title>
+      <itunes:author>Briefed News</itunes:author>
+      <itunes:duration>2:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Briefed · Sun, Dec 27: At least 22 U.S. Air Force tanker planes move to Florida as pressure on Cuba grows</title>
       <description>At least 22 U.S. Air Force tanker planes moved to Florida as pressure on Cuba grows and the Dominican Republic seized 70,200 gallons of Cuba-bound diesel. Also: the Justice Department declines a House Democrat's request for copies of more Epstein records, an Israeli strike near Beirut kills Hezbollah's military chief of staff, and a federal hemp ban puts an estimated 225,000 jobs at risk. Full edition and sources: ljiindustries.com/briefed/2026-12-27/</description>
