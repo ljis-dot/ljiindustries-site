@@ -11,16 +11,32 @@
    "status": "sourced",
    "outlets": [
     {
-     "name": "CNN",
-     "url": "https://www.cnn.com/2026/12/28/politics/us-strike-cuba-trump-hnk"
-    },
-    {
      "name": "Reuters",
      "url": "https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/"
     },
     {
+     "name": "CNN",
+     "url": "https://www.cnn.com/2026/12/28/politics/us-strike-cuba-trump-hnk"
+    },
+    {
      "name": "Washington Post",
      "url": "https://www.washingtonpost.com/world/2026/12/28/us-strikes-cuban-drone-missile-sites-trump-says/"
+    },
+    {
+     "name": "Politico",
+     "url": "https://www.politico.com/news/2026/12/28/donald-trump-cuba-strikes-goals-01228326"
+    },
+    {
+     "name": "Roll Call",
+     "url": "https://rollcall.com/2026/12/28/president-donald-trump-launches-overnight-precision-strike-on-cuba"
+    },
+    {
+     "name": "nbcmiami.com",
+     "url": "https://www.nbcmiami.com/news/local/cuba/what-trump-has-said-about-the-strike-on-cuba/3904759/"
+    },
+    {
+     "name": "x.com",
+     "url": "https://x.com/C__Herridge/status/2137577062793654596"
     },
     {
      "name": "The Guardian",
@@ -32,18 +48,19 @@
     }
    ],
    "officialSources": [],
-   "summary": "President Donald Trump announced on Truth Social that U.S. forces carried out a \"precision strike\" on a military facility and naval shipyard in the Port of Havana to \"eliminate\" what he described as Cuba's \"offensive drone and missile program,\" calling the operation \"completely successful\" (CNN, Reuters, Washington Post). Defense Secretary Pete Hegseth said F-35 fighter jets destroyed air and sea attack drones, and a senior U.S. official told CNN the strikes were launched from outside Cuban airspace with no further strikes planned unless Cuba retaliates (CNN, Washington Post). Cuba's government said the strike \"violated international law,\" no casualty figures have been released, and lawmakers from both parties \u2014 including Republican Senator Jerry Moran and Democratic Senators Raphael Warnock and Bernie Sanders \u2014 questioned the action (France 24, The Guardian, Reuters).",
+   "summary": "President Donald Trump announced on Truth Social that U.S. forces carried out a \"precision strike\" on a military facility and naval shipyard in the Port of Havana to \"eliminate\" what he described as Cuba's \"offensive drone and missile program,\" calling the operation \"completely successful\" (CNN, Reuters, Washington Post). Defense Secretary Pete Hegseth said F-35 fighter jets destroyed air and sea attack drones, and a senior U.S. official told CNN the strikes were launched from outside Cuban airspace with no further strikes planned unless Cuba retaliates (CNN, Washington Post). Cuba's government said the strike \"violated international law,\" no casualty figures have been released, and lawmakers from both parties \u2014 including Republican Senator Jerry Moran and Democratic Senators Raphael Warnock and Bernie Sanders \u2014 questioned the action (France 24, The Guardian, Reuters).\n\n**Update (Dec. 28, Mar-a-Lago news conference):** Speaking later Monday morning at Mar-a-Lago alongside Secretary of State Marco Rubio, Defense Secretary Pete Hegseth, and Joint Chiefs Chairman General Dan Caine, Trump said Cuba had been \"covertly building, developing, and testing a weapons program that involved aerial drones, menacing missiles, and unmanned underwater attack systems,\" including sophisticated torpedoes (NBC 6 South Florida, Reuters, Catherine Herridge). Trump said he was surprised by the extent of the weaponry, told reporters some \"weapons were delivered there\" alongside less sophisticated weapons made in Cuba, and said he had been \"hearing about it for months\" while denying reports that Vice President JD Vance opposed the strikes (Catherine Herridge, Reuters, Jerusalem Post). Trump said the administration reached out to the congressional \"Gang of Eight\" \u2014 though a spokesperson for Democratic Representative Jim Himes said Himes was notified only after the strikes \u2014 and said the upcoming change in control of Congress had no impact on timing (Catherine Herridge, Jerusalem Post). Calling the hit \"the motherload,\" Trump said he hopes to see \"a free Cuba fairly quickly\" and warned \"we're not finished\" if talks with Cuban leaders do not go to his satisfaction (Reuters, Politico, Roll Call, Catherine Herridge). Rubio said there is \"no place in our hemisphere\" for adversary weapons and that the mission was about \"protecting Americans against a national security threat,\" adding that Trump was willing to take military risk other presidents would not (Catherine Herridge, Roll Call).",
    "briefing": {
     "quickFacts": [
-     "Target and weapons: U.S. Southern Command targeted a military facility and naval shipyard in the Port of Havana; Hegseth said F-35 jets destroyed air and sea attack drones (CNN, Washington Post)",
-     "Operational posture: A senior U.S. official told CNN the strikes were launched from outside Cuban airspace and no further strikes are planned unless Cuba retaliates (CNN)",
-     "Reactions: Cuba said the strike violated international law, and bipartisan lawmakers objected, with Senator Jerry Moran saying there was no \"imminent threat\" (France 24, Reuters, The Guardian)"
+     "Target and weapons: U.S. Southern Command hit four warehouse units at the Casablanca shipyards in the Port of Havana; Trump said the program included aerial drones, missiles, and unmanned underwater attack systems, and claimed some weapons were delivered from abroad (Reuters, NBC 6 South Florida, Catherine Herridge)",
+     "Intelligence and Congress: Trump said he had heard about the program for months, Vice President Vance was \"not opposed,\" and the administration reached out to the \"Gang of Eight\" (Democratic Rep. Jim Himes's office said he was notified only after the strikes); Trump said the coming change in congressional control did not affect timing (Catherine Herridge, Jerusalem Post)",
+     "Strategic message: Trump said the U.S. \"got the motherload,\" hopes to see \"a free Cuba fairly quickly,\" and warned \"we're not finished\" if talks fail; Rubio framed the strike as defending Americans against a national security threat in the hemisphere (Reuters, Politico, Roll Call, Catherine Herridge)",
+     "Reactions: Cuba condemned the strike as a violation of international law, and bipartisan lawmakers objected, with Senator Jerry Moran saying there was no \"imminent threat\" (France 24, Reuters, The Guardian)"
     ],
     "notYetConfirmed": [
-     "Whether any casualties occurred, the full extent of damage at the Port of Havana shipyard, and independent verification of the scope of Cuba's drone or missile program"
+     "Whether any casualties occurred, where any foreign-supplied weapons originated, and independent verification of the full scope of Cuba's drone, missile, and underwater systems"
     ],
     "whatHappensNext": [
-     "Regional officials monitor for any Cuban response as Democrats prepare to take control of Congress in less than a week (CNN, Reuters)"
+     "Secretary of State Marco Rubio is expected to hold talks with senior Cuban officials this week while congressional Democrats prepare oversight and funding challenges when the new Congress convenes (Reuters, Politico, Jerusalem Post)"
     ]
    }
   },
@@ -195,7 +212,7 @@
    },
    {
     "storyId": "cuba-strike",
-    "title": "President Trump says U.S. forces hit a military facility and naval shipyard in the Port of Havana; Cuba says the strike violated international law and bipartisan lawmakers objected",
+    "title": "President Trump says U.S. forces hit a Havana naval shipyard targeting covert drones, missiles, and underwater attack systems; at Mar-a-Lago, Trump and Rubio framed the strike as a homeland threat and warned talks with Cuba will decide next steps",
     "start": 4.272,
     "end": 33.378
    },
@@ -244,7 +261,7 @@
    },
    {
     "storyId": "cuba-strike",
-    "title": "President Trump says U.S. forces hit a military facility and naval shipyard in the Port of Havana; Cuba says the strike violated international law and bipartisan lawmakers objected",
+    "title": "President Trump says U.S. forces hit a Havana naval shipyard targeting covert drones, missiles, and underwater attack systems; at Mar-a-Lago, Trump and Rubio framed the strike as a homeland threat and warned talks with Cuba will decide next steps",
     "start": 4.272,
     "end": 33.378
    },
