@@ -1,0 +1,292 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-12-29",
+ "generatedAt": "2026-12-29",
+ "stories": [
+  {
+   "id": "taiwan-chip-bill",
+   "region": "world",
+   "location": "Washington / Taipei",
+   "headline": "Trump warns Republicans chip bill could lead to 'World War III,' calls Taiwan 'China'",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/china/trumps-taiwan-remarks-raise-concerns-over-us-policy-shift-2026-12-29/"
+    },
+    {
+     "name": "taipeitimes.com",
+     "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/29/2003870285"
+    }
+   ],
+   "officialSources": [],
+   "summary": "In a holiday text message sent on President Donald Trump's behalf to Republican members of Congress and obtained by Axios, Trump warned that the unanimously passed Export Controls Modernization Act could \"literally\" lead to World War III and make a Chinese attack on Taiwan \"inevitable\" (Axios). The message asserted that \"Taiwan, which makes virtually all Chips, Worldwide, is China\" and urged an emergency meeting with lawmakers (Axios). On Tuesday, Taiwan President William Lai replied \"Taiwan is Taiwan\" while meeting U.S. Representative Young Kim, calling a free Taiwan essential for global technology and artificial intelligence, and Premier Cho Jung-tai echoed the statement (Taipei Times). Reuters reported Tuesday that Trump's remarks alarmed officials in Taipei over a possible shift in longstanding U.S. policy, with Taiwan's opposition KMT demanding an explanation from Lai (Reuters).",
+   "briefing": {
+    "quickFacts": [
+     "Message sent to Republican lawmakers over the Christmas holidays; obtained by Axios on Dec. 27.",
+     "Export Controls Modernization Act passed Congress unanimously and becomes law at year-end unless vetoed; China threatened retaliation on Dec. 25.",
+     "President William Lai and Premier Cho Jung-tai both responded \"Taiwan is Taiwan\" on Dec. 29."
+    ],
+    "notYetConfirmed": [
+     "Whether the White House will issue a formal clarification on longstanding U.S. Taiwan policy or hold the emergency congressional meeting requested in the message."
+    ],
+    "whatHappensNext": [
+     "The Export Controls Modernization Act is set to take effect January 1 without Trump's signature unless a last-minute veto is issued before year-end."
+    ]
+   }
+  },
+  {
+   "id": "military-deportation-flights",
+   "region": "us",
+   "location": "Washington, D.C.",
+   "headline": "Pentagon approves up to 9 military deportation flights a week",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/pentagon-memos-us-military-planes-national-guard-deportation/"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/24/hegseth-pentagon-support-for-ice-deportation-flights"
+    },
+    {
+     "name": "thedefensepost.com",
+     "url": "https://thedefensepost.com/2026/12/26/pentagon-memo-authorizes-nine-military-flights-a-week-for-ice-deportations/"
+    }
+   ],
+   "officialSources": [],
+   "summary": "The Defense Department has authorized up to nine military flights a week to transport immigrants for deportation, according to a December memorandum of understanding signed by Defense Department executive secretary Col. Anthony Fuscellaro and obtained by the Associated Press (CBS News/AP, The Guardian). The agreement covers up to 800 flight hours through September 2027, with the Pentagon covering the cost of up to six domestic flights a week and the Department of Homeland Security reimbursing international flights, citing routes such as Harlingen, Texas, to San Pedro Sula, Honduras (CBS News/AP). The memo bars minors, pregnant people, and individuals with acute medical or psychological conditions from military planes. A separate September memo obtained by the AP approves up to 5,000 National Guard troops to provide administrative and processing support at Immigration and Customs Enforcement facilities (CBS News/AP, The Defense Post).",
+   "briefing": {
+    "quickFacts": [
+     "Up to 9 military flights per week; up to 800 flight hours approved through September 2027.",
+     "Up to 6 domestic flights per week paid by the Pentagon; international flights reimbursed by Homeland Security.",
+     "Separate September memo sets a ceiling of 5,000 National Guard troops for immigration detention support.",
+     "Minors, pregnant people, and people with acute medical or psychological conditions are barred from the military aircraft."
+    ],
+    "notYetConfirmed": [
+     "Total projected cost of the 2026\u20132027 flight-hour authorization or how many of the 5,000 authorized National Guard slots are currently filled."
+    ],
+    "whatHappensNext": [
+     "Military deportation flights and National Guard administrative deployments can continue under the authorizations through September 2027, subject to congressional oversight when the new Congress convenes January 3."
+    ]
+   }
+  },
+  {
+   "id": "homelessness-grants-scotus",
+   "region": "us",
+   "location": "Washington / Rhode Island",
+   "headline": "Trump administration asks Supreme Court to let it shift $1.3 billion in homelessness grants",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "SCOTUSblog",
+     "url": "https://www.scotusblog.com/2026/12/trump-administration-asks-supreme-court-to-intervene-in-homelessness-funding-dispute/"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/legal/government/trump-administration-asks-high-court-allow-homelessness-program-revamp-2026-12-28/"
+    }
+   ],
+   "officialSources": [],
+   "summary": "U.S. Solicitor General D. John Sauer filed an emergency application with the Supreme Court on Monday asking the justices to pause a November 20 order by U.S. District Judge Mary McElroy in Rhode Island blocking parts of an overhaul of more than $4 billion in fiscal year 2026 federal homelessness grants (SCOTUSblog, Reuters). Housing and Urban Development Secretary Scott Turner set aside $1.3 billion of the grant pool for transitional housing and supportive services, shifting away from the 13-year-old \"Housing First\" permanent subsidized housing approach following a July 2025 executive order (SCOTUSblog). Nonprofits and Democratic-led states and cities sued; McElroy ruled that reallocating the funds and several new criteria exceeded Turner's authority, and the First Circuit declined to stay her order (SCOTUSblog, Reuters).",
+   "briefing": {
+    "quickFacts": [
+     "More than $4 billion in fiscal 2026 Housing and Urban Development homelessness grants is affected; $1.3 billion was set aside for transitional housing and supportive services.",
+     "Judge Mary McElroy blocked key changes on November 20, 2026; the First Circuit refused a stay and set oral argument for February 11, 2027.",
+     "Justice Ketanji Brown Jackson ordered challengers to respond by 2 p.m. Eastern on Monday, January 4."
+    ],
+    "notYetConfirmed": [
+     "Whether Justice Jackson will act on the administrative stay request alone or refer the application to the full Supreme Court."
+    ],
+    "whatHappensNext": [
+     "Challengers' response is due at the Supreme Court by 2 p.m. Eastern January 4; the First Circuit holds expedited oral argument on the underlying appeal February 11, 2027."
+    ]
+   }
+  },
+  {
+   "id": "iran-rejects-talks",
+   "region": "world",
+   "location": "Tehran / Washington",
+   "headline": "Iran rejects direct talks with U.S. unless sanctions and naval blockade end",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "upi.com",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/28/iran-us-direct-talks/4941798468899/"
+    },
+    {
+     "name": "dawn.com",
+     "url": "https://www.dawn.com/news/2054488"
+    },
+    {
+     "name": "haaretz.com",
+     "url": "https://www.haaretz.com/middle-east-news/iran/2026-12-29/ty-article/iran-rejects-u-s-direct-talks-offer-unless-sanctions-and-naval-blockade-end/000001a2-c04f-d347-a7a3-c5cf11a60000"
+    }
+   ],
+   "officialSources": [],
+   "summary": "Iran confirmed on Monday that it received a U.S. outreach dated December 5 from Vice President JD Vance and Treasury Secretary Scott Bessent proposing direct negotiations without mediators \"within days\" to avoid escalation (UPI, Dawn). Iranian Foreign Ministry spokesman Esmaeil Baghaei rejected Washington's terms, calling the public leak \"psychological warfare\" and insisting that talks require lifting U.S. sanctions, ending the U.S. naval blockade on Iranian ports, and halting fighting on all fronts (Dawn, Haaretz). Reuters reported that Iranian national security secretary Mohammad Baqer Zolqadr said Tehran set seven conditions, including the release of frozen assets (Reuters via Dawn/Haaretz). Later Monday, U.S. Central Command said a U.S. aircraft struck an Iranian sea drone in the Strait of Hormuz that it accused of attempting to lay mines (UPI).",
+   "briefing": {
+    "quickFacts": [
+     "U.S. message dated December 5 (reportedly delivered December 10) was signed by Vice President JD Vance and Treasury Secretary Scott Bessent.",
+     "Iran's Foreign Ministry spokesman Esmaeil Baghaei rejected direct talks on December 28 unless U.S. sanctions and the naval blockade end; Reuters reports seven Iranian preconditions.",
+     "U.S. Central Command announced a strike on an Iranian sea drone in the Strait of Hormuz later on December 28."
+    ],
+    "notYetConfirmed": [
+     "Whether any back-channel diplomatic exchanges remain active; the White House, Vice President's office, and Treasury Department did not immediately comment on the leaked message."
+    ],
+    "whatHappensNext": [
+     "Shipping restrictions in the Strait of Hormuz and the U.S. naval blockade on Iranian ports remain in place with no scheduled talks."
+    ]
+   }
+  },
+  {
+   "id": "cuba-cuts-ties",
+   "region": "world",
+   "location": "Havana / New York",
+   "headline": "Cuba cuts diplomatic ties and orders U.S. diplomats out after Havana strike",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks"
+    },
+    {
+     "name": "canada.ca",
+     "url": "https://www.canada.ca/en/global-affairs/news/2026/12/joint-statement-by-the-foreign-ministers-of-canada-brazil-and-mexico-on-the-situation-in-cuba.html"
+    },
+    {
+     "name": "securitycouncilreport.org",
+     "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/emergency-meeting-on-us-strikes-in-cuba.php"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/legal/government/cuba-strikes-spur-democrats-seek-limits-trumps-war-powers-2026-12-28/"
+    },
+    {
+     "name": "Politico",
+     "url": "https://www.politico.com/live-updates/2026/12/28/congress/cuba-war-powers-vote-01228822"
+    }
+   ],
+   "officialSources": [],
+   "summary": "Following Monday's U.S. airstrikes on military facilities in Havana, Cuban Foreign Minister Bruno Rodriguez declared diplomatic relations with the United States severed, said a deadline would be set for U.S. diplomats to leave Cuban territory, and suspended return flights of Cuban migrants (Al Jazeera, The Defense Post). The United Nations Security Council convenes an emergency open briefing today, December 29, at Cuba's request (Security Council Report, Reuters). The foreign ministers of Canada, Brazil, and Mexico issued a joint statement calling for restraint, de-escalation, and avoiding any further military action (Global Affairs Canada). In Washington, incoming Democratic majorities \u2014 set to take control of the House and Senate on January 3 \u2014 vowed to advance war powers resolutions next week, with House Minority Leader Hakeem Jeffries pledging action to prohibit further military hostilities against Cuba (Reuters, Politico).",
+   "briefing": {
+    "quickFacts": [
+     "Cuba severed diplomatic ties with the U.S., announced a departure deadline for U.S. diplomatic staff, and halted migrant return flights.",
+     "United Nations Security Council holds an emergency open briefing today, December 29.",
+     "Canada, Brazil, and Mexico issued a joint foreign-ministers statement urging restraint and no further military action.",
+     "Incoming Democratic majorities sworn in January 3 plan war powers votes next week."
+    ],
+    "notYetConfirmed": [
+     "The exact departure deadline for U.S. diplomats in Havana or whether any Security Council resolution will be put to a vote today."
+    ],
+    "whatHappensNext": [
+     "Today's United Nations Security Council briefing in New York, followed by the swearing-in of the new Democratic-led Congress on January 3 and planned war powers votes next week."
+    ]
+   }
+  }
+ ],
+ "audio": {
+  "url": "https://github.com/ljis-dot/ljiindustries-site/releases/download/briefed-2026-12-29/Briefed-2026-12-29-full-twohost.mp3",
+  "durationSeconds": 160.418,
+  "aiVoices": true,
+  "chapters": [
+   {
+    "storyId": null,
+    "title": null,
+    "start": 0.0,
+    "end": 4.277
+   },
+   {
+    "storyId": "taiwan-chip-bill",
+    "title": "In a holiday text message obtained by Axios, President Trump warned Republican lawmakers the Export Controls Modernization Act could lead to World War III and called Taiwan part of China; President William Lai replied 'Taiwan is Taiwan' as Reuters reports alarm in Taipei.",
+    "start": 4.277,
+    "end": 34.963
+   },
+   {
+    "storyId": "military-deportation-flights",
+    "title": "December 24 Pentagon memos obtained by the Associated Press authorize up to 9 military deportation flights a week and 800 flight hours through September 2027, alongside a separate September memo allowing up to 5,000 National Guard troops at immigration detention sites.",
+    "start": 34.963,
+    "end": 64.869
+   },
+   {
+    "storyId": "homelessness-grants-scotus",
+    "title": "Solicitor General D. John Sauer asked the Supreme Court on Monday to pause Judge Mary McElroy's Rhode Island order blocking an overhaul of more than $4 billion in federal homelessness grants; Justice Ketanji Brown Jackson set a January 4 response deadline.",
+    "start": 64.869,
+    "end": 94.775
+   },
+   {
+    "storyId": "iran-rejects-talks",
+    "title": "Iran confirmed receiving a December 5 message from Vice President JD Vance and Treasury Secretary Scott Bessent proposing direct talks without mediators, but Foreign Ministry spokesman Esmaeil Baghaei rejected the terms unless sanctions and the naval blockade end.",
+    "start": 94.775,
+    "end": 125.974
+   },
+   {
+    "storyId": "cuba-cuts-ties",
+    "title": "Following Monday's U.S. airstrikes in Havana, Cuban Foreign Minister Bruno Rodriguez severed diplomatic ties and halted migrant return flights as the United Nations Security Council meets today, Mexico, Canada, and Brazil urge restraint, and incoming Democratic majorities vow war powers votes.",
+    "start": 125.974,
+    "end": 155.58
+   },
+   {
+    "storyId": null,
+    "title": "Close",
+    "start": 155.58,
+    "end": 160.37
+   }
+  ]
+ },
+ "video": {
+  "url": "/briefed/media/2026-12-29/Briefed-2026-12-29-web.mp4",
+  "durationSeconds": 160.37,
+  "aiVoices": true,
+  "chapters": [
+   {
+    "storyId": null,
+    "title": "Intro",
+    "start": 0.0,
+    "end": 4.277
+   },
+   {
+    "storyId": "taiwan-chip-bill",
+    "title": "In a holiday text message obtained by Axios, President Trump warned Republican lawmakers the Export Controls Modernization Act could lead to World War III and called Taiwan part of China; President William Lai replied 'Taiwan is Taiwan' as Reuters reports alarm in Taipei.",
+    "start": 4.277,
+    "end": 34.963
+   },
+   {
+    "storyId": "military-deportation-flights",
+    "title": "December 24 Pentagon memos obtained by the Associated Press authorize up to 9 military deportation flights a week and 800 flight hours through September 2027, alongside a separate September memo allowing up to 5,000 National Guard troops at immigration detention sites.",
+    "start": 34.963,
+    "end": 64.869
+   },
+   {
+    "storyId": "homelessness-grants-scotus",
+    "title": "Solicitor General D. John Sauer asked the Supreme Court on Monday to pause Judge Mary McElroy's Rhode Island order blocking an overhaul of more than $4 billion in federal homelessness grants; Justice Ketanji Brown Jackson set a January 4 response deadline.",
+    "start": 64.869,
+    "end": 94.775
+   },
+   {
+    "storyId": "iran-rejects-talks",
+    "title": "Iran confirmed receiving a December 5 message from Vice President JD Vance and Treasury Secretary Scott Bessent proposing direct talks without mediators, but Foreign Ministry spokesman Esmaeil Baghaei rejected the terms unless sanctions and the naval blockade end.",
+    "start": 94.775,
+    "end": 125.974
+   },
+   {
+    "storyId": "cuba-cuts-ties",
+    "title": "Following Monday's U.S. airstrikes in Havana, Cuban Foreign Minister Bruno Rodriguez severed diplomatic ties and halted migrant return flights as the United Nations Security Council meets today, Mexico, Canada, and Brazil urge restraint, and incoming Democratic majorities vow war powers votes.",
+    "start": 125.974,
+    "end": 155.58
+   },
+   {
+    "storyId": null,
+    "title": "Close",
+    "start": 155.58,
+    "end": 160.37
+   }
+  ],
+  "poster": "/briefed/media/2026-12-29/Briefed-2026-12-29-poster.jpg"
+ }
+}
