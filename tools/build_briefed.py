@@ -346,9 +346,14 @@ def first_hand(s):
     return f'<div class="b-fh"><p class="b-fh-h">In their own words</p>{"".join(items)}</div>' if items else ""
 
 
-def story_card(s, n, chap):
+def region_name(s):
+    """Editions say "world"; the first few said "foreign". Both are World."""
+    return "World" if s.get("region") in ("world", "foreign") else "U.S."
+
+
+def story_card(s, n, chap, topics=()):
     badge = {"cleared": ("Cleared", "ok"), "sourced": ("Sourced", "ok"), "reported-only": ("Reported only", "warn"), "claimed": ("Claimed", "warn")}.get(s.get("status"), (s.get("statusLabel") or s.get("status", "").title(), "warn"))
-    region = "World" if s.get("region") == "foreign" else "U.S."
+    region = region_name(s)
     loc = f' · {e(s["location"])}' if s.get("location") else ""
     summ = f'<p class="b-sum">{inline_md(s["summary"])}</p>' if s.get("summary") else ""
     why = f'<p class="b-why"><strong>Why it matters to the US:</strong> {e(s["whyItMattersToUS"])}</p>' if s.get("whyItMattersToUS") else ""
@@ -362,12 +367,14 @@ def story_card(s, n, chap):
     brief = briefing_html(None, s.get("briefing") or {}, compact=True)
     listen = (f'<button class="b-listen" type="button" data-start="{chap["start"]:.3f}" data-story="{e(s["id"])}" aria-label="Listen to this story, starts at {fmt_t(chap["start"])}">&#9654; Listen <span>{fmt_t(chap["start"])}</span></button>') if chap else ""
     lead = " b-lead" if n == 0 else ""
+    more = " · ".join(f'<a href="/briefed/topics/{slug}/">{e(title)}</a>' for slug, title in topics)
+    more = f'<p class="b-off">Full timeline: {more}</p>' if more else ""
     return f'''<article class="b-story card{lead}" id="story-{e(s["id"])}" data-story="{e(s["id"])}">
   <div class="b-meta"><span class="eyebrow">{"Lead story · " if n == 0 else ""}{region}{loc}</span><span class="b-badge {badge[1]}">{e(badge[0])}</span></div>
   <h2 class="b-head">{e(s["headline"])}</h2>
   {summ}{why}{note}{fh}{brief}
   <div class="b-chips" aria-label="Original reporting">{outs}</div>
-  {offs}
+  {offs}{more}
   {listen}
   <div class="b-vote" data-story="{e(s["id"])}"><span class="b-vote-q">Was this useful?</span><button type="button" class="b-vote-b" data-vote="yes" aria-pressed="false">&#128077; Yes</button><button type="button" class="b-vote-b" data-vote="no" aria-pressed="false">&#128078; No</button><span class="b-vote-t" aria-live="polite"></span></div>
 </article>'''
@@ -393,7 +400,7 @@ def player(ed):
                     % (c["start"], c.get("end") or 0, e(c.get("storyId") or ""), fmt_t(c["start"]), e(c["title"])) for c in chaps)
     dur = (v if has_video else a).get("durationSeconds") or 0
     toggle = ('<details class="b-chap"><summary>Chapters (%d)</summary><ol class="b-chapters">%s</ol></details>' % (len(chaps), items)) if chaps else ""
-    ai = ""  # Levi, Nov 16: no "AI-voiced" badge on the site
+    ai = ""  # No "AI-voiced" badge on the site (owner decision, Nov 16)
     if has_video:
         poster = ' poster="%s"' % e(v["poster"]) if v.get("poster") else ""
         media = ('<div class="b-grid"><div class="b-video-wrap"><video id="b-media" class="b-video" controls playsinline preload="metadata"%s src="%s"></video></div></div>\n'
@@ -413,7 +420,7 @@ def panel_data(ed):
     out = {}
     for i, s in enumerate(ed["stories"]):
         bd = BADGES.get(s.get("status"), (s.get("status", "").title(), "warn"))
-        kick = ("Lead story · " if i == 0 else "") + ("World" if s.get("region") == "foreign" else "U.S.") + ((" · " + s["location"]) if s.get("location") else "")
+        kick = ("Lead story · " if i == 0 else "") + (region_name(s)) + ((" · " + s["location"]) if s.get("location") else "")
         out[s["id"]] = {"headline": s["headline"], "summary": s.get("summary"), "why": s.get("whyItMattersToUS"), "statusNote": s.get("statusNote"),
                         "badge": bd[0], "badgeClass": bd[1], "kicker": kick, "outlets": s.get("outlets", []), "officialSources": s.get("officialSources", []), "firstHand": s.get("firstHand", [])}
     return json.dumps({"stories": out}).replace("</", "<\\/")
@@ -454,10 +461,10 @@ document.querySelectorAll('.b-vote').forEach(function(box){var id=ed+'/'+box.dat
  box.querySelectorAll('.b-vote-b').forEach(function(b){b.addEventListener('click',function(){var v=load();if(v[id]===b.dataset.vote)return;v[id]=b.dataset.vote;save(v);paint(box,b.dataset.vote);send(box.dataset.story,b.dataset.vote);});});});
 })();</script>"""
 
-def edition_body(ed, is_latest, prev_day=None, next_day=None, all_eds=(), addendum=None):
+def edition_body(ed, is_latest, prev_day=None, next_day=None, all_eds=(), addendum=None, topics=None):
     chaps = {c["storyId"]: c for c in media_chapters(ed) if c.get("storyId")}
     pl, js = player(ed)
-    cards = "\n".join(story_card(s, i, chaps.get(s["id"])) for i, s in enumerate(ed["stories"]))
+    cards = "\n".join(story_card(s, i, chaps.get(s["id"]), (topics or {}).get((ed["date"], s["id"]), ())) for i, s in enumerate(ed["stories"]))
     d = ed["date"]
     slug = ed_slug(ed)
     night = ed.get("kind") == "night"
@@ -471,7 +478,7 @@ def edition_body(ed, is_latest, prev_day=None, next_day=None, all_eds=(), addend
     banner = addendum_banner(addendum)
     return ('<div class="b-stick" id="b-stick"><div class="wrap b-narrow">\n'
       '<div class="b-topline"><h1 class="b-h1"><span class="eyebrow">Briefed &middot; %s</span> <time datetime="%s">%s</time></h1>'
-      '<span class="b-links">%s%s<a href="/briefed/archive/">Archive</a><a href="/briefed/about/">About</a></span></div>\n'
+      '<span class="b-links">%s%s<a href="/briefed/topics/">Topics</a><a href="/briefed/archive/">Archive</a><a href="/briefed/about/">About</a></span></div>\n'
       '%s\n</div></div>\n'
       '<section class="b-main"><div class="wrap b-narrow">\n%s%s<p class="b-tag" data-edition="%s">Just the facts, with sources. <a href="/briefed/%s.json">JSON</a></p>\n%s%s\n%s\n'
       '<p class="b-fine">Headlines and summaries are written by Briefed. Each story links to the original reporting; we do not republish article text.</p>\n'
@@ -520,9 +527,11 @@ ABOUT = '''<section class="b-hero"><div class="wrap b-narrow">
 </div></section>
 <section class="b-main"><div class="wrap b-narrow"><div class="card b-about">
   <p>Briefed strips out the extra opinion and gives you the facts on things that really happened.</p>
-  <p>Every story links to the original reporting and the official sources, so you can check it yourself.</p>
+  <p>Every story links to the original reporting, and to official sources when there are any, so you can check it yourself.</p>
   <h2 class="b-about-h">What changed recently</h2>
   <ul class="b-changes">
+    <li><strong>Dec 29, 2026:</strong> World and U.S. stories now compete on the same terms, so the lead story is whichever matters most that day. This replaces the October rule that the lead was always domestic.</li>
+    <li><strong>Dec 29, 2026:</strong> Running stories now have <a href="/briefed/topics/">topic pages</a>, each with a dated timeline and its sources. I also fixed a mistake that labelled many world stories "U.S."</li>
     <li><strong>Oct 25, 2026:</strong> I switched Briefed to a US-focused edition. The lead story is always a domestic one, and world news only makes the cut when I can say why it matters here.</li>
     <li><strong>Oct 25, 2026:</strong> I added "In their own words": firsthand quotes from the people involved, each linked to its source.</li>
     <li><strong>Oct 25, 2026:</strong> I tightened the top of each edition. The date, the player and the story being read now stay pinned while you scroll, on phone and desktop.</li>
@@ -542,6 +551,15 @@ BRIEFED_CSS = '''/* Briefed pages: built only on the site's tokens (see site.css
 .b-story{margin-top:16px;transition:border-color .2s,box-shadow .2s}
 .b-story.b-lead{border-top:4px solid var(--brand)}
 .b-story.playing{border-color:var(--brand);box-shadow:0 0 0 3px rgba(29,78,216,.15),var(--shadow)}
+/* Phones: the row fits four links. About is also in the menu. */
+@media(max-width:480px){.b-links a[href="/briefed/about/"]{display:none}}
+.b-topic-h{margin:32px 0 0;font-size:1.25rem}
+.b-timeline{list-style:none;margin:16px 0 0;padding:0 0 0 18px;border-left:2px solid var(--line)}
+.b-timeline li{padding:0 0 22px}
+.b-timeline time{color:var(--muted);font-size:.85rem}
+.b-timeline h3{margin:2px 0 6px;font-size:1.05rem;line-height:1.35}
+.b-timeline p{margin:0 0 8px}
+.b-head a,.b-timeline h3 a{color:inherit}
 .b-meta{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
 .b-meta .eyebrow{margin-bottom:0}
 .b-head{font-size:1.22rem;margin:8px 0 6px;font-weight:800}
@@ -790,6 +808,9 @@ def build(root, editions, preview=False, addenda=None):
     addenda_by_day = {}
     for a in addenda:
         addenda_by_day.setdefault(a["date"], []).append(a)
+    import build_topics
+    topics = build_topics.write_topics(root, editions, sys.modules[__name__])
+    links = build_topics.by_story(topics)
     def neighbors(i):
         return (editions[i + 1]["date"] if i + 1 < len(editions) else None,
                 editions[i - 1]["date"] if i > 0 else None)
@@ -798,7 +819,7 @@ def build(root, editions, preview=False, addenda=None):
         desc = f"Briefed for {long_date(ed['date'])}: " + "; ".join(s["headline"] for s in ed["stories"][:3])
         prev_day, next_day = neighbors(i)
         night = (addenda_by_day.get(ed["date"]) or [None])[0]
-        write(os.path.join(out, ed["date"], "index.html"), page(f"Briefed: {long_date(ed['date'])}", desc[:300], url, edition_body(ed, i == 0, prev_day, next_day, editions, addendum=night), jsonld_ed(ed, url), og=og_edition(ed, root)))
+        write(os.path.join(out, ed["date"], "index.html"), page(f"Briefed: {long_date(ed['date'])}", desc[:300], url, edition_body(ed, i == 0, prev_day, next_day, editions, addendum=night, topics=links), jsonld_ed(ed, url), og=og_edition(ed, root)))
         write(os.path.join(out, f"{ed['date']}.json"), json.dumps(public_json(ed), indent=1))
     for ad in addenda:
         slug = ed_slug(ad)
@@ -811,7 +832,7 @@ def build(root, editions, preview=False, addenda=None):
     if editions:
         latest = editions[0]
         night = (addenda_by_day.get(latest["date"]) or [None])[0]
-        write(os.path.join(out, "index.html"), page("Briefed: today's edition | LJI Industries", f"Briefed for {long_date(latest['date'])}: the facts on the day's stories, with links to the original reporting and official sources.", f"/briefed/{latest['date']}/", edition_body(latest, True, editions[1]["date"] if len(editions) > 1 else None, None, editions, addendum=night), jsonld_ed(latest, "/briefed/"), og=og_edition(latest, root), og_url="/briefed/"))
+        write(os.path.join(out, "index.html"), page("Briefed: today's edition | LJI Industries", f"Briefed for {long_date(latest['date'])}: the facts on the day's stories, with links to the original reporting and official sources.", f"/briefed/{latest['date']}/", edition_body(latest, True, editions[1]["date"] if len(editions) > 1 else None, None, editions, addendum=night, topics=links), jsonld_ed(latest, "/briefed/"), og=og_edition(latest, root), og_url="/briefed/"))
         write(os.path.join(out, "latest.json"), json.dumps(public_json(latest), indent=1))
     else:
         write(os.path.join(out, "index.html"), page("Briefed: daily edition | LJI Industries", "Briefed's first US-focused daily edition arrives Sunday, October 25, 2026.", "/briefed/", EMPTY))
@@ -829,7 +850,7 @@ def build(root, editions, preview=False, addenda=None):
     write(os.path.join(root, "notes", "index.html"), page("Field notes | LJI Industries", "Short, dated lessons from shipping every day at LJI Industries.", "/notes/", notes_body()))
     write_podcast_feed(root, editions)
     if not preview:
-        sitemap(root, editions, addenda)
+        sitemap(root, editions, addenda, topics)
     return editions
 
 def archive_search_text(ed):
@@ -1093,12 +1114,15 @@ def write_podcast_feed(root, editions):
     write(os.path.join(root, "briefed", "podcast.xml"), xml)
     return items
 
-def sitemap(root, editions, addenda=None):
+def sitemap(root, editions, addenda=None, topics=()):
     p = os.path.join(root, "sitemap.xml")
     s = open(p).read()
     s = re.sub(r"\s*<url><loc>https://ljiindustries.com/(?:briefed|notes)/[^<]*</loc>.*?</url>", "", s)
     today = editions[0]["date"] if editions else "2026-10-24"
     urls = [("/briefed/", today), ("/briefed/archive/", today), ("/briefed/about/", today), ("/briefed/podcast.xml", today), ("/notes/", "2026-10-25")] + [(f"/briefed/{x['date']}/", x["date"]) for x in editions]
+    if topics:
+        urls.append(("/briefed/topics/", topics[0][1][0][0]))
+    urls += [(f"/briefed/topics/{r['slug']}/", hits[0][0]) for r, hits in topics]
     for a in addenda or []:
         urls.append((f"/briefed/{ed_slug(a)}/", a["date"]))
     # Standalone Briefed stories (e.g. Q&A pages) under briefed/stories/<slug>/: keep them listed on rebuilds.

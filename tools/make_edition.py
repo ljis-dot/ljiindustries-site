@@ -70,6 +70,10 @@ def parse_web_summary(md):
     if not md:
         return out
     text = md.replace("\r\n", "\n")
+    # Accept the heading styles that silently lost the lists on Dec 12, 18 and 29: bulleted, ###, or with a colon.
+    text = re.sub(r"^[ \t]*(?:[-*][ \t]+|#{3,4}[ \t]+)?(?:\*\*)?(Quick facts|Not yet confirmed|What happens next|Sources):?(?:\*\*)?:?[ \t]*$",
+                  lambda m: "**" + m.group(1)[0].upper() + m.group(1)[1:].lower() + "**", text, flags=re.M | re.I)
+    text = re.sub(r"^[ \t]*-{3,}[ \t]*$", "", text, flags=re.M)
     parts = re.split(r"\n(?=##\s+\d+\.\s+)", "\n" + text)
     for part in parts:
         part = part.lstrip("\n")
@@ -152,12 +156,11 @@ def main():
         if fh: story["firstHand"] = fh
         why = s.get("whyItMattersToUS") or s.get("usLink")
         if why: story["whyItMattersToUS"] = why
-        if region == "foreign" and not why: warn.append(f"{sid}: foreign story without why-it-matters line")
+        if region in ("foreign", "world") and not why: warn.append(f"{sid}: world story without why-it-matters line")
         if "not confirmed" in s.get("labelChip", "").lower():
             story["statusNote"] = s["labelChip"].split("·")[-1].strip().rstrip(".") + "."
         stories.append(story)
-    if stories and stories[0]["region"] != "us": warn.append("lead story is not domestic")
-    titles = {s["id"]: next((x.get("short") or x["headline"] for x in st["stories"] if by_card.get(x["card"], {}).get("storyId") == s["id"]), s["headline"]) for s in stories}
+    titles = {s["id"]: next((x["short"] if 0 < len(x.get("short") or "") <= 90 else x["headline"] for x in st["stories"] if by_card.get(x["card"], {}).get("storyId") == s["id"]), s["headline"]) for s in stories}
     chapters = [{"storyId": c.get("storyId"), "title": "Intro" if c["kind"] == "intro" else "Close" if c["kind"] == "close" else titles.get(c["storyId"], c["storyId"]),
                  "start": round(c["startSeconds"], 3), "end": round(c["endSeconds"], 3)} for c in ch["chapters"]]
     ed = {"schemaVersion": 1, "date": day, "generatedAt": ch.get("edition", {}).get("generatedAt", day), "stories": stories}

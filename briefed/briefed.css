@@ -9,6 +9,15 @@
 .b-story{margin-top:16px;transition:border-color .2s,box-shadow .2s}
 .b-story.b-lead{border-top:4px solid var(--brand)}
 .b-story.playing{border-color:var(--brand);box-shadow:0 0 0 3px rgba(29,78,216,.15),var(--shadow)}
+/* Phones: the row fits four links. About is also in the menu. */
+@media(max-width:480px){.b-links a[href="/briefed/about/"]{display:none}}
+.b-topic-h{margin:32px 0 0;font-size:1.25rem}
+.b-timeline{list-style:none;margin:16px 0 0;padding:0 0 0 18px;border-left:2px solid var(--line)}
+.b-timeline li{padding:0 0 22px}
+.b-timeline time{color:var(--muted);font-size:.85rem}
+.b-timeline h3{margin:2px 0 6px;font-size:1.05rem;line-height:1.35}
+.b-timeline p{margin:0 0 8px}
+.b-head a,.b-timeline h3 a{color:inherit}
 .b-meta{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
 .b-meta .eyebrow{margin-bottom:0}
 .b-head{font-size:1.22rem;margin:8px 0 6px;font-weight:800}

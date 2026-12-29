@@ -9,6 +9,7 @@ Contact: info@ljiindustries.com
 Briefed is a daily US-focused news briefing: the facts on the day's stories, with links to original reporting and official sources, so readers can see what's confirmed and what's still developing.
 
 - Today's edition: https://ljiindustries.com/briefed/ (published each morning around 4:45 AM ET)
+- Topics, each with a sourced timeline: https://ljiindustries.com/briefed/topics/ (markdown at /briefed/topics/<slug>.md)
 - Archive by date: https://ljiindustries.com/briefed/archive/
 - About Briefed: https://ljiindustries.com/briefed/about/
 - Podcast RSS: https://ljiindustries.com/briefed/podcast.xml (the day's top US news in about two minutes; also available on Spotify)

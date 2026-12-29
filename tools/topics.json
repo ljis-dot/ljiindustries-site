@@ -1,0 +1,21 @@
+[
+  { "slug": "iran-war", "title": "Iran war and the Strait of Hormuz", "match": "\\bIran|Hormuz|Qeshm|Tehran|F-16" },
+  { "slug": "cuba", "title": "Cuba and the U.S.", "match": "\\bCuba", "skip": "syndrome" },
+  { "slug": "ukraine-war", "title": "Russia's war in Ukraine", "match": "Ukrain|Kyiv|Zelensk|Crimea|Oleshky|Kharkiv|Zaporizh|Russia|\\bPutin rules" },
+  { "slug": "israel-gaza", "title": "Israel, Gaza, and the region", "match": "\\bGaza|Israel|Netanyahu|Eisenkot|Hezbollah", "skip": "Tehran" },
+  { "slug": "china-chips-taiwan", "title": "China, chips, and Taiwan", "match": "\\bchips?\\b|Taiwan|\\bXi\\b|China (?:extend|trade)|Chinese-linked", "skip": "Trump lands" },
+  { "slug": "nvidia-ai", "title": "Nvidia and the AI companies", "match": "Nvidia|Huang|OpenAI|Anthropic|\\bAI (?:stocks|selloff|agents)" },
+  { "slug": "inflation-interest-rates", "title": "Inflation, jobs, and interest rates", "match": "\\bFed\\b(?!eral)|Federal Reserve|rate cut|inflation|consumer (?:prices|confidence)|wholesale prices|\\bGDP\\b|Payrolls|Unemployment claims|jobs in October", "skip": "Iran" },
+  { "slug": "gas-oil-prices", "title": "Gas and oil prices", "match": "\\bGas (?:falls|about)|Diesel|\\bOil (?:falls|tops)|barrels of" },
+  { "slug": "immigration", "title": "Immigration and deportations", "match": "\\bICE\\b|deport|immigra|visa refusals|birthright|refugees|600,000 Venezuelans|mixed-status|border mission" },
+  { "slug": "government-funding", "title": "Government funding and the defense bill", "match": "shutdown|stopgap|defense bill|funding deadline" },
+  { "slug": "supreme-court", "title": "The Supreme Court", "match": "Supreme Court|SCOTUS" },
+  { "slug": "food-aid", "title": "Food stamps and food aid", "match": "\\bSNAP\\b|food aid|food stamp" },
+  { "slug": "medicare-medicaid", "title": "Medicare, Medicaid, and health costs", "match": "Medicare|Medicaid|Obamacare|health ?care (?:package|spending)|health insurance" },
+  { "slug": "measles", "title": "Measles in the U.S.", "match": "measles" },
+  { "slug": "epstein-files", "title": "The Epstein files", "match": "Epstein" },
+  { "slug": "cyberattacks", "title": "Cyberattacks and hacks", "match": "[Cc]yberattack|Cyber outage|\\bhack|Hackers|cyber (?:agency|strategy)", "skip": "no cyberattack" },
+  { "slug": "trump-arch", "title": "Trump's 250-foot arch", "match": "\\barch\\b" },
+  { "slug": "storms-flooding", "title": "Storms and flooding", "match": "storm|Nor'easter|flood|crests at record", "skip": "Starlink" },
+  { "slug": "midterms-2026", "title": "The 2026 midterm elections", "match": "ballots|midterms|Alaska Senate|Alaska's Senate|Mississippi Senate|Election Day|already voted|Democrats (?:win|reach)|House runoffs|flip 5 governorships", "skip": "officials resign" }
+]

@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Publish one Briefed day to ljiindustries.com/briefed.
 # Usage: tools/publish_day.sh YYYY-MM-DD [--night] [--dry-run]
+# A daily edition has to pass tools/check_edition.py first, in a dry run too. Nothing is uploaded before that.
 # Needs: $LJI_SITE_GITHUB_TOKEN (fine-grained, Contents R/W on ljiindustries-site). Never printed.
 # Dry run: converts + builds into a temp copy of the repo; no release, commit, push or live check.
 # --night publishes a night addendum at /briefed/YYYY-MM-DD-night/ from $BRIEFED_AUDIO_DIR/YYYY-MM-DD-night/.
@@ -45,11 +46,14 @@ fi
 log(){ echo "[publish $SLUG] $*"; }
 gh_api(){ curl -sS -H "Authorization: Bearer $LJI_SITE_GITHUB_TOKEN" -H "Accept: application/vnd.github+json" -H "X-GitHub-Api-Version: 2022-11-28" "$@"; }
 if [ $DRY = 0 ] && [[ "$DAY" < "2026-10-24" ]]; then echo "refusing: $DAY is before launch (2026-10-24)" >&2; exit 2; fi
+if [ $NIGHT = 0 ]; then
+  python3 "$REPO_DIR/tools/check_edition.py" "$DAY" || { echo "[publish $DAY] stopped by check_edition.py; nothing was uploaded" >&2; exit 9; }
+fi
 AUDIO_URL="https://github.com/$OWNER_REPO/releases/download/$TAG/Briefed-$SLUG-full-twohost.mp3"
 
 if [ $DRY = 1 ]; then
   WORK="$(mktemp -d)"; (cd "$REPO_DIR" && git archive HEAD) | tar -x -C "$WORK"
-  cp "$REPO_DIR/tools/"*.py "$WORK/tools/"   # test uncommitted tool changes too
+  cp "$REPO_DIR/tools/"*.py "$REPO_DIR/tools/topics.json" "$WORK/tools/"   # test uncommitted tool changes too
   cp "$REPO_DIR/tools/publish_day.sh" "$WORK/tools/publish_day.sh"
   if [ -f "$REPO_DIR/editions/podcast-overrides.json" ]; then
     mkdir -p "$WORK/editions"
@@ -167,7 +171,7 @@ fi
 if [ $NIGHT = 1 ]; then
   git add "editions/$SLUG.json" briefed sitemap.xml tools/publish_day.sh tools/build_briefed.py tools/make_night_edition.py tools/test_analytics.py editions/README.md
 else
-  git add "editions/$DAY.json" editions/podcast-overrides.json briefed sitemap.xml tools/make_edition.py tools/build_briefed.py tools/publish_day.sh
+  git add "editions/$DAY.json" editions/podcast-overrides.json briefed sitemap.xml tools/make_edition.py tools/build_briefed.py tools/build_topics.py tools/topics.json tools/check_edition.py tools/publish_day.sh
 fi
 if git diff --cached --quiet; then log "nothing changed"; else
   MSG="Briefed: publish $DAY"
