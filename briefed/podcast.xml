@@ -6,7 +6,7 @@
     <language>en-us</language>
     <copyright>Briefed News</copyright>
     <description>The day's top US news in about two minutes, facts only, every story checked against at least two outlets. Full edition and sources at ljiindustries.com/briefed.</description>
-    <lastBuildDate>Tue, 29 Dec 2026 07:00:00 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 07:00:00 -0500</lastBuildDate>
     <atom:link href="https://ljiindustries.com/briefed/podcast.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://ljiindustries.com/briefed/podcast-cover.jpg</url>
@@ -25,6 +25,18 @@
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Briefed · Wed, Dec 30: Judge rules charging $100K a month for early access to Trump's Truth Social posts is likely unconstitutional</title>
+      <description>A federal judge ruled charging $100,000 a month for early access to Trump's Truth Social posts is likely unconstitutional. Also: Trump says targeted Cuban weapons could have come from Iran, he signs a bipartisan health law, the Energy Department proposes foreign grid gear reviews, and Aid to the Church in Need says at least 34 were killed in a Dec. 20 Mozambique church attack. Full edition and sources: ljiindustries.com/briefed/2026-12-30/</description>
+      <link>https://ljiindustries.com/briefed/2026-12-30/</link>
+      <guid isPermaLink="false">briefed-2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 07:00:00 -0500</pubDate>
+      <enclosure url="https://ljiindustries.com/briefed/2026-12-30/Briefed-2026-12-30.mp3" length="3081448" type="audio/mpeg"/>
+      <itunes:title>Briefed · Wed, Dec 30: Judge rules charging $100K a month for early access to Trump's Truth Social posts is likely unconstitutional</itunes:title>
+      <itunes:author>Briefed News</itunes:author>
+      <itunes:duration>2:34</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Briefed · Tue, Dec 29: Trump warns Republicans chip bill could lead to 'World War III,' calls Taiwan 'China'</title>
       <description>President Trump warned Republican lawmakers in a holiday text that the AI chip export bill could lead to World War III and called Taiwan China, alarming Taipei. Also: the Pentagon approves 9 military deportation flights a week, the Supreme Court gets a $1.3B homelessness grant fight, Iran rejects direct talks, and Cuba cuts U.S. ties. Full edition and sources: ljiindustries.com/briefed/2026-12-29/</description>

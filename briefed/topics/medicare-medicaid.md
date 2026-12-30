@@ -1,35 +1,43 @@
 ---
 title: "Medicare, Medicaid, and health costs: latest news and timeline"
 slug: medicare-medicaid
-updated: 2026-12-26
+updated: 2026-12-30
 first: 2026-10-26
-stories: 13
+stories: 14
 url: https://ljiindustries.com/briefed/topics/medicare-medicaid/
 ---
 
 # Medicare, Medicaid, and health costs: latest news and timeline
 
-Last updated December 26, 2026. 13 stories since October 26, 2026, each linked to its reporting.
+Last updated December 30, 2026. 14 stories since October 26, 2026, each linked to its reporting.
 
-## Latest: Medicaid work rules start January 1 as 31 states delay enforcement
+## Latest: Trump signs bipartisan health law on pharmacist care and Medicaid drug middlemen
 
-Federal Medicaid work requirements enacted under the 2025 reconciliation law take effect January 1, 2027 across 44 states including Washington, D.C. (KFF). The rules require able-bodied expansion adults ages 19 to 64 to log at least 80 hours a month of work, education, or volunteering, or earn at least $580 in monthly income, while exempting pregnant people, medically frail adults, and caregivers of children under 14 (KCUR). Thirty-one states including Washington, D.C. elected a federal hold-harmless option to delay application denials and disenrollments for up to six months through June 30, 2027, while states including Missouri, Iowa, and Nebraska are moving ahead with enforcement (KFF, KCUR).
+President Donald Trump signed the bipartisan Health Care Extenders and Improvement Act (H.R. 2290) into law on Tuesday, December 29, according to House Energy and Commerce Committee Chairman Brett Guthrie and Forbes (House Energy and Commerce Committee, Forbes). The law allows Medicare to reimburse pharmacists for testing and treating common respiratory infections, bans pharmacy benefit managers from retaining spread markups in Medicaid, and codifies hospital price-transparency rules requiring standard charges and consumer-friendly shoppable rates to be posted publicly (House Energy and Commerce Committee, Pharmacy Times). The package also cracks down on illicit pill presses and xylazine, cuts barriers to lower-cost biosimilars, and extends federal public health programs (House Energy and Commerce Committee).
 
-Sources: [kff.org](<https://www.kff.org/medicaid/medicaid-work-requirements-tracker-overview/>), [kcur.org](<https://www.kcur.org/health/2026-12-16/every-day-im-applying-for-something-missouri-medicaid-users-wade-through-new-job-rules>)
+Sources: [energycommerce.house.gov (official)](<https://energycommerce.house.gov/news/documentsingle.aspx?DocumentID=21327>), [congress.gov (official)](<https://www.congress.gov/bill/119th-congress/house-bill/2290/titles>), [forbes.com](<https://www.forbes.com/sites/brucejapsen/2026/12/29/trump-signs-bill-giving-pharmacists-medicare-pay-to-test-and-treat/>), [pharmacytimes.com](<https://www.pharmacytimes.com/view/pharmacist-test-and-treat-pbm-reforms-head-to-trumps-desk>)
 
-### Not yet confirmed, as of December 26
+### Not yet confirmed, as of December 30
 
-- How many enrollees in non-delaying states will lose coverage due to verification and paperwork gaps in the first quarter of 2027
+- Implementation timelines and rulemaking schedules from the Centers for Medicare and Medicaid Services and the Drug Enforcement Administration for individual provisions.
 
-### What happens next, as of December 26
+### What happens next, as of December 30
 
-- Enforcement begins January 1 in states that did not take the federal delay, while delaying states prepare for full enforcement by July 1, 2027 (KFF, KCUR)
+- Federal health and drug-enforcement agencies begin rulemaking and rollout for Medicare pharmacist reimbursement, Medicaid contract standards, and pill-press tracking in 2027.
 
 ## Timeline
+
+### December 30, 2026
+
+**[Trump signs bipartisan health law on pharmacist care and Medicaid drug middlemen](<https://ljiindustries.com/briefed/2026-12-30/#story-health-care-extenders-law>)**
 
 ### December 26, 2026
 
 **[Medicaid work rules start January 1 as 31 states delay enforcement](<https://ljiindustries.com/briefed/2026-12-26/#story-medicaid-work-rules>)**
+
+Federal Medicaid work requirements enacted under the 2025 reconciliation law take effect January 1, 2027 across 44 states including Washington, D.C. (KFF).
+
+Sources: [kff.org](<https://www.kff.org/medicaid/medicaid-work-requirements-tracker-overview/>), [kcur.org](<https://www.kcur.org/health/2026-12-16/every-day-im-applying-for-something-missouri-medicaid-users-wade-through-new-job-rules>)
 
 ### December 23, 2026
 

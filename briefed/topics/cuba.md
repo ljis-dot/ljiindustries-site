@@ -1,35 +1,43 @@
 ---
 title: "Cuba and the U.S.: latest news and timeline"
 slug: cuba
-updated: 2026-12-29
+updated: 2026-12-30
 first: 2026-12-24
-stories: 5
+stories: 6
 url: https://ljiindustries.com/briefed/topics/cuba/
 ---
 
 # Cuba and the U.S.: latest news and timeline
 
-Last updated December 29, 2026. 5 stories since December 24, 2026, each linked to its reporting.
+Last updated December 30, 2026. 6 stories since December 24, 2026, each linked to its reporting.
 
-## Latest: Cuba cuts diplomatic ties and orders U.S. diplomats out after Havana strike
+## Latest: Trump says Cuban weapons targeted in U.S. strikes 'could have' come from Iran
 
-Following Monday's U.S. airstrikes on military facilities in Havana, Cuban Foreign Minister Bruno Rodriguez declared diplomatic relations with the United States severed, said a deadline would be set for U.S. diplomats to leave Cuban territory, and suspended return flights of Cuban migrants (Al Jazeera, The Defense Post). The United Nations Security Council convenes an emergency open briefing today, December 29, at Cuba's request (Security Council Report, Reuters). The foreign ministers of Canada, Brazil, and Mexico issued a joint statement calling for restraint, de-escalation, and avoiding any further military action (Global Affairs Canada). In Washington, incoming Democratic majorities — set to take control of the House and Senate on January 3 — vowed to advance war powers resolutions next week, with House Minority Leader Hakeem Jeffries pledging action to prohibit further military hostilities against Cuba (Reuters, Politico).
+President Donald Trump said Tuesday that newer drones, missiles, and torpedoes targeted in Monday's U.S. airstrikes on Cuba "could have" come from Iran, telling a Shield of the Americas coalition meeting at Mar-a-Lago that his administration is investigating where the advanced weapons originated (NBC News, Washington Examiner). Trump acknowledged that some of the destroyed weaponry was "older technology" while maintaining it was still powerful (Washington Examiner). Meanwhile, CNN reported that thousands of Americans are feared stranded in Cuba following the strikes, disrupted travel, and Havana's decision to sever diplomatic relations with the United States (CNN, The Guardian).
 
-Sources: [Al Jazeera](<https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks>), [canada.ca](<https://www.canada.ca/en/global-affairs/news/2026/12/joint-statement-by-the-foreign-ministers-of-canada-brazil-and-mexico-on-the-situation-in-cuba.html>), [securitycouncilreport.org](<https://www.securitycouncilreport.org/whatsinblue/2026/12/emergency-meeting-on-us-strikes-in-cuba.php>), [Reuters](<https://www.reuters.com/legal/government/cuba-strikes-spur-democrats-seek-limits-trumps-war-powers-2026-12-28/>), [Politico](<https://www.politico.com/live-updates/2026/12/28/congress/cuba-war-powers-vote-01228822>)
+Sources: [NBC News](<https://www.nbcnews.com/video/trump-says-weapons-in-cuba-could-have-come-from-iran-276067909671>), [washingtonexaminer.com](<https://www.washingtonexaminer.com/news/white-house/4847476/trump-cuban-weapons-us-strikes-iran/>), [The Guardian](<https://www.theguardian.com/world/2026/dec/29/whats-next-trump-airstrikes-cuba>)
 
-### Not yet confirmed, as of December 29
+### Not yet confirmed, as of December 30
 
-- The exact departure deadline for U.S. diplomats in Havana or whether any Security Council resolution will be put to a vote today.
+- Any public U.S. intelligence or physical evidence confirming Iranian origin for weapons struck in Havana, or an exact official count of U.S. citizens currently unable to leave Cuba.
 
-### What happens next, as of December 29
+### What happens next, as of December 30
 
-- Today's United Nations Security Council briefing in New York, followed by the swearing-in of the new Democratic-led Congress on January 3 and planned war powers votes next week.
+- Administration officials say they are continuing to examine the destroyed weapons' origins as Congress prepares to convene January 3 amid Democratic pledges to hold war powers votes.
 
 ## Timeline
+
+### December 30, 2026
+
+**[Trump says Cuban weapons targeted in U.S. strikes 'could have' come from Iran](<https://ljiindustries.com/briefed/2026-12-30/#story-cuba-weapons-iran-claim>)**
 
 ### December 29, 2026
 
 **[Cuba cuts diplomatic ties and orders U.S. diplomats out after Havana strike](<https://ljiindustries.com/briefed/2026-12-29/#story-cuba-cuts-ties>)**
+
+Following Monday's U.S. airstrikes on military facilities in Havana, Cuban Foreign Minister Bruno Rodriguez declared diplomatic relations with the United States severed, said a deadline would be set for U.S. diplomats to leave Cuban territory, and suspended return flights of Cuban migrants (Al Jazeera, The Defense Post).
+
+Sources: [Al Jazeera](<https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks>), [canada.ca](<https://www.canada.ca/en/global-affairs/news/2026/12/joint-statement-by-the-foreign-ministers-of-canada-brazil-and-mexico-on-the-situation-in-cuba.html>), [securitycouncilreport.org](<https://www.securitycouncilreport.org/whatsinblue/2026/12/emergency-meeting-on-us-strikes-in-cuba.php>), [Reuters](<https://www.reuters.com/legal/government/cuba-strikes-spur-democrats-seek-limits-trumps-war-powers-2026-12-28/>), [Politico](<https://www.politico.com/live-updates/2026/12/28/congress/cuba-war-powers-vote-01228822>)
 
 ### December 28, 2026
 

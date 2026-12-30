@@ -1,35 +1,43 @@
 ---
 title: "Iran war and the Strait of Hormuz: latest news and timeline"
 slug: iran-war
-updated: 2026-12-29
+updated: 2026-12-30
 first: 2026-10-24
-stories: 38
+stories: 39
 url: https://ljiindustries.com/briefed/topics/iran-war/
 ---
 
 # Iran war and the Strait of Hormuz: latest news and timeline
 
-Last updated December 29, 2026. 38 stories since October 24, 2026, each linked to its reporting.
+Last updated December 30, 2026. 39 stories since October 24, 2026, each linked to its reporting.
 
-## Latest: Iran rejects direct talks with U.S. unless sanctions and naval blockade end
+## Latest: Trump says Cuban weapons targeted in U.S. strikes 'could have' come from Iran
 
-Iran confirmed on Monday that it received a U.S. outreach dated December 5 from Vice President JD Vance and Treasury Secretary Scott Bessent proposing direct negotiations without mediators "within days" to avoid escalation (UPI, Dawn). Iranian Foreign Ministry spokesman Esmaeil Baghaei rejected Washington's terms, calling the public leak "psychological warfare" and insisting that talks require lifting U.S. sanctions, ending the U.S. naval blockade on Iranian ports, and halting fighting on all fronts (Dawn, Haaretz). Reuters reported that Iranian national security secretary Mohammad Baqer Zolqadr said Tehran set seven conditions, including the release of frozen assets (Reuters via Dawn/Haaretz). Later Monday, U.S. Central Command said a U.S. aircraft struck an Iranian sea drone in the Strait of Hormuz that it accused of attempting to lay mines (UPI).
+President Donald Trump said Tuesday that newer drones, missiles, and torpedoes targeted in Monday's U.S. airstrikes on Cuba "could have" come from Iran, telling a Shield of the Americas coalition meeting at Mar-a-Lago that his administration is investigating where the advanced weapons originated (NBC News, Washington Examiner). Trump acknowledged that some of the destroyed weaponry was "older technology" while maintaining it was still powerful (Washington Examiner). Meanwhile, CNN reported that thousands of Americans are feared stranded in Cuba following the strikes, disrupted travel, and Havana's decision to sever diplomatic relations with the United States (CNN, The Guardian).
 
-Sources: [upi.com](<https://www.upi.com/Top_News/World-News/2026/12/28/iran-us-direct-talks/4941798468899/>), [dawn.com](<https://www.dawn.com/news/2054488>), [haaretz.com](<https://www.haaretz.com/middle-east-news/iran/2026-12-29/ty-article/iran-rejects-u-s-direct-talks-offer-unless-sanctions-and-naval-blockade-end/000001a2-c04f-d347-a7a3-c5cf11a60000>)
+Sources: [NBC News](<https://www.nbcnews.com/video/trump-says-weapons-in-cuba-could-have-come-from-iran-276067909671>), [washingtonexaminer.com](<https://www.washingtonexaminer.com/news/white-house/4847476/trump-cuban-weapons-us-strikes-iran/>), [The Guardian](<https://www.theguardian.com/world/2026/dec/29/whats-next-trump-airstrikes-cuba>)
 
-### Not yet confirmed, as of December 29
+### Not yet confirmed, as of December 30
 
-- Whether any back-channel diplomatic exchanges remain active; the White House, Vice President's office, and Treasury Department did not immediately comment on the leaked message.
+- Any public U.S. intelligence or physical evidence confirming Iranian origin for weapons struck in Havana, or an exact official count of U.S. citizens currently unable to leave Cuba.
 
-### What happens next, as of December 29
+### What happens next, as of December 30
 
-- Shipping restrictions in the Strait of Hormuz and the U.S. naval blockade on Iranian ports remain in place with no scheduled talks.
+- Administration officials say they are continuing to examine the destroyed weapons' origins as Congress prepares to convene January 3 amid Democratic pledges to hold war powers votes.
 
 ## Timeline
+
+### December 30, 2026
+
+**[Trump says Cuban weapons targeted in U.S. strikes 'could have' come from Iran](<https://ljiindustries.com/briefed/2026-12-30/#story-cuba-weapons-iran-claim>)**
 
 ### December 29, 2026
 
 **[Iran rejects direct talks with U.S. unless sanctions and naval blockade end](<https://ljiindustries.com/briefed/2026-12-29/#story-iran-rejects-talks>)**
+
+Iran confirmed on Monday that it received a U.S. outreach dated December 5 from Vice President JD Vance and Treasury Secretary Scott Bessent proposing direct negotiations without mediators "within days" to avoid escalation (UPI, Dawn).
+
+Sources: [upi.com](<https://www.upi.com/Top_News/World-News/2026/12/28/iran-us-direct-talks/4941798468899/>), [dawn.com](<https://www.dawn.com/news/2054488>), [haaretz.com](<https://www.haaretz.com/middle-east-news/iran/2026-12-29/ty-article/iran-rejects-u-s-direct-talks-offer-unless-sanctions-and-naval-blockade-end/000001a2-c04f-d347-a7a3-c5cf11a60000>)
 
 ### December 28, 2026
 
