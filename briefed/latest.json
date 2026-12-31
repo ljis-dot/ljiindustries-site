@@ -1,288 +1,237 @@
 {
  "schemaVersion": 1,
- "date": "2026-12-30",
- "generatedAt": "2026-12-30",
+ "date": "2026-12-31",
+ "generatedAt": "2026-12-31",
  "stories": [
   {
-   "id": "truth-social-early-access",
+   "id": "chinese-cars-ban",
    "region": "us",
-   "location": "New York, N.Y.",
-   "headline": "Judge rules charging $100K a month for early access to Trump's Truth Social posts is likely unconstitutional",
-   "status": "reported-only",
+   "location": "Washington, D.C.",
+   "headline": "Chinese cars banned from U.S. showrooms until at least 2042",
+   "status": "sourced",
    "outlets": [
     {
-     "name": "Associated Press",
-     "url": "https://apnews.com/article/trump-media-lawsuit-truth-social-access-68b02853967c3d9ce7179a49639e3c48"
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/us/trump-signs-legislation-ban-chinese-cars-through-least-2042-2026-12-31/"
     },
     {
-     "name": "Politico",
-     "url": "https://www.politico.com/news/2026/12/29/judge-trump-constitution-truth-social-early-access-01230560"
+     "name": "CNN",
+     "url": "https://www.cnn.com/2026/12/31/business/trump-china-car-ban-hnk"
     },
     {
-     "name": "Courthouse News",
-     "url": "https://www.courthousenews.com/judge-trump-plan-to-sell-early-truth-social-access-to-wall-street-likely-unconstitutional"
-    },
-    {
-     "name": "theintercept.com",
-     "url": "https://theintercept.com/2026/12/29/trump-truth-social-lawsuit-intercept/"
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill"
     }
    ],
-   "officialSources": [],
-   "summary": "A federal judge in Manhattan ruled Tuesday that President Donald Trump is likely violating the Constitution by letting Wall Street firms pay $100,000 a month to receive market-moving posts on Truth Social sooner than the general public (Associated Press, Politico). In a 69-page written opinion, U.S. District Judge J. Paul Oetken cited a 40-year-old federal appeals precedent warning of the \"evils inherent in allowing government to create a monopoly over the dissemination of public information in any form\" (Associated Press). Oetken stopped short of blocking the paid service, but denied the motion to dismiss a First Amendment lawsuit brought by The Intercept and the Freedom of the Press Foundation, allowing the case to move forward (Courthouse News Service, The Intercept).",
+   "officialSources": [
+    "https://www.congress.gov/bill/119th-congress/house-bill/8730",
+    "https://www.govinfo.gov/app/details/BILLS-119hr8730enr"
+   ],
+   "summary": "President Donald Trump signed the Connected Vehicle Security Act of 2026 (H.R. 8730) into law Wednesday, barring the import, manufacture, sale, or resale of Chinese vehicles and related connected-vehicle software and hardware in the United States until at least 2042 (Congress.gov, Reuters, BBC News). Lawmakers cited national security and U.S. auto jobs, while steep existing tariffs had already kept most Chinese models out of the U.S. market. The law lets the Commerce Department extend the ban indefinitely and extends rules on Chinese heavy-duty trucks and buses to 2032 (Reuters). Beijing criticized the measure as protectionist.",
    "briefing": {
     "quickFacts": [
-     "U.S. District Judge J. Paul Oetken (Southern District of New York) issued a 69-page ruling made public Dec. 29.",
-     "The challenged service charges Wall Street firms $100,000 a month for early access to Trump's Truth Social posts.",
-     "Oetken denied the motion to dismiss the First Amendment suit by The Intercept and Freedom of the Press Foundation; he did not block the service."
+     "H.R. 8730, the Connected Vehicle Security Act of 2026, passed the Senate unanimously and the House 405\u20137 before Trump signed it Dec. 30.",
+     "Bars Chinese vehicles from U.S. import, manufacture, or sale through at least 2042, with indefinite extension authority for the Commerce Department.",
+     "Extends restrictions on Chinese heavy-duty trucks and buses to 2032."
     ],
     "notYetConfirmed": [
-     "Whether the plaintiffs will now seek a preliminary injunction to halt the paid early-access feed while litigation continues, or whether the administration will seek an interlocutory appeal."
+     "How the Commerce Department will implement compliance timelines and exemptions for vehicles with partial Chinese supply-chain links."
     ],
     "whatHappensNext": [
-     "The lawsuit proceeds into the next stage of federal district court proceedings in Manhattan."
+     "Federal agencies begin implementing the statutory prohibitions, while Beijing signaled potential trade responses."
     ]
    }
   },
   {
-   "id": "cuba-weapons-iran-claim",
-   "region": "world",
-   "location": "Palm Beach / Havana",
-   "headline": "Trump says Cuban weapons targeted in U.S. strikes 'could have' come from Iran",
+   "id": "rose-parade-postponed",
+   "region": "us",
+   "location": "Pasadena, Calif.",
+   "headline": "Storm forces first Rose Parade weather postponement in 137 years",
    "status": "reported-only",
    "outlets": [
     {
      "name": "NBC News",
-     "url": "https://www.nbcnews.com/video/trump-says-weapons-in-cuba-could-have-come-from-iran-276067909671"
+     "url": "https://www.nbcnews.com/news/us-news/rose-parade-postponed-giant-storm-drenches-california-rcna617128"
     },
     {
-     "name": "washingtonexaminer.com",
-     "url": "https://www.washingtonexaminer.com/news/white-house/4847476/trump-cuban-weapons-us-strikes-iran/"
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo"
     },
     {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/29/whats-next-trump-airstrikes-cuba"
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/yosemite-close-storm-expected-drench-california/story?id=139254888"
+    },
+    {
+     "name": "weather.com",
+     "url": "https://weather.com/2026/12/31/news/weather/rose-parade-postponed"
     }
    ],
    "officialSources": [],
-   "summary": "President Donald Trump said Tuesday that newer drones, missiles, and torpedoes targeted in Monday's U.S. airstrikes on Cuba \"could have\" come from Iran, telling a Shield of the Americas coalition meeting at Mar-a-Lago that his administration is investigating where the advanced weapons originated (NBC News, Washington Examiner). Trump acknowledged that some of the destroyed weaponry was \"older technology\" while maintaining it was still powerful (Washington Examiner). Meanwhile, CNN reported that thousands of Americans are feared stranded in Cuba following the strikes, disrupted travel, and Havana's decision to sever diplomatic relations with the United States (CNN, The Guardian).",
+   "summary": "A severe storm sweeping California has forced the first weather postponement in the Rose Parade's 137-year history (Associated Press, NBC News, BBC News). Pasadena organizers called off Friday's New Year's Day parade after reviewing National Weather Service forecasts and said they hope to hold the event Saturday, January 2. Forecasters warned of potentially life-threatening flooding across Southern California, and the storm also forced Yosemite National Park to close (The Guardian, ABC News).",
    "briefing": {
     "quickFacts": [
-     "Trump spoke Dec. 29 at Mar-a-Lago during a Shield of the Americas coalition meeting.",
-     "He said officials are investigating the origin of newer targeted Cuban weapons and suggested they \"could have\" come from Iran.",
-     "CNN reports thousands of Americans are feared stranded in Cuba amid travel disruptions and severed embassy ties."
+     "First weather postponement in the 137-year history of Pasadena's Rose Parade.",
+     "Friday, January 1 parade canceled; organizers aim for Saturday, January 2.",
+     "Forecasters warn of life-threatening flooding across California; Yosemite National Park closed ahead of the storm."
     ],
     "notYetConfirmed": [
-     "Any public U.S. intelligence or physical evidence confirming Iranian origin for weapons struck in Havana, or an exact official count of U.S. citizens currently unable to leave Cuba."
+     "Whether Saturday's weather window in Pasadena will allow the full parade route and broadcast schedule to proceed without further delay."
     ],
     "whatHappensNext": [
-     "Administration officials say they are continuing to examine the destroyed weapons' origins as Congress prepares to convene January 3 amid Democratic pledges to hold war powers votes."
-    ]
-   },
-   "whyItMattersToUS": "CNN reports thousands of Americans are feared stranded in Cuba amid travel disruptions and severed embassy ties, while any confirmed Iranian weapons link could widen U.S. military tensions."
-  },
-  {
-   "id": "health-care-extenders-law",
-   "region": "us",
-   "location": "Washington, D.C.",
-   "headline": "Trump signs bipartisan health law on pharmacist care and Medicaid drug middlemen",
-   "status": "sourced",
-   "outlets": [
-    {
-     "name": "forbes.com",
-     "url": "https://www.forbes.com/sites/brucejapsen/2026/12/29/trump-signs-bill-giving-pharmacists-medicare-pay-to-test-and-treat/"
-    },
-    {
-     "name": "pharmacytimes.com",
-     "url": "https://www.pharmacytimes.com/view/pharmacist-test-and-treat-pbm-reforms-head-to-trumps-desk"
-    }
-   ],
-   "officialSources": [
-    "https://energycommerce.house.gov/news/documentsingle.aspx?DocumentID=21327",
-    "https://www.congress.gov/bill/119th-congress/house-bill/2290/titles"
-   ],
-   "summary": "President Donald Trump signed the bipartisan Health Care Extenders and Improvement Act (H.R. 2290) into law on Tuesday, December 29, according to House Energy and Commerce Committee Chairman Brett Guthrie and Forbes (House Energy and Commerce Committee, Forbes). The law allows Medicare to reimburse pharmacists for testing and treating common respiratory infections, bans pharmacy benefit managers from retaining spread markups in Medicaid, and codifies hospital price-transparency rules requiring standard charges and consumer-friendly shoppable rates to be posted publicly (House Energy and Commerce Committee, Pharmacy Times). The package also cracks down on illicit pill presses and xylazine, cuts barriers to lower-cost biosimilars, and extends federal public health programs (House Energy and Commerce Committee).",
-   "briefing": {
-    "quickFacts": [
-     "Signed Dec. 29, 2026 (H.R. 2290, passed by both chambers of Congress in December).",
-     "Lets Medicare pay pharmacists to test and treat common respiratory infections.",
-     "Bans pharmacy benefit manager spread markups in Medicaid and codifies hospital price transparency.",
-     "Adds serial-number rules for pill presses, targets illicit xylazine, and extends public health programs."
-    ],
-    "notYetConfirmed": [
-     "Implementation timelines and rulemaking schedules from the Centers for Medicare and Medicaid Services and the Drug Enforcement Administration for individual provisions."
-    ],
-    "whatHappensNext": [
-     "Federal health and drug-enforcement agencies begin rulemaking and rollout for Medicare pharmacist reimbursement, Medicaid contract standards, and pill-press tracking in 2027."
+     "Tournament of Roses officials and Pasadena emergency managers will confirm Saturday's status as the storm moves through Southern California."
     ]
    }
   },
   {
-   "id": "energy-grid-foreign-gear",
+   "id": "zorro-ranch-report",
    "region": "us",
-   "location": "Washington, D.C.",
-   "headline": "Energy Department proposes reviewing and possibly blocking foreign power grid equipment",
+   "location": "Santa Fe, N.M.",
+   "headline": "New Mexico report details decades of abuse at Epstein's Zorro Ranch",
    "status": "sourced",
-   "outlets": [
-    {
-     "name": "energynewsbeat.co",
-     "url": "https://energynewsbeat.co/grid/energy-department-proposes-reviews-that-could-bar-foreign-grid-equipment-while-about-80-of-large-transformers-are-imported/"
-    }
-   ],
-   "officialSources": [
-    "https://www.federalregister.gov/documents/2026/12/29/2026-26453/securing-the-united-states-bulk-power-system"
-   ],
-   "summary": "The Department of Energy published a proposed rule in the Federal Register on Tuesday, December 29 \u2014 titled \"Securing the United States Bulk-Power System\" (FR Doc. 2026-26453, 91 FR 86881, 10 CFR Part 964) \u2014 that would establish a framework to review, mitigate, or potentially prohibit U.S. utility purchases of bulk-power electric grid equipment linked to covered foreign entities (Federal Register). The rulemaking follows an August 26 emergency executive order and opens a 60-day public comment period running through March 1, 2027 (Federal Register). Industry outlet Energy News Beat reported that imports supplied roughly 80 percent of large U.S. power transformers in 2024 and 2025, with average delivery waits of about three years (Energy News Beat).",
-   "briefing": {
-    "quickFacts": [
-     "Published Dec. 29, 2026 in the Federal Register (FR Doc. 2026-26453, 91 FR 86881, Docket DOE-HQ-2026-1123).",
-     "Proposes reviewing and potentially blocking utility purchases of covered foreign bulk-power grid gear.",
-     "60-day public comment period closes March 1, 2027.",
-     "Trade outlet Energy News Beat reports imports supplied about 80% of large U.S. power transformers in 2024\u20132025, with ~3-year average waits."
-    ],
-    "notYetConfirmed": [
-     "Which specific foreign entities or equipment categories would face final prohibitions, or how utilities would manage transformer lead times if restrictions take effect."
-    ],
-    "whatHappensNext": [
-     "Utilities, grid operators, and manufacturers have until March 1, 2027 to submit written comments before the Department of Energy decides whether to issue a final rule."
-    ]
-   }
-  },
-  {
-   "id": "mozambique-church-attack",
-   "region": "world",
-   "location": "Niassa, Mozambique",
-   "headline": "At least 34 killed in December 20 Mozambique Catholic church attack, charity says",
-   "status": "reported-only",
    "outlets": [
     {
      "name": "Reuters",
-     "url": "https://www.reuters.com/world/africa/gunmen-kill-least-34-people-mozambique-church-attack-catholic-charity-says-2026-12-29/"
+     "url": "https://www.reuters.com/legal/government/new-mexico-epstein-report-exposes-missed-chances-investigate-abuse-2026-12-30/"
     },
     {
-     "name": "vaticannews.va",
-     "url": "https://www.vaticannews.va/en/church/news/2026-12/mozambique-more-than-30-christians-killed-in-attack-on-manlia.html"
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/30/jeffrey-epstein-report-new-mexico-ranch"
     },
     {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/men-beheaded-kidnapped-catholic-church-mozambique/"
+     "name": "sourcenm.com",
+     "url": "https://sourcenm.com/2026/12/30/new-mexico-epstein-commission-publishes-final-report-after-nearly-yearlong-zorro-ranch-investigation/"
     }
    ],
-   "officialSources": [],
-   "summary": "At least 34 people were killed after gunmen attacked a Catholic church in Manlia village in the Nipepe district of northern Mozambique's Niassa province on December 20, according to the Catholic charity Aid to the Church in Need (Reuters, CBS News). Church sources \u2014 including Archbishop-elect Ant\u00f3nio Juliasse, speaking at Sunday Mass as reported by Vatican News \u2014 said assailants killed two people inside the church, kidnapped around 50 men, and released the women; 34 men were later found beheaded and 16 remain unaccounted for (Vatican News, CBS News). Reuters noted it could not independently verify an Islamic State claim of responsibility (Reuters). Aid to the Church in Need estimates nine years of insurgent violence in northern Mozambique have killed about 6,600 people and displaced more than one million (CBS News).",
+   "officialSources": [
+    "https://www.nmlegis.gov/Committee/HISC/HR1_Final%20Report_COMPLETE_v5.1.pdf"
+   ],
+   "summary": "New Mexico's Survivors' Truth Commission published its 332-page final report Wednesday, concluding that Jeffrey Epstein abused and trafficked women and girls at his Zorro Ranch in Santa Fe County for decades without investigation or prosecution (New Mexico Legislature, Reuters, The Guardian). Chaired by state Representative Andrea Romero, the legislative subcommittee documented missed opportunities by authorities and issued 18 policy recommendations, including extending New Mexico's civil statute of limitations for sexual abuse lawsuits and releasing state-held public records related to Epstein and the ranch (Source New Mexico).",
    "briefing": {
     "quickFacts": [
-     "Attack occurred December 20, 2026 at a Catholic church in Manlia village, Nipepe district, Niassa province.",
-     "At least 34 people killed, according to Aid to the Church in Need.",
-     "Church sources including Archbishop-elect Ant\u00f3nio Juliasse say ~50 men were kidnapped, 34 found beheaded, and 16 remain missing.",
-     "Reuters could not independently verify an Islamic State claim of responsibility."
+     "Official 332-page final report released Dec. 30, 2026 by the New Mexico House investigatory subcommittee.",
+     "Concludes Epstein abused and trafficked women and girls at Zorro Ranch for decades without state investigation or prosecution.",
+     "Recommends 18 reforms, including extending the civil statute of limitations and releasing state records."
     ],
     "notYetConfirmed": [
-     "Independent verification of the Islamic State claim and the fate of the 16 men still unaccounted for."
+     "Which of the 18 recommendations New Mexico lawmakers will pass in the 2027 legislative session."
     ],
     "whatHappensNext": [
-     "Local church leaders and aid groups continue searching for the 16 missing men as regional security forces respond to expanding insurgent attacks in Niassa province."
+     "Lawmakers are expected to introduce bills based on the commission's 18 recommendations when the 2027 session convenes."
     ]
-   },
-   "whyItMattersToUS": "The U.S. State Department has designated ISIS-Mozambique a foreign terrorist organization since 2021 as nine years of northern Mozambique violence have killed about 6,600 people and displaced over one million."
+   }
+  },
+  {
+   "id": "fed-minutes-rate-hikes",
+   "region": "us",
+   "location": "Washington, D.C.",
+   "headline": "Federal Reserve minutes signal more interest rate hikes ahead",
+   "status": "sourced",
+   "outlets": [],
+   "officialSources": [
+    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+    "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+   ],
+   "summary": "Minutes from the Federal Reserve's December 8\u20139 meeting, released Wednesday, show almost all policymakers judged that further increases in the federal funds rate target range would likely be appropriate under their baseline outlooks (Federal Reserve). According to the official record, a couple of participants saw some merit in a 50-basis-point increase at the December meeting before backing a 25-basis-point move. Policymakers pointed to elevated upside inflation risks from higher tariffs, energy prices, geopolitical pressures, and data center construction (Federal Reserve).",
+   "briefing": {
+    "quickFacts": [
+     "Official minutes from the Dec. 8\u20139, 2026 Federal Open Market Committee meeting released Dec. 30.",
+     "Almost all participants judged further federal funds rate increases would likely be appropriate.",
+     "A couple of participants saw merit in a 50-basis-point hike before backing the 25-basis-point increase."
+    ],
+    "notYetConfirmed": [
+     "Whether incoming inflation and labor data ahead of the next policy meeting will push more officials toward a larger hike or a slower pace."
+    ],
+    "whatHappensNext": [
+     "Markets and borrowers watch upcoming inflation and employment releases ahead of the Federal Reserve's next policy meeting in early 2027."
+    ]
+   }
   }
  ],
  "audio": {
-  "url": "https://github.com/ljis-dot/ljiindustries-site/releases/download/briefed-2026-12-30/Briefed-2026-12-30-full-twohost.mp3",
-  "durationSeconds": 154.044,
+  "url": "https://github.com/ljis-dot/ljiindustries-site/releases/download/briefed-2026-12-31/Briefed-2026-12-31-full-twohost.mp3",
+  "durationSeconds": 122.723,
   "aiVoices": true,
   "chapters": [
    {
     "storyId": null,
     "title": null,
     "start": 0.0,
-    "end": 4.272
+    "end": 4.197
    },
    {
-    "storyId": "truth-social-early-access",
-    "title": "Judge rules charging $100K a month for early access to Trump's Truth Social posts is likely unconstitutional",
-    "start": 4.272,
-    "end": 30.152
+    "storyId": "chinese-cars-ban",
+    "title": "Chinese cars banned from U.S. showrooms until at least 2042",
+    "start": 4.197,
+    "end": 35.196
    },
    {
-    "storyId": "cuba-weapons-iran-claim",
-    "title": "Trump says Cuban weapons targeted in U.S. strikes 'could have' come from Iran",
-    "start": 30.152,
-    "end": 57.811
+    "storyId": "rose-parade-postponed",
+    "title": "Storm forces first Rose Parade weather postponement in 137 years",
+    "start": 35.196,
+    "end": 61.576
    },
    {
-    "storyId": "health-care-extenders-law",
-    "title": "Trump signs bipartisan health law on pharmacist care and Medicaid drug middlemen",
-    "start": 57.811,
-    "end": 87.091
+    "storyId": "zorro-ranch-report",
+    "title": "New Mexico report details decades of abuse at Epstein's Zorro Ranch",
+    "start": 61.576,
+    "end": 88.936
    },
    {
-    "storyId": "energy-grid-foreign-gear",
-    "title": "Energy Department proposes reviewing and possibly blocking foreign power grid equipment",
-    "start": 87.091,
-    "end": 117.65
-   },
-   {
-    "storyId": "mozambique-church-attack",
-    "title": "At least 34 killed in December 20 Mozambique Catholic church attack, charity says",
-    "start": 117.65,
-    "end": 147.909
+    "storyId": "fed-minutes-rate-hikes",
+    "title": "Federal Reserve minutes signal more interest rate hikes ahead",
+    "start": 88.936,
+    "end": 116.595
    },
    {
     "storyId": null,
     "title": "Close",
-    "start": 147.909,
-    "end": 154.005
+    "start": 116.595,
+    "end": 122.691
    }
   ]
  },
  "video": {
-  "url": "/briefed/media/2026-12-30/Briefed-2026-12-30-web.mp4",
-  "durationSeconds": 154.005,
+  "url": "/briefed/media/2026-12-31/Briefed-2026-12-31-web.mp4",
+  "durationSeconds": 122.691,
   "aiVoices": true,
   "chapters": [
    {
     "storyId": null,
     "title": "Intro",
-    "start": 0.0,
-    "end": 4.272
+    "start": 0,
+    "end": 4.197
    },
    {
-    "storyId": "truth-social-early-access",
-    "title": "Judge rules charging $100K a month for early access to Trump's Truth Social posts is likely unconstitutional",
-    "start": 4.272,
-    "end": 30.152
+    "storyId": "chinese-cars-ban",
+    "title": "Chinese cars banned from U.S. showrooms until at least 2042",
+    "start": 4.197,
+    "end": 35.196
    },
    {
-    "storyId": "cuba-weapons-iran-claim",
-    "title": "Trump says Cuban weapons targeted in U.S. strikes 'could have' come from Iran",
-    "start": 30.152,
-    "end": 57.811
+    "storyId": "rose-parade-postponed",
+    "title": "Storm forces first Rose Parade weather postponement in 137 years",
+    "start": 35.196,
+    "end": 61.576
    },
    {
-    "storyId": "health-care-extenders-law",
-    "title": "Trump signs bipartisan health law on pharmacist care and Medicaid drug middlemen",
-    "start": 57.811,
-    "end": 87.091
+    "storyId": "zorro-ranch-report",
+    "title": "New Mexico report details decades of abuse at Epstein's Zorro Ranch",
+    "start": 61.576,
+    "end": 88.936
    },
    {
-    "storyId": "energy-grid-foreign-gear",
-    "title": "Energy Department proposes reviewing and possibly blocking foreign power grid equipment",
-    "start": 87.091,
-    "end": 117.65
-   },
-   {
-    "storyId": "mozambique-church-attack",
-    "title": "At least 34 killed in December 20 Mozambique Catholic church attack, charity says",
-    "start": 117.65,
-    "end": 147.909
+    "storyId": "fed-minutes-rate-hikes",
+    "title": "Federal Reserve minutes signal more interest rate hikes ahead",
+    "start": 88.936,
+    "end": 116.595
    },
    {
     "storyId": null,
     "title": "Close",
-    "start": 147.909,
-    "end": 154.005
+    "start": 116.595,
+    "end": 122.691
    }
   ],
-  "poster": "/briefed/media/2026-12-30/Briefed-2026-12-30-poster.jpg"
+  "poster": "/briefed/media/2026-12-31/Briefed-2026-12-31-poster.jpg"
  }
 }

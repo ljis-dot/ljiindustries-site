@@ -1,35 +1,43 @@
 ---
 title: "Inflation, jobs, and interest rates: latest news and timeline"
 slug: inflation-interest-rates
-updated: 2026-12-24
+updated: 2026-12-31
 first: 2026-10-29
-stories: 16
+stories: 17
 url: https://ljiindustries.com/briefed/topics/inflation-interest-rates/
 ---
 
 # Inflation, jobs, and interest rates: latest news and timeline
 
-Last updated December 24, 2026. 16 stories since October 29, 2026, each linked to its reporting.
+Last updated December 31, 2026. 17 stories since October 29, 2026, each linked to its reporting.
 
-## Latest: Core inflation hits a three-year high of 3.4%
+## Latest: Federal Reserve minutes signal more interest rate hikes ahead
 
-The Federal Reserve's preferred inflation gauge showed core inflation accelerating to a three-year high of 3.4% year over year in November, excluding volatile food and energy costs, according to Commerce Department data released Wednesday (Bureau of Economic Analysis, CNBC, Los Angeles Times). Overall inflation on the personal consumption expenditures index ran 3.8% from a year earlier, down slightly from a revised 3.9% in October, but above the 3.7% economist consensus and well above the central bank's 2% target (CNBC, Los Angeles Times). On a monthly basis, overall consumer costs rose 0.1% as gasoline fell, core costs rose 0.2%, personal income increased 0.3% ($94.3 billion), and consumer spending rose 0.4% ($89.2 billion) (Bureau of Economic Analysis, Los Angeles Times).
+Minutes from the Federal Reserve's December 8–9 meeting, released Wednesday, show almost all policymakers judged that further increases in the federal funds rate target range would likely be appropriate under their baseline outlooks (Federal Reserve). According to the official record, a couple of participants saw some merit in a 50-basis-point increase at the December meeting before backing a 25-basis-point move. Policymakers pointed to elevated upside inflation risks from higher tariffs, energy prices, geopolitical pressures, and data center construction (Federal Reserve).
 
-Sources: [bea.gov (official)](<https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026>), [latimes.com](<https://www.latimes.com/business/story/2026-12-23/feds-favored-inflation-measure-shows-prices-climbed-3-8-last-month-above-central-banks-target>), [CNBC](<https://www.cnbc.com/2026/12/23/pce-inflation-november.html>)
+Sources: [federalreserve.gov (official)](<https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm>), [federalreserve.gov (official)](<https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm>)
 
-### Not yet confirmed, as of December 24
+### Not yet confirmed, as of December 31
 
-- Whether the Federal Reserve will raise interest rates again in early 2027 after raising its benchmark rate twice already
+- Whether incoming inflation and labor data ahead of the next policy meeting will push more officials toward a larger hike or a slower pace.
 
-### What happens next, as of December 24
+### What happens next, as of December 31
 
-- Federal Reserve policymakers weigh the elevated November inflation reading ahead of their first rate decision of 2027 (CNBC, Los Angeles Times)
+- Markets and borrowers watch upcoming inflation and employment releases ahead of the Federal Reserve's next policy meeting in early 2027.
 
 ## Timeline
+
+### December 31, 2026
+
+**[Federal Reserve minutes signal more interest rate hikes ahead](<https://ljiindustries.com/briefed/2026-12-31/#story-fed-minutes-rate-hikes>)**
 
 ### December 24, 2026
 
 **[Core inflation hits a three-year high of 3.4%](<https://ljiindustries.com/briefed/2026-12-24/#story-core-inflation-pce>)**
+
+The Federal Reserve's preferred inflation gauge showed core inflation accelerating to a three-year high of 3.4% year over year in November, excluding volatile food and energy costs, according to Commerce Department data released Wednesday (Bureau of Economic Analysis, CNBC, Los Angeles Times).
+
+Sources: [bea.gov (official)](<https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026>), [latimes.com](<https://www.latimes.com/business/story/2026-12-23/feds-favored-inflation-measure-shows-prices-climbed-3-8-last-month-above-central-banks-target>), [CNBC](<https://www.cnbc.com/2026/12/23/pce-inflation-november.html>)
 
 ### December 23, 2026
 

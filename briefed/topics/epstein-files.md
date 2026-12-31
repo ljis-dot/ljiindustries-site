@@ -1,35 +1,43 @@
 ---
 title: "The Epstein files: latest news and timeline"
 slug: epstein-files
-updated: 2026-12-27
+updated: 2026-12-31
 first: 2026-11-12
-stories: 4
+stories: 5
 url: https://ljiindustries.com/briefed/topics/epstein-files/
 ---
 
 # The Epstein files: latest news and timeline
 
-Last updated December 27, 2026. 4 stories since November 12, 2026, each linked to its reporting.
+Last updated December 31, 2026. 5 stories since November 12, 2026, each linked to its reporting.
 
-## Latest: Justice Department declines House Democrat's request for more Epstein records
+## Latest: New Mexico report details decades of abuse at Epstein's Zorro Ranch
 
-Associate Attorney General Stanley Woodward declined Representative Robert Garcia's request for copies of additional Jeffrey Epstein records, including interview reports, charging memos, and files mentioning President Donald Trump (Newsweek, New York Post). Woodward said the law Congress enacted on December 17 by overriding Trump's veto requires unredacted reading-room access for members of Congress rather than copies for committee staff, and called Garcia's push "performative political theatre" (New York Post). Garcia, the incoming House Oversight Committee chairman, accused the Justice Department of a "cover-up" and alleged 2.5 million pages are being withheld, a claim the department called "categorically and unequivocally false" (House Oversight Democrats, Newsweek).
+New Mexico's Survivors' Truth Commission published its 332-page final report Wednesday, concluding that Jeffrey Epstein abused and trafficked women and girls at his Zorro Ranch in Santa Fe County for decades without investigation or prosecution (New Mexico Legislature, Reuters, The Guardian). Chaired by state Representative Andrea Romero, the legislative subcommittee documented missed opportunities by authorities and issued 18 policy recommendations, including extending New Mexico's civil statute of limitations for sexual abuse lawsuits and releasing state-held public records related to Epstein and the ranch (Source New Mexico).
 
-Sources: [oversightdemocrats.house.gov (official)](<https://oversightdemocrats.house.gov/news/press-releases/garcia-statement-doj-efta-ii-compliance>), [newsweek.com](<https://www.newsweek.com/top-democrat-accuses-trumps-doj-of-defying-new-epstein-files-law-12874347>), [New York Post](<https://nypost.com/2026/12/25/us-news/doj-rebuffs-incoming-dem-oversight-chairmans-performative-epstein-files-request-in-pointed-response/>)
+Sources: [nmlegis.gov (official)](<https://www.nmlegis.gov/Committee/HISC/HR1_Final%20Report_COMPLETE_v5.1.pdf>), [Reuters](<https://www.reuters.com/legal/government/new-mexico-epstein-report-exposes-missed-chances-investigate-abuse-2026-12-30/>), [The Guardian](<https://www.theguardian.com/us-news/2026/dec/30/jeffrey-epstein-report-new-mexico-ranch>), [sourcenm.com](<https://sourcenm.com/2026/12/30/new-mexico-epstein-commission-publishes-final-report-after-nearly-yearlong-zorro-ranch-investigation/>)
 
-### Not yet confirmed, as of December 27
+### Not yet confirmed, as of December 31
 
-- The exact volume of records still under review or unreviewed in the Justice Department reading room
+- Which of the 18 recommendations New Mexico lawmakers will pass in the 2027 legislative session.
 
-### What happens next, as of December 27
+### What happens next, as of December 31
 
-- House Oversight Democrats are set to take the gavel in the new Congress and could pursue subpoenas or further compliance disputes (Newsweek)
+- Lawmakers are expected to introduce bills based on the commission's 18 recommendations when the 2027 session convenes.
 
 ## Timeline
+
+### December 31, 2026
+
+**[New Mexico report details decades of abuse at Epstein's Zorro Ranch](<https://ljiindustries.com/briefed/2026-12-31/#story-zorro-ranch-report>)**
 
 ### December 27, 2026
 
 **[Justice Department declines House Democrat's request for more Epstein records](<https://ljiindustries.com/briefed/2026-12-27/#story-epstein-files-dispute>)**
+
+Associate Attorney General Stanley Woodward declined Representative Robert Garcia's request for copies of additional Jeffrey Epstein records, including interview reports, charging memos, and files mentioning President Donald Trump (Newsweek, New York Post).
+
+Sources: [oversightdemocrats.house.gov (official)](<https://oversightdemocrats.house.gov/news/press-releases/garcia-statement-doj-efta-ii-compliance>), [newsweek.com](<https://www.newsweek.com/top-democrat-accuses-trumps-doj-of-defying-new-epstein-files-law-12874347>), [New York Post](<https://nypost.com/2026/12/25/us-news/doj-rebuffs-incoming-dem-oversight-chairmans-performative-epstein-files-request-in-pointed-response/>)
 
 ### December 18, 2026
 

@@ -6,7 +6,7 @@
     <language>en-us</language>
     <copyright>Briefed News</copyright>
     <description>The day's top US news in about two minutes, facts only, every story checked against at least two outlets. Full edition and sources at ljiindustries.com/briefed.</description>
-    <lastBuildDate>Wed, 30 Dec 2026 07:00:00 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 07:00:00 -0500</lastBuildDate>
     <atom:link href="https://ljiindustries.com/briefed/podcast.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://ljiindustries.com/briefed/podcast-cover.jpg</url>
@@ -25,6 +25,18 @@
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Briefed · Thu, Dec 31: Chinese cars banned from U.S. showrooms until at least 2042</title>
+      <description>Chinese cars are banned from U.S. showrooms until at least 2042 under the Connected Vehicle Security Act signed Wednesday. Also: a California storm forces the Rose Parade's first weather postponement in 137 years, New Mexico's Survivors' Truth Commission releases its final Zorro Ranch report, and Federal Reserve minutes signal more rate hikes ahead. Full edition and sources: ljiindustries.com/briefed/2026-12-31/</description>
+      <link>https://ljiindustries.com/briefed/2026-12-31/</link>
+      <guid isPermaLink="false">briefed-2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 07:00:00 -0500</pubDate>
+      <enclosure url="https://ljiindustries.com/briefed/2026-12-31/Briefed-2026-12-31.mp3" length="2455031" type="audio/mpeg"/>
+      <itunes:title>Briefed · Thu, Dec 31: Chinese cars banned from U.S. showrooms until at least 2042</itunes:title>
+      <itunes:author>Briefed News</itunes:author>
+      <itunes:duration>2:03</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Briefed · Wed, Dec 30: Judge rules charging $100K a month for early access to Trump's Truth Social posts is likely unconstitutional</title>
       <description>A federal judge ruled charging $100,000 a month for early access to Trump's Truth Social posts is likely unconstitutional. Also: Trump says targeted Cuban weapons could have come from Iran, he signs a bipartisan health law, the Energy Department proposes foreign grid gear reviews, and Aid to the Church in Need says at least 34 were killed in a Dec. 20 Mozambique church attack. Full edition and sources: ljiindustries.com/briefed/2026-12-30/</description>
