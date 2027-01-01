@@ -1,35 +1,43 @@
 ---
 title: "The Supreme Court: latest news and timeline"
 slug: supreme-court
-updated: 2026-12-29
+updated: 2027-01-01
 first: 2026-11-03
-stories: 11
+stories: 12
 url: https://ljiindustries.com/briefed/topics/supreme-court/
 ---
 
 # The Supreme Court: latest news and timeline
 
-Last updated December 29, 2026. 11 stories since November 3, 2026, each linked to its reporting.
+Last updated January 1, 2027. 12 stories since November 3, 2026, each linked to its reporting.
 
-## Latest: Trump administration asks Supreme Court to let it shift $1.3 billion in homelessness grants
+## Latest: California Supreme Court rejects Newsom's request to commute 548 death sentences
 
-U.S. Solicitor General D. John Sauer filed an emergency application with the Supreme Court on Monday asking the justices to pause a November 20 order by U.S. District Judge Mary McElroy in Rhode Island blocking parts of an overhaul of more than $4 billion in fiscal year 2026 federal homelessness grants (SCOTUSblog, Reuters). Housing and Urban Development Secretary Scott Turner set aside $1.3 billion of the grant pool for transitional housing and supportive services, shifting away from the 13-year-old "Housing First" permanent subsidized housing approach following a July 2025 executive order (SCOTUSblog). Nonprofits and Democratic-led states and cities sued; McElroy ruled that reallocating the funds and several new criteria exceeded Turner's authority, and the First Circuit declined to stay her order (SCOTUSblog, Reuters).
+The California Supreme Court rejected Governor Gavin Newsom's request to commute the state's 548 death row sentences in a 3-to-2 ruling Thursday (USA Today, Los Angeles Times, NBC News). The court fell short of the four votes required under California's constitution to commute sentences for inmates convicted of more than one felony, blocking commutations for 382 of the 548 inmates days before Newsom leaves office January 4 (USA Today, CNN).
 
-Sources: [SCOTUSblog](<https://www.scotusblog.com/2026/12/trump-administration-asks-supreme-court-to-intervene-in-homelessness-funding-dispute/>), [Reuters](<https://www.reuters.com/legal/government/trump-administration-asks-high-court-allow-homelessness-program-revamp-2026-12-28/>)
+Sources: [USA Today](<https://www.usatoday.com/story/news/nation/2026/12/31/california-death-sentence-commutations-gavin-newsom-supreme-court/93270639007/>), [latimes.com](<https://www.latimes.com/california/story/2026-12-31/california-supreme-court-newsom-death-penalty-commutations-ruling>), [NBC News](<https://www.nbcnews.com/news/us-news/newsoms-bid-commute-death-sentences-fails-california-supreme-court-rcna617317>), [CNN](<https://www.cnn.com/2026/12/31/us/ca-supreme-court-death-penalty>)
 
-### Not yet confirmed, as of December 29
+### Not yet confirmed, as of January 1
 
-- Whether Justice Jackson will act on the administrative stay request alone or refer the application to the full Supreme Court.
+- Whether Newsom will take separate clemency action for any of the remaining 166 inmates with a single felony conviction before leaving office.
 
-### What happens next, as of December 29
+### What happens next, as of January 1
 
-- Challengers' response is due at the Supreme Court by 2 p.m. Eastern January 4; the First Circuit holds expedited oral argument on the underlying appeal February 11, 2027.
+- Death row inmates remain under existing sentences as California transitions to its next governor on January 4.
 
 ## Timeline
+
+### January 1, 2027
+
+**[California Supreme Court rejects Newsom's request to commute 548 death sentences](<https://ljiindustries.com/briefed/2027-01-01/#story-california-death-row-ruling>)**
 
 ### December 29, 2026
 
 **[Trump administration asks Supreme Court to let it shift $1.3 billion in homelessness grants](<https://ljiindustries.com/briefed/2026-12-29/#story-homelessness-grants-scotus>)**
+
+U.S. Solicitor General D. John Sauer filed an emergency application with the Supreme Court on Monday asking the justices to pause a November 20 order by U.S. District Judge Mary McElroy in Rhode Island blocking parts of an overhaul of more than $4 billion in fiscal year 2026 federal homelessness grants (SCOTUSblog, Reuters).
+
+Sources: [SCOTUSblog](<https://www.scotusblog.com/2026/12/trump-administration-asks-supreme-court-to-intervene-in-homelessness-funding-dispute/>), [Reuters](<https://www.reuters.com/legal/government/trump-administration-asks-high-court-allow-homelessness-program-revamp-2026-12-28/>)
 
 ### December 21, 2026
 

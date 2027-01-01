@@ -1,35 +1,43 @@
 ---
 title: "Cuba and the U.S.: latest news and timeline"
 slug: cuba
-updated: 2026-12-30
+updated: 2027-01-01
 first: 2026-12-24
-stories: 6
+stories: 7
 url: https://ljiindustries.com/briefed/topics/cuba/
 ---
 
 # Cuba and the U.S.: latest news and timeline
 
-Last updated December 30, 2026. 6 stories since December 24, 2026, each linked to its reporting.
+Last updated January 1, 2027. 7 stories since December 24, 2026, each linked to its reporting.
 
-## Latest: Trump says Cuban weapons targeted in U.S. strikes 'could have' come from Iran
+## Latest: Trump memo orders review of 1954 Communist Control Act over Cuba ties
 
-President Donald Trump said Tuesday that newer drones, missiles, and torpedoes targeted in Monday's U.S. airstrikes on Cuba "could have" come from Iran, telling a Shield of the Americas coalition meeting at Mar-a-Lago that his administration is investigating where the advanced weapons originated (NBC News, Washington Examiner). Trump acknowledged that some of the destroyed weaponry was "older technology" while maintaining it was still powerful (Washington Examiner). Meanwhile, CNN reported that thousands of Americans are feared stranded in Cuba following the strikes, disrupted travel, and Havana's decision to sever diplomatic relations with the United States (CNN, The Guardian).
+President Donald Trump signed a White House memorandum Thursday directing the Attorney General to determine whether liability applies under the 1954 Communist Control Act and prioritize enforcing it against people and groups tied to Cuba's government (The White House, Axios). The memorandum is not a new law, names no individuals or organizations, and no Justice Department action has been taken yet. Politico and Semafor report officials weighed applying the Cold War statute against the Democratic Socialists of America, while legal scholars noted courts have repeatedly limited the act (Politico, The Guardian).
 
-Sources: [NBC News](<https://www.nbcnews.com/video/trump-says-weapons-in-cuba-could-have-come-from-iran-276067909671>), [washingtonexaminer.com](<https://www.washingtonexaminer.com/news/white-house/4847476/trump-cuban-weapons-us-strikes-iran/>), [The Guardian](<https://www.theguardian.com/world/2026/dec/29/whats-next-trump-airstrikes-cuba>)
+Sources: [whitehouse.gov (official)](<https://www.whitehouse.gov/presidential-actions/2026/12/investigation-and-enforcement-of-the-communist-control-act-against-persons-and-organizations-involved-with-the-communist-cuban-regime/>), [Axios](<https://www.axios.com/2026/12/31/trump-cuba-communist-control-act-red-scare>), [Politico](<https://www.politico.com/news/2026/12/31/white-house-looks-at-using-cold-war-era-law-to-punish-allies-of-cuban-government-01232115>), [The Guardian](<https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law>)
 
-### Not yet confirmed, as of December 30
+### Not yet confirmed, as of January 1
 
-- Any public U.S. intelligence or physical evidence confirming Iranian origin for weapons struck in Havana, or an exact official count of U.S. citizens currently unable to leave Cuba.
+- Whether the Justice Department will identify any specific targets or pursue enforcement action under the 1954 statute.
 
-### What happens next, as of December 30
+### What happens next, as of January 1
 
-- Administration officials say they are continuing to examine the destroyed weapons' origins as Congress prepares to convene January 3 amid Democratic pledges to hold war powers votes.
+- The Attorney General consults with national security officials and federal agencies under the memo's review directive.
 
 ## Timeline
+
+### January 1, 2027
+
+**[Trump memo orders review of 1954 Communist Control Act over Cuba ties](<https://ljiindustries.com/briefed/2027-01-01/#story-cuba-communist-control-memo>)**
 
 ### December 30, 2026
 
 **[Trump says Cuban weapons targeted in U.S. strikes 'could have' come from Iran](<https://ljiindustries.com/briefed/2026-12-30/#story-cuba-weapons-iran-claim>)**
+
+President Donald Trump said Tuesday that newer drones, missiles, and torpedoes targeted in Monday's U.S. airstrikes on Cuba "could have" come from Iran, telling a Shield of the Americas coalition meeting at Mar-a-Lago that his administration is investigating where the advanced weapons originated (NBC News, Washington Examiner).
+
+Sources: [NBC News](<https://www.nbcnews.com/video/trump-says-weapons-in-cuba-could-have-come-from-iran-276067909671>), [washingtonexaminer.com](<https://www.washingtonexaminer.com/news/white-house/4847476/trump-cuban-weapons-us-strikes-iran/>), [The Guardian](<https://www.theguardian.com/world/2026/dec/29/whats-next-trump-airstrikes-cuba>)
 
 ### December 29, 2026
 

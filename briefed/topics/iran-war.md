@@ -1,35 +1,43 @@
 ---
 title: "Iran war and the Strait of Hormuz: latest news and timeline"
 slug: iran-war
-updated: 2026-12-30
+updated: 2027-01-01
 first: 2026-10-24
-stories: 39
+stories: 40
 url: https://ljiindustries.com/briefed/topics/iran-war/
 ---
 
 # Iran war and the Strait of Hormuz: latest news and timeline
 
-Last updated December 30, 2026. 39 stories since October 24, 2026, each linked to its reporting.
+Last updated January 1, 2027. 40 stories since October 24, 2026, each linked to its reporting.
 
-## Latest: Trump says Cuban weapons targeted in U.S. strikes 'could have' come from Iran
+## Latest: Trump says nothing imminent on Iran strikes as Tehran warns forces are locked and loaded
 
-President Donald Trump said Tuesday that newer drones, missiles, and torpedoes targeted in Monday's U.S. airstrikes on Cuba "could have" come from Iran, telling a Shield of the Americas coalition meeting at Mar-a-Lago that his administration is investigating where the advanced weapons originated (NBC News, Washington Examiner). Trump acknowledged that some of the destroyed weaponry was "older technology" while maintaining it was still powerful (Washington Examiner). Meanwhile, CNN reported that thousands of Americans are feared stranded in Cuba following the strikes, disrupted travel, and Havana's decision to sever diplomatic relations with the United States (CNN, The Guardian).
+President Donald Trump told reporters Thursday there is "nothing imminent" planned against Iran after reports he was weighing fresh strikes, though he warned Tehran is "misbehaving" (Reuters, CNN, Axios). Iran's Foreign Minister Abbas Araghchi warned Iranian forces are "locked and loaded" for any new attack as Tehran signaled plans for regional diplomatic talks (BBC News, The Hill).
 
-Sources: [NBC News](<https://www.nbcnews.com/video/trump-says-weapons-in-cuba-could-have-come-from-iran-276067909671>), [washingtonexaminer.com](<https://www.washingtonexaminer.com/news/white-house/4847476/trump-cuban-weapons-us-strikes-iran/>), [The Guardian](<https://www.theguardian.com/world/2026/dec/29/whats-next-trump-airstrikes-cuba>)
+Sources: [BBC](<https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko>), [CNN](<https://www.cnn.com/2026/12/31/politics/trump-iran-attack-strike>), [Axios](<https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision>), [The Hill](<https://thehill.com/homenews/administration/6311298-trump-iran-misbehaving-nothing-imminent/>)
 
-### Not yet confirmed, as of December 30
+### Not yet confirmed, as of January 1
 
-- Any public U.S. intelligence or physical evidence confirming Iranian origin for weapons struck in Havana, or an exact official count of U.S. citizens currently unable to leave Cuba.
+- Whether the White House will authorize fresh military strikes in the coming days or pursue regional diplomatic channels.
 
-### What happens next, as of December 30
+### What happens next, as of January 1
 
-- Administration officials say they are continuing to examine the destroyed weapons' origins as Congress prepares to convene January 3 amid Democratic pledges to hold war powers votes.
+- U.S. national security officials weigh next steps while Iran hosts regional foreign ministers for security talks.
 
 ## Timeline
+
+### January 1, 2027
+
+**[Trump says nothing imminent on Iran strikes as Tehran warns forces are locked and loaded](<https://ljiindustries.com/briefed/2027-01-01/#story-iran-strikes-nothing-imminent>)**
 
 ### December 30, 2026
 
 **[Trump says Cuban weapons targeted in U.S. strikes 'could have' come from Iran](<https://ljiindustries.com/briefed/2026-12-30/#story-cuba-weapons-iran-claim>)**
+
+President Donald Trump said Tuesday that newer drones, missiles, and torpedoes targeted in Monday's U.S. airstrikes on Cuba "could have" come from Iran, telling a Shield of the Americas coalition meeting at Mar-a-Lago that his administration is investigating where the advanced weapons originated (NBC News, Washington Examiner).
+
+Sources: [NBC News](<https://www.nbcnews.com/video/trump-says-weapons-in-cuba-could-have-come-from-iran-276067909671>), [washingtonexaminer.com](<https://www.washingtonexaminer.com/news/white-house/4847476/trump-cuban-weapons-us-strikes-iran/>), [The Guardian](<https://www.theguardian.com/world/2026/dec/29/whats-next-trump-airstrikes-cuba>)
 
 ### December 29, 2026
 

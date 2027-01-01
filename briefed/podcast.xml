@@ -6,7 +6,7 @@
     <language>en-us</language>
     <copyright>Briefed News</copyright>
     <description>The day's top US news in about two minutes, facts only, every story checked against at least two outlets. Full edition and sources at ljiindustries.com/briefed.</description>
-    <lastBuildDate>Thu, 31 Dec 2026 07:00:00 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 07:00:00 -0500</lastBuildDate>
     <atom:link href="https://ljiindustries.com/briefed/podcast.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://ljiindustries.com/briefed/podcast-cover.jpg</url>
@@ -25,6 +25,18 @@
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Briefed · Fri, Jan 1: Trump raises tariffs on Canadian cars and auto parts to 35% from 25%</title>
+      <description>President Trump signed a proclamation raising tariffs on Canadian cars and auto parts to 35% from 25%. Also: California's Supreme Court rejects Newsom's death row commutation request, Virginia declares a cyber emergency, a White House memo revives a 1954 Cold War law, and Trump says nothing is imminent on Iran. Full edition and sources: ljiindustries.com/briefed/2027-01-01/</description>
+      <link>https://ljiindustries.com/briefed/2027-01-01/</link>
+      <guid isPermaLink="false">briefed-2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 07:00:00 -0500</pubDate>
+      <enclosure url="https://ljiindustries.com/briefed/2027-01-01/Briefed-2027-01-01.mp3" length="3072044" type="audio/mpeg"/>
+      <itunes:title>Briefed · Fri, Jan 1: Trump raises tariffs on Canadian cars and auto parts to 35% from 25%</itunes:title>
+      <itunes:author>Briefed News</itunes:author>
+      <itunes:duration>2:34</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Briefed · Thu, Dec 31: Chinese cars banned from U.S. showrooms until at least 2042</title>
       <description>Chinese cars are banned from U.S. showrooms until at least 2042 under the Connected Vehicle Security Act signed Wednesday. Also: a California storm forces the Rose Parade's first weather postponement in 137 years, New Mexico's Survivors' Truth Commission releases its final Zorro Ranch report, and Federal Reserve minutes signal more rate hikes ahead. Full edition and sources: ljiindustries.com/briefed/2026-12-31/</description>

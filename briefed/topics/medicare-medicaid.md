@@ -1,35 +1,43 @@
 ---
 title: "Medicare, Medicaid, and health costs: latest news and timeline"
 slug: medicare-medicaid
-updated: 2026-12-30
+updated: 2027-01-01
 first: 2026-10-26
-stories: 14
+stories: 15
 url: https://ljiindustries.com/briefed/topics/medicare-medicaid/
 ---
 
 # Medicare, Medicaid, and health costs: latest news and timeline
 
-Last updated December 30, 2026. 14 stories since October 26, 2026, each linked to its reporting.
+Last updated January 1, 2027. 15 stories since October 26, 2026, each linked to its reporting.
 
-## Latest: Trump signs bipartisan health law on pharmacist care and Medicaid drug middlemen
+## Latest: Federal Medicaid chief sends billing review letters to four Harrisburg-area home-care agencies
 
-President Donald Trump signed the bipartisan Health Care Extenders and Improvement Act (H.R. 2290) into law on Tuesday, December 29, according to House Energy and Commerce Committee Chairman Brett Guthrie and Forbes (House Energy and Commerce Committee, Forbes). The law allows Medicare to reimburse pharmacists for testing and treating common respiratory infections, bans pharmacy benefit managers from retaining spread markups in Medicaid, and codifies hospital price-transparency rules requiring standard charges and consumer-friendly shoppable rates to be posted publicly (House Energy and Commerce Committee, Pharmacy Times). The package also cracks down on illicit pill presses and xylazine, cuts barriers to lower-cost biosimilars, and extends federal public health programs (House Energy and Commerce Committee).
+Federal Medicaid chief Mehmet Oz released video Thursday showing unannounced visits to four Harrisburg-area home-care agencies, delivering letters asking them to review their billing (Fox News). Federal officials claim billing records showed missing diagnoses and long daily care hours; agency managers denied wrongdoing and cited electronic clock-in oversight. Governor Josh Shapiro's office said it cannot verify the claims without seeing the underlying federal records, while Pennsylvania House and Senate Republicans sent letters requesting answers from the state Department of Human Services by January 7 (Fox News, Pennsylvania Capital-Star, Local21 News). No charges or enforcement actions have been filed.
 
-Sources: [energycommerce.house.gov (official)](<https://energycommerce.house.gov/news/documentsingle.aspx?DocumentID=21327>), [congress.gov (official)](<https://www.congress.gov/bill/119th-congress/house-bill/2290/titles>), [forbes.com](<https://www.forbes.com/sites/brucejapsen/2026/12/29/trump-signs-bill-giving-pharmacists-medicare-pay-to-test-and-treat/>), [pharmacytimes.com](<https://www.pharmacytimes.com/view/pharmacist-test-and-treat-pbm-reforms-head-to-trumps-desk>)
+Sources: [Fox News](<https://www.foxnews.com/politics/dr-oz-takes-streets-confront-providers-deliver-warnings-alleged-healthcare-fraud>), [penncapital-star.com](<https://penncapital-star.com/immigration/shapiro-admin-factchecks-conservative-publications-allegations-of-systematic-medicaid-fraud/>), [local21news.com](<https://local21news.com/news/local/republican-senators-seek-answers-to-alarming-medicaid-fraud-allegations-in-pennsylvania-dhs-pa-bhutanese-politics>)
 
-### Not yet confirmed, as of December 30
+### Not yet confirmed, as of January 1
 
-- Implementation timelines and rulemaking schedules from the Centers for Medicare and Medicaid Services and the Drug Enforcement Administration for individual provisions.
+- Whether federal officials will share underlying billing records with Pennsylvania regulators or take any formal administrative action.
 
-### What happens next, as of December 30
+### What happens next, as of January 1
 
-- Federal health and drug-enforcement agencies begin rulemaking and rollout for Medicare pharmacist reimbursement, Medicaid contract standards, and pill-press tracking in 2027.
+- Pennsylvania's Department of Human Services faces a January 7 deadline to respond to state lawmakers' letters.
 
 ## Timeline
+
+### January 1, 2027
+
+**[Federal Medicaid chief sends billing review letters to four Harrisburg-area home-care agencies](<https://ljiindustries.com/briefed/2027-01-01/#story-pennsylvania-home-care-letters>)**
 
 ### December 30, 2026
 
 **[Trump signs bipartisan health law on pharmacist care and Medicaid drug middlemen](<https://ljiindustries.com/briefed/2026-12-30/#story-health-care-extenders-law>)**
+
+President Donald Trump signed the bipartisan Health Care Extenders and Improvement Act (H.R. 2290) into law on Tuesday, December 29, according to House Energy and Commerce Committee Chairman Brett Guthrie and Forbes (House Energy and Commerce Committee, Forbes).
+
+Sources: [energycommerce.house.gov (official)](<https://energycommerce.house.gov/news/documentsingle.aspx?DocumentID=21327>), [congress.gov (official)](<https://www.congress.gov/bill/119th-congress/house-bill/2290/titles>), [forbes.com](<https://www.forbes.com/sites/brucejapsen/2026/12/29/trump-signs-bill-giving-pharmacists-medicare-pay-to-test-and-treat/>), [pharmacytimes.com](<https://www.pharmacytimes.com/view/pharmacist-test-and-treat-pbm-reforms-head-to-trumps-desk>)
 
 ### December 26, 2026
 
