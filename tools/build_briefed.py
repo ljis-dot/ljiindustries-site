@@ -776,7 +776,7 @@ def public_json(ed):
     return {k: ed[k] for k in keep if k in ed}
 
 def add_southern_tier_link(body):
-    """Add the local spin-off link to the main Briefed page only."""
+    """Add the Southern Tier NY link to the main Briefed page only."""
     link = '<p class="b-tag b-local">Local news: <a href="/briefed/southern-tier-ny/">Briefed Southern Tier NY</a> &rarr;</p>'
     tag = re.search(r'<p class="b-tag" data-edition="[^"]+">.*?</p>', body)
     if tag:
