@@ -775,6 +775,14 @@ def public_json(ed):
         keep = ["schemaVersion", "kind", "date", "slug", "generatedAt", "stories", "audio", "video", "briefing", "photoCredits"]
     return {k: ed[k] for k in keep if k in ed}
 
+def add_southern_tier_link(body):
+    """Add the local spin-off link to the main Briefed page only."""
+    link = '<p class="b-tag b-local">Local news: <a href="/briefed/southern-tier-ny/">Briefed Southern Tier NY</a> &rarr;</p>'
+    tag = re.search(r'<p class="b-tag" data-edition="[^"]+">.*?</p>', body)
+    if tag:
+        return body[:tag.end()] + link + body[tag.end():]
+    return body.replace('<p class="b-fine">', link + '\n<p class="b-fine">', 1)
+
 def build(root, editions, preview=False, addenda=None):
     addenda = list(addenda or [])
     out = os.path.join(root, "briefed")
@@ -832,7 +840,7 @@ def build(root, editions, preview=False, addenda=None):
     if editions:
         latest = editions[0]
         night = (addenda_by_day.get(latest["date"]) or [None])[0]
-        write(os.path.join(out, "index.html"), page("Briefed: today's edition | LJI Industries", f"Briefed for {long_date(latest['date'])}: the facts on the day's stories, with links to the original reporting and official sources.", f"/briefed/{latest['date']}/", edition_body(latest, True, editions[1]["date"] if len(editions) > 1 else None, None, editions, addendum=night, topics=links), jsonld_ed(latest, "/briefed/"), og=og_edition(latest, root), og_url="/briefed/"))
+        write(os.path.join(out, "index.html"), page("Briefed: today's edition | LJI Industries", f"Briefed for {long_date(latest['date'])}: the facts on the day's stories, with links to the original reporting and official sources.", f"/briefed/{latest['date']}/", add_southern_tier_link(edition_body(latest, True, editions[1]["date"] if len(editions) > 1 else None, None, editions, addendum=night, topics=links)), jsonld_ed(latest, "/briefed/"), og=og_edition(latest, root), og_url="/briefed/"))
         write(os.path.join(out, "latest.json"), json.dumps(public_json(latest), indent=1))
     else:
         write(os.path.join(out, "index.html"), page("Briefed: daily edition | LJI Industries", "Briefed's first US-focused daily edition arrives Sunday, October 25, 2026.", "/briefed/", EMPTY))
@@ -1132,6 +1140,8 @@ def sitemap(root, editions, addenda=None, topics=()):
         if os.path.isfile(sp):
             m = re.search(r'<time datetime="(\d{4}-\d{2}-\d{2})"', open(sp, encoding="utf-8").read())
             urls.append((f"/briefed/stories/{n}/", m.group(1) if m else today))
+    if os.path.isfile(os.path.join(root, "briefed", "southern-tier-ny", "index.html")):
+        urls.append(("/briefed/southern-tier-ny/", "2027-01-02"))
     add = "".join(f"\n  <url><loc>{SITE}{u}</loc><lastmod>{d}</lastmod></url>" for u, d in urls)
     s = s.replace("\n</urlset>", add + "\n</urlset>")
     open(p, "w").write(s)
