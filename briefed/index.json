@@ -2,6 +2,13 @@
  "schemaVersion": 1,
  "editions": [
   {
+   "date": "2027-01-02",
+   "lead": "JetBlue plane lands on its nose at Fort Lauderdale",
+   "url": "/briefed/2027-01-02/",
+   "json": "/briefed/2027-01-02.json",
+   "hasAudio": true
+  },
+  {
    "date": "2027-01-01",
    "lead": "Trump raises tariffs on Canadian cars and auto parts to 35% from 25%",
    "url": "/briefed/2027-01-01/",

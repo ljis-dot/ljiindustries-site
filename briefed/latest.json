@@ -1,349 +1,226 @@
 {
  "schemaVersion": 1,
- "date": "2027-01-01",
- "generatedAt": "2027-01-01",
+ "date": "2027-01-02",
+ "generatedAt": "2027-01-02",
  "stories": [
   {
-   "id": "canadian-auto-tariffs",
+   "id": "jetblue-fort-lauderdale",
    "region": "us",
-   "location": "Washington, D.C.",
-   "headline": "Trump raises tariffs on Canadian cars and auto parts to 35% from 25%",
-   "status": "sourced",
-   "outlets": [
-    {
-     "name": "Reuters",
-     "url": "https://www.reuters.com/world/us-raises-tariff-canadian-passenger-vehicles-35-25-2026-12-31/"
-    },
-    {
-     "name": "USA Today",
-     "url": "https://www.usatoday.com/story/news/politics/2026/12/31/trump-raises-tariff-on-canada-car-imports/93442520007/"
-    },
-    {
-     "name": "cbc.ca",
-     "url": "https://www.cbc.ca/news/world/white-house-plans-tariffs-hike-on-canadian-automobiles-parts-to-35-9.7478575"
-    }
-   ],
-   "officialSources": [
-    "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/"
-   ],
-   "summary": "President Donald Trump signed a proclamation Thursday raising tariffs on Canadian passenger vehicles and core automobile parts to 35% from 25% (The White House, Reuters, CBC News). Under the White House order, vehicles and core parts that qualify for preferential treatment under the U.S.-Mexico-Canada Agreement will face the tariff only on the value of their non-U.S. content. The higher rates take effect within one week of a Commerce Department notice in the Federal Register (The White House, USA Today).",
-   "briefing": {
-    "quickFacts": [
-     "Proclamation signed Dec. 31 raises tariffs on Canadian passenger vehicles and core auto parts from 25% to 35%.",
-     "For vehicles and parts qualifying under the U.S.-Mexico-Canada Agreement, the tariff applies only to non-U.S. content.",
-     "Rates take effect within one week of a Commerce Department Federal Register notice."
-    ],
-    "notYetConfirmed": [
-     "How Ottawa will respond with retaliatory trade measures or whether automakers will seek product-specific adjustments."
-    ],
-    "whatHappensNext": [
-     "The Commerce Department publishes the Federal Register notice setting the exact effective date next week."
-    ]
-   }
-  },
-  {
-   "id": "california-death-row-ruling",
-   "region": "us",
-   "location": "San Francisco, Calif.",
-   "headline": "California Supreme Court rejects Newsom's request to commute 548 death sentences",
+   "location": "",
+   "headline": "JetBlue plane lands on its nose at Fort Lauderdale",
    "status": "reported-only",
    "outlets": [
     {
-     "name": "USA Today",
-     "url": "https://www.usatoday.com/story/news/nation/2026/12/31/california-death-sentence-commutations-gavin-newsom-supreme-court/93270639007/"
-    },
-    {
-     "name": "latimes.com",
-     "url": "https://www.latimes.com/california/story/2026-12-31/california-supreme-court-newsom-death-penalty-commutations-ruling"
-    },
-    {
-     "name": "NBC News",
-     "url": "https://www.nbcnews.com/news/us-news/newsoms-bid-commute-death-sentences-fails-california-supreme-court-rcna617317"
-    },
-    {
      "name": "CNN",
-     "url": "https://www.cnn.com/2026/12/31/us/ca-supreme-court-death-penalty"
-    }
-   ],
-   "officialSources": [],
-   "summary": "The California Supreme Court rejected Governor Gavin Newsom's request to commute the state's 548 death row sentences in a 3-to-2 ruling Thursday (USA Today, Los Angeles Times, NBC News). The court fell short of the four votes required under California's constitution to commute sentences for inmates convicted of more than one felony, blocking commutations for 382 of the 548 inmates days before Newsom leaves office January 4 (USA Today, CNN).",
-   "briefing": {
-    "quickFacts": [
-     "3-to-2 California Supreme Court ruling issued Dec. 31.",
-     "California's constitution requires at least four justices to approve commutations for inmates with more than one felony conviction, covering 382 of the 548 death row inmates.",
-     "Newsom leaves office January 4, 2027."
-    ],
-    "notYetConfirmed": [
-     "Whether Newsom will take separate clemency action for any of the remaining 166 inmates with a single felony conviction before leaving office."
-    ],
-    "whatHappensNext": [
-     "Death row inmates remain under existing sentences as California transitions to its next governor on January 4."
-    ]
-   }
-  },
-  {
-   "id": "virginia-cyber-emergency",
-   "region": "us",
-   "location": "Richmond, Va.",
-   "headline": "Virginia Governor Abigail Spanberger declares cyber emergency after state data attacks",
-   "status": "sourced",
-   "outlets": [
+     "url": "https://www.cnn.com/2027/01/01/us/jet-blue-fort-lauderdale"
+    },
     {
-     "name": "Axios",
-     "url": "https://www.axios.com/2026/12/31/ai-hacking-cyber-emergency-states-virginia"
+     "name": "newsweek.com",
+     "url": "https://www.newsweek.com/jetblue-plane-lands-without-nose-gear-at-florida-airport-reports-12911548"
     },
     {
      "name": "Reuters",
-     "url": "https://www.reuters.com/legal/government/virginia-governor-declares-state-emergency-response-escalating-cyber-threats-2026-12-31/"
-    },
-    {
-     "name": "wset.com",
-     "url": "https://wset.com/news/local/vdss-says-cyberattack-hit-multiple-state-systems-tanf-benefits-delayed"
-    }
-   ],
-   "officialSources": [
-    "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html"
-   ],
-   "summary": "Virginia Governor Abigail Spanberger signed Executive Order 27 Thursday declaring a 45-day cyber emergency after artificial intelligence-assisted attacks hit state agencies (Office of the Governor of Virginia, Axios, Reuters). The Virginia Department of Social Services said attacks accessed Supplemental Nutrition Assistance Program card information and residents' personal data, delaying some assistance payments by one day (WSET). Axios reports Virginia is the fifth state this month to invoke emergency cyber powers; the order authorizes up to $12 million and activates the Virginia National Guard.",
-   "briefing": {
-    "quickFacts": [
-     "Executive Order 27 declares a 45-day state of emergency, authorizes up to $12 million, and activates the Virginia National Guard.",
-     "Attacks affected Virginia Department of Social Services systems, accessing food stamp card data and residents' personal information.",
-     "Axios reports Virginia is the fifth state in December to declare a cyber emergency."
-    ],
-    "notYetConfirmed": [
-     "How many Virginia residents had personal or benefit card data accessed and who carried out the attacks."
-    ],
-    "whatHappensNext": [
-     "State officials continue restoring offline systems and verifying which residents must be notified."
-    ]
-   }
-  },
-  {
-   "id": "cuba-communist-control-memo",
-   "region": "us",
-   "location": "Washington, D.C.",
-   "headline": "Trump memo orders review of 1954 Communist Control Act over Cuba ties",
-   "status": "sourced",
-   "outlets": [
-    {
-     "name": "Axios",
-     "url": "https://www.axios.com/2026/12/31/trump-cuba-communist-control-act-red-scare"
-    },
-    {
-     "name": "Politico",
-     "url": "https://www.politico.com/news/2026/12/31/white-house-looks-at-using-cold-war-era-law-to-punish-allies-of-cuban-government-01232115"
-    },
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law"
-    }
-   ],
-   "officialSources": [
-    "https://www.whitehouse.gov/presidential-actions/2026/12/investigation-and-enforcement-of-the-communist-control-act-against-persons-and-organizations-involved-with-the-communist-cuban-regime/"
-   ],
-   "summary": "President Donald Trump signed a White House memorandum Thursday directing the Attorney General to determine whether liability applies under the 1954 Communist Control Act and prioritize enforcing it against people and groups tied to Cuba's government (The White House, Axios). The memorandum is not a new law, names no individuals or organizations, and no Justice Department action has been taken yet. Politico and Semafor report officials weighed applying the Cold War statute against the Democratic Socialists of America, while legal scholars noted courts have repeatedly limited the act (Politico, The Guardian).",
-   "briefing": {
-    "quickFacts": [
-     "Dec. 31 White House memorandum cites the existing 1954 Communist Control Act (50 U.S.C. 841 et seq.); H.R. 10501 is not law.",
-     "The memo names no targets and directs the Attorney General to act consistent with constitutional guarantees.",
-     "Politico and Semafor report officials weighed using the statute against the Democratic Socialists of America."
-    ],
-    "notYetConfirmed": [
-     "Whether the Justice Department will identify any specific targets or pursue enforcement action under the 1954 statute."
-    ],
-    "whatHappensNext": [
-     "The Attorney General consults with national security officials and federal agencies under the memo's review directive."
-    ]
-   }
-  },
-  {
-   "id": "pennsylvania-home-care-letters",
-   "region": "us",
-   "location": "Harrisburg, Pa.",
-   "headline": "Federal Medicaid chief sends billing review letters to four Harrisburg-area home-care agencies",
-   "status": "claimed",
-   "outlets": [
-    {
-     "name": "Fox News",
-     "url": "https://www.foxnews.com/politics/dr-oz-takes-streets-confront-providers-deliver-warnings-alleged-healthcare-fraud"
-    },
-    {
-     "name": "penncapital-star.com",
-     "url": "https://penncapital-star.com/immigration/shapiro-admin-factchecks-conservative-publications-allegations-of-systematic-medicaid-fraud/"
-    },
-    {
-     "name": "local21news.com",
-     "url": "https://local21news.com/news/local/republican-senators-seek-answers-to-alarming-medicaid-fraud-allegations-in-pennsylvania-dhs-pa-bhutanese-politics"
+     "url": "https://www.reuters.com/business/aerospace-defense/jetblue-flight-lands-florida-with-nose-gear-up-2027-01-01/"
     }
    ],
    "officialSources": [],
-   "summary": "Federal Medicaid chief Mehmet Oz released video Thursday showing unannounced visits to four Harrisburg-area home-care agencies, delivering letters asking them to review their billing (Fox News). Federal officials claim billing records showed missing diagnoses and long daily care hours; agency managers denied wrongdoing and cited electronic clock-in oversight. Governor Josh Shapiro's office said it cannot verify the claims without seeing the underlying federal records, while Pennsylvania House and Senate Republicans sent letters requesting answers from the state Department of Human Services by January 7 (Fox News, Pennsylvania Capital-Star, Local21 News). No charges or enforcement actions have been filed.",
+   "summary": "A JetBlue plane landed on its nose at Fort Lauderdale-Hollywood International Airport Friday after its front landing gear failed to deploy (CNN, Newsweek, Reuters). Flight 1784, an Airbus A320 arriving from Cartagena, Colombia, reported a hydraulic issue before touching down shortly before 5 p.m. Eastern and sliding partially off the runway. All 135 passengers and six crew members evacuated down emergency slides. JetBlue said five passengers were taken to a hospital; Broward Health Medical Center said four patients it received were in stable condition, with no deaths reported (CNN, Newsweek).",
    "briefing": {
     "quickFacts": [
-     "Centers for Medicare and Medicaid Services Administrator Mehmet Oz delivered federal billing review letters to four Harrisburg-area home-care agencies in video released Dec. 31.",
-     "Agencies deny wrongdoing; Governor Shapiro's office says it needs the underlying federal records to verify the claims.",
-     "Pennsylvania House and Senate Republicans requested written state answers by January 7, 2027; no charges or enforcement actions have been filed."
+     "JetBlue Flight 1784 from Cartagena, Colombia, landed Friday around 4:50 p.m. ET with its nose gear retracted.",
+     "All 135 passengers and 6 crew evacuated via slides; 5 passengers were hospitalized, 4 confirmed stable at Broward Health, no fatalities.",
+     "Over 200 flights were delayed and the affected runway is expected to stay closed until January 8."
     ],
     "notYetConfirmed": [
-     "Whether federal officials will share underlying billing records with Pennsylvania regulators or take any formal administrative action."
+     "The exact mechanical cause of the hydraulic and nose-gear failure, or the nature of the five passengers' injuries."
     ],
     "whatHappensNext": [
-     "Pennsylvania's Department of Human Services faces a January 7 deadline to respond to state lawmakers' letters."
+     "The Federal Aviation Administration and National Transportation Safety Board investigate the incident."
     ]
    }
   },
   {
-   "id": "iran-strikes-nothing-imminent",
+   "id": "raul-castro-cuba-statement",
    "region": "world",
-   "location": "Washington / Tehran",
-   "headline": "Trump says nothing imminent on Iran strikes as Tehran warns forces are locked and loaded",
+   "location": "",
+   "headline": "Ra\u00fal Castro defiant in first statement since Havana strike",
    "status": "reported-only",
    "outlets": [
     {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko"
+     "name": "lemonde.fr",
+     "url": "https://www.lemonde.fr/en/international/article/2027/01/01/raul-castro-says-cuba-can-overcome-all-obstacles-in-first-message-since-us-strike_6816861_4.html"
     },
     {
-     "name": "CNN",
-     "url": "https://www.cnn.com/2026/12/31/politics/trump-iran-attack-strike"
-    },
-    {
-     "name": "Axios",
-     "url": "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision"
-    },
-    {
-     "name": "The Hill",
-     "url": "https://thehill.com/homenews/administration/6311298-trump-iran-misbehaving-nothing-imminent/"
+     "name": "infobae.com",
+     "url": "https://www.infobae.com/cuba/2027/01/01/el-exdictador-cubano-raul-castro-se-pronuncio-por-primera-vez-tras-el-ataque-de-estados-unidos-venceremos-todos-los-obstaculos/"
     }
    ],
    "officialSources": [],
-   "summary": "President Donald Trump told reporters Thursday there is \"nothing imminent\" planned against Iran after reports he was weighing fresh strikes, though he warned Tehran is \"misbehaving\" (Reuters, CNN, Axios). Iran's Foreign Minister Abbas Araghchi warned Iranian forces are \"locked and loaded\" for any new attack as Tehran signaled plans for regional diplomatic talks (BBC News, The Hill).",
+   "summary": "Former Cuban leader Ra\u00fal Castro broke his silence Friday in his first public statement since this week's U.S. airstrike on Havana (Le Monde/AFP, Infobae). In a New Year message carried by Cuban state media, the 95-year-old urged Cubans to stay united and said the country can \"overcome all obstacles\" in 2027, without mentioning the United States directly. His message came one day after President Donald Trump told reporters at his New Year's party in Florida that he expects the Castro family to leave Cuba (Le Monde/AFP).",
    "briefing": {
     "quickFacts": [
-     "Trump said \"nothing imminent\" is planned against Iran while adding Tehran is \"misbehaving.\"",
-     "Iran's Foreign Minister Abbas Araghchi warned Iranian forces are \"locked and loaded.\"",
-     "Why it matters to the U.S.: Escalating threats put U.S. personnel in the Middle East and global oil shipping through the Strait of Hormuz at direct risk."
+     "Why it matters to the U.S.: The U.S. airstrike on Havana triggered Cuba to sever diplomatic ties and suspend migrant return flights, left Americans stranded on the island, and set up congressional war powers votes next week.",
+     "First public message from 95-year-old former leader Ra\u00fal Castro since the U.S. strike on Havana.",
+     "Castro told state media Cubans will \"overcome all obstacles\" and a \"better 2027 is possible,\" without naming the U.S.",
+     "President Trump said Thursday he expected the Castro family to leave Cuba."
     ],
     "notYetConfirmed": [
-     "Whether the White House will authorize fresh military strikes in the coming days or pursue regional diplomatic channels."
+     "Whether Havana plans further diplomatic or military steps, or whether any members of the Castro family intend to leave the island."
     ],
     "whatHappensNext": [
-     "U.S. national security officials weigh next steps while Iran hosts regional foreign ministers for security talks."
+     "Incoming Democratic majorities in Congress have vowed war powers votes on Cuba next week."
     ]
    },
-   "whyItMattersToUS": "Escalating threats between Washington and Tehran put U.S. military personnel in the Middle East and global oil shipping through the Strait of Hormuz at direct risk."
+   "whyItMattersToUS": "The U.S. airstrike on Havana triggered Cuba to sever diplomatic ties and suspend migrant return flights, left Americans stranded on the island, and set up congressional war powers votes next week."
+  },
+  {
+   "id": "brendan-dassey-commutation",
+   "region": "us",
+   "location": "",
+   "headline": "Wisconsin governor commutes Brendan Dassey's life sentence",
+   "status": "reported-only",
+   "outlets": [
+    {
+     "name": "wbay.com",
+     "url": "https://www.wbay.com/2027/01/01/gov-evers-grants-commutation-brendan-dassey-23-others/"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/making-a-murderer-brendan-dassey-life-prison-sentence-commuted/"
+    }
+   ],
+   "officialSources": [],
+   "summary": "Outgoing Wisconsin Governor Tony Evers commuted the life sentence of Brendan Dassey on Friday, just days before leaving office Monday (WBAY, CBS News/AP). Dassey, now 37, was featured in the Netflix series \"Making a Murderer\" after his conviction as a teenager in the 2005 rape and murder of Teresa Halbach. The commutation cuts 12 years off his sentence, making him eligible for supervised release as early as February 2036 instead of 2048 (WBAY, CBS News/AP).",
+   "briefing": {
+    "quickFacts": [
+     "Gov. Tony Evers commuted Dassey's sentence on January 1, three days before leaving office.",
+     "Cuts 12 years from his life sentence, moving eligibility for extended supervision from 2048 to February 2036.",
+     "A commutation reduces a sentence but is not a pardon; Halbach's family opposed early release."
+    ],
+    "notYetConfirmed": [
+     "What specific supervision conditions will apply if Dassey is released in 2036."
+    ],
+    "whatHappensNext": [
+     "Dassey remains incarcerated for nine more years before his February 2036 release eligibility date."
+    ]
+   }
+  },
+  {
+   "id": "roberts-judiciary-report",
+   "region": "us",
+   "location": "",
+   "headline": "Chief Justice Roberts warns against threats and harsh attacks",
+   "status": "sourced",
+   "outlets": [
+    {
+     "name": "SCOTUSblog",
+     "url": "https://www.scotusblog.com/2026/12/chief-justices-year-end-report-warns-against-intemperate-criticism-of-the-judiciary/"
+    }
+   ],
+   "officialSources": [
+    "https://www.supremecourt.gov/publicinfo/year-end/2026year-endreport.pdf"
+   ],
+   "summary": "Chief Justice John Roberts warned against \"intemperate criticism\" and threats against judges in his 2026 Year-End Report on the Federal Judiciary, released December 31 (Supreme Court of the United States, SCOTUSblog). Writing in the 17-page report, Roberts said reasoned debate strengthens the courts, while verbal threats are dangerous and shut down communication. He pointed to President Harry Truman holding back an angry letter after a 1952 Supreme Court loss as an example of mutual respect between branches (Supreme Court of the United States).",
+   "briefing": {
+    "quickFacts": [
+     "2026 Year-End Report released December 31 on supremecourt.gov.",
+     "Roberts distinguished \"constructive\" from \"intemperate criticism,\" calling threats dangerous and unjustified.",
+     "Cited Harry Truman's restraint after the 1952 steel-seizure ruling as a model of interbranch respect."
+    ],
+    "notYetConfirmed": [
+     "Whether Congress will act on judicial security funding or court administration requests in the new session."
+    ],
+    "whatHappensNext": [
+     "The Supreme Court resumes oral arguments in January 2027."
+    ]
+   }
   }
  ],
  "audio": {
-  "url": "https://github.com/ljis-dot/ljiindustries-site/releases/download/briefed-2027-01-01/Briefed-2027-01-01-full-twohost.mp3",
-  "durationSeconds": 153.574,
+  "url": "https://github.com/ljis-dot/ljiindustries-site/releases/download/briefed-2027-01-02/Briefed-2027-01-02-full-twohost.mp3",
+  "durationSeconds": 122.488,
   "aiVoices": true,
   "chapters": [
    {
     "storyId": null,
     "title": null,
     "start": 0.0,
-    "end": 4.279
+    "end": 4.269
    },
    {
-    "storyId": "canadian-auto-tariffs",
-    "title": "Trump raises tariffs on Canadian cars and auto parts to 35% from 25%",
-    "start": 4.279,
-    "end": 27.938
+    "storyId": "jetblue-fort-lauderdale",
+    "title": "JetBlue plane lands on its nose at Fort Lauderdale",
+    "start": 4.269,
+    "end": 34.641
    },
    {
-    "storyId": "california-death-row-ruling",
-    "title": "California Supreme Court rejects Newsom's request to commute 548 death sentences",
-    "start": 27.938,
-    "end": 50.817
+    "storyId": "raul-castro-cuba-statement",
+    "title": "Ra\u00fal Castro defiant in first statement since Havana strike",
+    "start": 34.641,
+    "end": 61.021
    },
    {
-    "storyId": "virginia-cyber-emergency",
-    "title": "Virginia Governor Abigail Spanberger declares cyber emergency after state data attacks",
-    "start": 50.817,
-    "end": 76.256
+    "storyId": "brendan-dassey-commutation",
+    "title": "Wisconsin governor commutes Brendan Dassey's life sentence",
+    "start": 61.021,
+    "end": 88.68
    },
    {
-    "storyId": "cuba-communist-control-memo",
-    "title": "Trump memo orders review of 1954 Communist Control Act over Cuba ties",
-    "start": 76.256,
-    "end": 99.136
-   },
-   {
-    "storyId": "pennsylvania-home-care-letters",
-    "title": "Federal Medicaid chief sends billing review letters to four Harrisburg-area home-care agencies",
-    "start": 99.136,
-    "end": 126.795
-   },
-   {
-    "storyId": "iran-strikes-nothing-imminent",
-    "title": "Trump says nothing imminent on Iran strikes as Tehran warns forces are locked and loaded",
-    "start": 126.795,
-    "end": 147.428
+    "storyId": "roberts-judiciary-report",
+    "title": "Chief Justice Roberts warns against threats and harsh attacks",
+    "start": 88.68,
+    "end": 116.34
    },
    {
     "storyId": null,
     "title": "Close",
-    "start": 147.428,
-    "end": 153.524
+    "start": 116.34,
+    "end": 122.436
    }
   ]
  },
  "video": {
-  "url": "/briefed/media/2027-01-01/Briefed-2027-01-01-web.mp4",
-  "durationSeconds": 153.524,
+  "url": "/briefed/media/2027-01-02/Briefed-2027-01-02-web.mp4",
+  "durationSeconds": 122.436,
   "aiVoices": true,
   "chapters": [
    {
     "storyId": null,
     "title": "Intro",
     "start": 0,
-    "end": 4.279
+    "end": 4.269
    },
    {
-    "storyId": "canadian-auto-tariffs",
-    "title": "Trump raises tariffs on Canadian cars and auto parts to 35% from 25%",
-    "start": 4.279,
-    "end": 27.938
+    "storyId": "jetblue-fort-lauderdale",
+    "title": "JetBlue plane lands on its nose at Fort Lauderdale",
+    "start": 4.269,
+    "end": 34.641
    },
    {
-    "storyId": "california-death-row-ruling",
-    "title": "California Supreme Court rejects Newsom's request to commute 548 death sentences",
-    "start": 27.938,
-    "end": 50.817
+    "storyId": "raul-castro-cuba-statement",
+    "title": "Ra\u00fal Castro defiant in first statement since Havana strike",
+    "start": 34.641,
+    "end": 61.021
    },
    {
-    "storyId": "virginia-cyber-emergency",
-    "title": "Virginia Governor Abigail Spanberger declares cyber emergency after state data attacks",
-    "start": 50.817,
-    "end": 76.256
+    "storyId": "brendan-dassey-commutation",
+    "title": "Wisconsin governor commutes Brendan Dassey's life sentence",
+    "start": 61.021,
+    "end": 88.68
    },
    {
-    "storyId": "cuba-communist-control-memo",
-    "title": "Trump memo orders review of 1954 Communist Control Act over Cuba ties",
-    "start": 76.256,
-    "end": 99.136
-   },
-   {
-    "storyId": "pennsylvania-home-care-letters",
-    "title": "Federal Medicaid chief sends billing review letters to four Harrisburg-area home-care agencies",
-    "start": 99.136,
-    "end": 126.795
-   },
-   {
-    "storyId": "iran-strikes-nothing-imminent",
-    "title": "Trump says nothing imminent on Iran strikes as Tehran warns forces are locked and loaded",
-    "start": 126.795,
-    "end": 147.428
+    "storyId": "roberts-judiciary-report",
+    "title": "Chief Justice Roberts warns against threats and harsh attacks",
+    "start": 88.68,
+    "end": 116.34
    },
    {
     "storyId": null,
     "title": "Close",
-    "start": 147.428,
-    "end": 153.524
+    "start": 116.34,
+    "end": 122.436
    }
   ],
-  "poster": "/briefed/media/2027-01-01/Briefed-2027-01-01-poster.jpg"
+  "poster": "/briefed/media/2027-01-02/Briefed-2027-01-02-poster.jpg"
  }
 }
