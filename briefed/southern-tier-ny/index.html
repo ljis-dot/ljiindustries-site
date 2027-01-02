@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://github.com https://*.githubusercontent.com; media-src 'self' https://github.com https://*.githubusercontent.com; font-src 'self'; connect-src 'self' https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests"><meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://github.com https://*.githubusercontent.com; media-src 'self' https://github.com https://*.githubusercontent.com; frame-src https://www.youtube-nocookie.com; font-src 'self'; connect-src 'self' https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests"><meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Briefed Southern Tier NY | LJI Industries</title>
 <meta name="description" content="Short, sourced local news for New York&#x27;s Southern Tier.">
@@ -70,6 +70,9 @@
  .st-logo{max-width:300px;margin:0 auto}
  .st-hero-grid .st-hero-copy{width:100%}
 }
+.st-video-wrap{margin:24px auto 0;max-width:360px;text-align:center}
+.st-video{display:block;width:100%;height:auto;aspect-ratio:9/16;border:0;border-radius:var(--radius);background:#112035;box-shadow:var(--shadow)}
+.st-video-wrap .st-actions{justify-content:center;margin-top:16px}
 </style>
 </head>
 <body>
@@ -127,6 +130,10 @@ el.querySelector(".b-a2hs-x").addEventListener("click",function(){el.hidden=true
     <div class="b-meta"><span class="eyebrow"><time datetime="2027-01-01">January 1, 2027</time></span></div>
     <h3 class="b-head">Pilot · Friday, January 1, 2027</h3>
     <p class="b-sum">Five local stories from across New York's Southern Tier.</p>
+    <div class="st-video-wrap">
+      <iframe class="st-video" src="https://www.youtube-nocookie.com/embed/VpCRyNGbSio" title="Briefed Southern Tier NY pilot episode, Friday, January 1, 2027" width="360" height="640" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      <div class="st-actions"><a class="btn btn-primary" href="https://youtube.com/shorts/VpCRyNGbSio" rel="noopener" target="_blank">Watch the pilot</a></div>
+    </div>
     <ol class="st-stories">
       <li id="pilot-story-1">
         <div class="st-story-label"><span class="b-badge ok">Sourced</span></div>
